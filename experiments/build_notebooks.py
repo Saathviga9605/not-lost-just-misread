@@ -231,3 +231,17 @@ code('''OUTS = [main_ablation(pairs, cal, "qwen3-8b-base", "Qwen/Qwen3-8B-Base")
         main_ablation(pairs, cal, "deepseek-7b-base", "deepseek-ai/deepseek-llm-7b-base")]''')
 code(DOWNLOAD.format(name="ablation_results", root="OUTS[0].parent"))
 nb(cells, "05_circuit_ablation.ipynb")
+
+# ---------------------------------------------------------------- 06 probe control
+cells, md, code = cellmaker()
+md("""# Gen Z probe with lexical controls (Qwen3-8B, OLMo-2-7B, DeepSeek-7B)
+Does a probe on the model's own Gen Z representations still recover the label of a misread rewrite when the rewrite has
+no polarity slang, and does it beat what surface words (bag-of-words) or the label prior (majority) give on the same errors?
+
+**Colab**: L4 or A100, Runtime -> Run all. Resumable per model. The results zip downloads at the end.""")
+code(SETUP.replace("{sub}", "probe_control").replace("!pip install -q", "!pip install -q scikit-learn"))
+code(LOADALL)
+code(src("probe_control"))
+code("OUTC = main_probe_control(pairs)")
+code(DOWNLOAD.format(name="probe_control_results", root="OUTC"))
+nb(cells, "06_probe_control.ipynb")
