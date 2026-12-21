@@ -23,9 +23,10 @@ Run `python scripts/restore_amazon.py` to write complete copies to `data/restore
 
    At most one sentence per review. Sentences that already contained slang, emojis, hashtags, URLs or chat
    abbreviations were excluded. Scripts: `pipeline/`.
-2. **Rewriting.** Claude Sonnet 5.5 rewrote every sentence following `generation/rewrite_instructions.md`: keep every
-   fact, the polarity and its strength; polarity slang only where the polarity already is; neutral sentences only take
-   neutral slang; no emojis, hashtags or sarcasm.
+2. **Rewriting.** Claude Sonnet 5.5 rewrote every sentence, given `generation/rewrite_instructions.md` once and then the
+   sentences in batches of about 50. The instructions require it to keep every fact, the polarity and its strength;
+   to use polarity slang only where the polarity already is and only neutral slang in neutral sentences; and to avoid
+   emojis, hashtags and sarcasm.
 3. **Annotation.** Two Gen Z annotators (volunteers, aged 20-22) rated each pair for *authenticity* (does it sound like
    real Gen Z writing, 1-3) and *meaning preservation* (same meaning and sentiment, 1-3), in two batches: 2,000 pairs,
    then 1,650 further pairs plus 40 hidden repeats to check self-consistency (`repeat_of`).
