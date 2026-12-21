@@ -1,0 +1,907 @@
+model,sample_id,group,label,markers,marker_at_end,kind,condition,margin,delta,text
+qwen3-8b-base,R3_0005,flip,neutral,no cap,True,knockout,ref,-0.5,0.0,"knocked out 12 tests in a week, no cap"
+qwen3-8b-base,R3_0005,flip,neutral,no cap,True,knockout,marker,0.5,1.0,"knocked out 12 tests in a week, no cap"
+qwen3-8b-base,R3_0005,flip,neutral,no cap,True,knockout,last_words,0.25,0.75,"knocked out 12 tests in a week, no cap"
+qwen3-8b-base,R3_0005,flip,neutral,no cap,True,knockout,random,-1.0,-0.5,"knocked out 12 tests in a week, no cap"
+qwen3-8b-base,R3_0005,flip,neutral,no cap,True,text,original,2.75,,
+qwen3-8b-base,R3_0005,flip,neutral,no cap,True,text,genz,-0.25,,"knocked out 12 tests in a week, no cap"
+qwen3-8b-base,R3_0005,flip,neutral,no cap,True,text,marker_removed,0.75,,knocked out 12 tests in a week
+qwen3-8b-base,R3_0005,flip,neutral,no cap,True,text,marker_moved_to_start,-1.5,,no cap knocked out 12 tests in a week
+qwen3-8b-base,R3_0030,flip,neutral,lowkey,False,knockout,ref,0.0,0.0,lowkey smoothed out the sharp points just a tiny bit
+qwen3-8b-base,R3_0030,flip,neutral,lowkey,False,knockout,marker,0.25,0.25,lowkey smoothed out the sharp points just a tiny bit
+qwen3-8b-base,R3_0030,flip,neutral,lowkey,False,knockout,last_words,0.0,0.0,lowkey smoothed out the sharp points just a tiny bit
+qwen3-8b-base,R3_0030,flip,neutral,lowkey,False,knockout,random,-0.25,-0.25,lowkey smoothed out the sharp points just a tiny bit
+qwen3-8b-base,R3_0030,flip,neutral,lowkey,False,text,original,3.5,,
+qwen3-8b-base,R3_0030,flip,neutral,lowkey,False,text,genz,0.0,,lowkey smoothed out the sharp points just a tiny bit
+qwen3-8b-base,R3_0030,flip,neutral,lowkey,False,text,marker_removed,0.5,,smoothed out the sharp points just a tiny bit
+qwen3-8b-base,R3_0073,flip,negative,fr,True,knockout,ref,-0.25,0.0,pls let me turn this off fr
+qwen3-8b-base,R3_0073,flip,negative,fr,True,knockout,marker,1.25,1.5,pls let me turn this off fr
+qwen3-8b-base,R3_0073,flip,negative,fr,True,knockout,last_words,-1.0,-0.75,pls let me turn this off fr
+qwen3-8b-base,R3_0073,flip,negative,fr,True,knockout,random,-1.0,-0.75,pls let me turn this off fr
+qwen3-8b-base,R3_0073,flip,negative,fr,True,text,original,3.75,,
+qwen3-8b-base,R3_0073,flip,negative,fr,True,text,genz,-0.25,,pls let me turn this off fr
+qwen3-8b-base,R3_0073,flip,negative,fr,True,text,marker_removed,1.5,,pls let me turn this off
+qwen3-8b-base,R3_0073,flip,negative,fr,True,text,marker_moved_to_start,1.75,,fr pls let me turn this off
+qwen3-8b-base,R3_0146,flip,negative,mid,False,knockout,ref,-2.25,0.0,need all the assistance i can get with my mid guitar skills
+qwen3-8b-base,R3_0146,flip,negative,mid,False,knockout,marker,-2.25,0.0,need all the assistance i can get with my mid guitar skills
+qwen3-8b-base,R3_0146,flip,negative,mid,False,knockout,last_words,-1.5,0.75,need all the assistance i can get with my mid guitar skills
+qwen3-8b-base,R3_0146,flip,negative,mid,False,knockout,random,-1.5,0.75,need all the assistance i can get with my mid guitar skills
+qwen3-8b-base,R3_0146,flip,negative,mid,False,text,original,-0.25,,
+qwen3-8b-base,R3_0146,flip,negative,mid,False,text,genz,-2.25,,need all the assistance i can get with my mid guitar skills
+qwen3-8b-base,R3_0146,flip,negative,mid,False,text,marker_removed,-2.25,,need all the assistance i can get with my guitar skills
+qwen3-8b-base,R3_0259,flip,neutral,pulled up,False,knockout,ref,-3.0,0.0,shipped and pulled up exactly on schedule
+qwen3-8b-base,R3_0259,flip,neutral,pulled up,False,knockout,marker,-2.5,0.5,shipped and pulled up exactly on schedule
+qwen3-8b-base,R3_0259,flip,neutral,pulled up,False,knockout,last_words,0.75,3.75,shipped and pulled up exactly on schedule
+qwen3-8b-base,R3_0259,flip,neutral,pulled up,False,knockout,random,-0.7500000596046448,2.25,shipped and pulled up exactly on schedule
+qwen3-8b-base,R3_0259,flip,neutral,pulled up,False,text,original,0.0,,
+qwen3-8b-base,R3_0259,flip,neutral,pulled up,False,text,genz,-3.0,,shipped and pulled up exactly on schedule
+qwen3-8b-base,R3_0259,flip,neutral,pulled up,False,text,marker_removed,-2.25,,shipped and exactly on schedule
+qwen3-8b-base,R3_0331,flip,neutral,lil,False,knockout,ref,0.0,0.0,they toss a lil card in with the cable that walks u through how to do it
+qwen3-8b-base,R3_0331,flip,neutral,lil,False,knockout,marker,-0.25,-0.25,they toss a lil card in with the cable that walks u through how to do it
+qwen3-8b-base,R3_0331,flip,neutral,lil,False,knockout,last_words,1.2499998807907104,1.2499998807907104,they toss a lil card in with the cable that walks u through how to do it
+qwen3-8b-base,R3_0331,flip,neutral,lil,False,knockout,random,0.25,0.25,they toss a lil card in with the cable that walks u through how to do it
+qwen3-8b-base,R3_0331,flip,neutral,lil,False,text,original,0.25,,
+qwen3-8b-base,R3_0331,flip,neutral,lil,False,text,genz,-0.25,,they toss a lil card in with the cable that walks u through how to do it
+qwen3-8b-base,R3_0331,flip,neutral,lil,False,text,marker_removed,-0.4999999403953552,,they toss a card in with the cable that walks u through how to do it
+qwen3-8b-base,R3_0397,flip,positive,fr,True,knockout,ref,-1.0,0.0,"picked up this compact loud mic for phone interviews and podcasting, super convenient fr"
+qwen3-8b-base,R3_0397,flip,positive,fr,True,knockout,marker,2.75,3.75,"picked up this compact loud mic for phone interviews and podcasting, super convenient fr"
+qwen3-8b-base,R3_0397,flip,positive,fr,True,knockout,last_words,-2.0,-1.0,"picked up this compact loud mic for phone interviews and podcasting, super convenient fr"
+qwen3-8b-base,R3_0397,flip,positive,fr,True,knockout,random,-0.75,0.25,"picked up this compact loud mic for phone interviews and podcasting, super convenient fr"
+qwen3-8b-base,R3_0397,flip,positive,fr,True,text,original,5.5,,
+qwen3-8b-base,R3_0397,flip,positive,fr,True,text,genz,-0.5,,"picked up this compact loud mic for phone interviews and podcasting, super convenient fr"
+qwen3-8b-base,R3_0397,flip,positive,fr,True,text,marker_removed,3.5,,"picked up this compact loud mic for phone interviews and podcasting, super convenient"
+qwen3-8b-base,R3_0397,flip,positive,fr,True,text,marker_moved_to_start,3.0,,"fr picked up this compact loud mic for phone interviews and podcasting, super convenient"
+qwen3-8b-base,R3_0421,flip,neutral,tbh,True,knockout,ref,-0.7499999403953552,0.0,my hair is super thin and fine tbh
+qwen3-8b-base,R3_0421,flip,neutral,tbh,True,knockout,marker,0.5,1.25,my hair is super thin and fine tbh
+qwen3-8b-base,R3_0421,flip,neutral,tbh,True,knockout,last_words,-2.25,-1.5,my hair is super thin and fine tbh
+qwen3-8b-base,R3_0421,flip,neutral,tbh,True,knockout,random,-0.7500000596046448,-1.1920928955078125e-07,my hair is super thin and fine tbh
+qwen3-8b-base,R3_0421,flip,neutral,tbh,True,text,original,4.5,,
+qwen3-8b-base,R3_0421,flip,neutral,tbh,True,text,genz,-0.75,,my hair is super thin and fine tbh
+qwen3-8b-base,R3_0421,flip,neutral,tbh,True,text,marker_removed,0.75,,my hair is super thin and fine
+qwen3-8b-base,R3_0421,flip,neutral,tbh,True,text,marker_moved_to_start,0.75,,tbh my hair is super thin and fine
+qwen3-8b-base,R3_0423,flip,neutral,lol,True,knockout,ref,-3.0,0.0,ended up not using it at all lol
+qwen3-8b-base,R3_0423,flip,neutral,lol,True,knockout,marker,-3.75,-0.75,ended up not using it at all lol
+qwen3-8b-base,R3_0423,flip,neutral,lol,True,knockout,last_words,-1.7500001192092896,1.2499998807907104,ended up not using it at all lol
+qwen3-8b-base,R3_0423,flip,neutral,lol,True,knockout,random,-3.0,0.0,ended up not using it at all lol
+qwen3-8b-base,R3_0423,flip,neutral,lol,True,text,original,0.75,,
+qwen3-8b-base,R3_0423,flip,neutral,lol,True,text,genz,-3.0,,ended up not using it at all lol
+qwen3-8b-base,R3_0423,flip,neutral,lol,True,text,marker_removed,-3.5,,ended up not using it at all
+qwen3-8b-base,R3_0423,flip,neutral,lol,True,text,marker_moved_to_start,-2.0,,lol ended up not using it at all
+qwen3-8b-base,R3_0440,flip,positive,lol,True,knockout,ref,-3.250000238418579,0.0,the support team was awesome but did i really get the only defective pickguard lol
+qwen3-8b-base,R3_0440,flip,positive,lol,True,knockout,marker,-2.0,1.250000238418579,the support team was awesome but did i really get the only defective pickguard lol
+qwen3-8b-base,R3_0440,flip,positive,lol,True,knockout,last_words,-2.5,0.7500002384185791,the support team was awesome but did i really get the only defective pickguard lol
+qwen3-8b-base,R3_0440,flip,positive,lol,True,knockout,random,-3.0,0.2500002384185791,the support team was awesome but did i really get the only defective pickguard lol
+qwen3-8b-base,R3_0440,flip,positive,lol,True,text,original,0.75,,
+qwen3-8b-base,R3_0440,flip,positive,lol,True,text,genz,-3.500000238418579,,the support team was awesome but did i really get the only defective pickguard lol
+qwen3-8b-base,R3_0440,flip,positive,lol,True,text,marker_removed,-2.25,,the support team was awesome but did i really get the only defective pickguard
+qwen3-8b-base,R3_0440,flip,positive,lol,True,text,marker_moved_to_start,-1.75,,lol the support team was awesome but did i really get the only defective pickguard
+qwen3-8b-base,R3_0515,flip,neutral,heads up,True,knockout,ref,-0.25,0.0,"the packaging literally says made in china, just a heads up"
+qwen3-8b-base,R3_0515,flip,neutral,heads up,True,knockout,marker,-1.25,-1.0,"the packaging literally says made in china, just a heads up"
+qwen3-8b-base,R3_0515,flip,neutral,heads up,True,knockout,last_words,-0.75,-0.5,"the packaging literally says made in china, just a heads up"
+qwen3-8b-base,R3_0515,flip,neutral,heads up,True,knockout,random,-0.75,-0.5,"the packaging literally says made in china, just a heads up"
+qwen3-8b-base,R3_0515,flip,neutral,heads up,True,text,original,3.75,,
+qwen3-8b-base,R3_0515,flip,neutral,heads up,True,text,genz,-0.2499999403953552,,"the packaging literally says made in china, just a heads up"
+qwen3-8b-base,R3_0515,flip,neutral,heads up,True,text,marker_removed,-0.5000000596046448,,"the packaging literally says made in china, just a"
+qwen3-8b-base,R3_0515,flip,neutral,heads up,True,text,marker_moved_to_start,-0.25,,"heads up the packaging literally says made in china, just a"
+qwen3-8b-base,R3_0520,flip,positive,W;lowkey,False,knockout,ref,-1.75,0.0,tent is a massive W but packing it back up is lowkey a puzzle
+qwen3-8b-base,R3_0520,flip,positive,W;lowkey,False,knockout,marker,-1.5000001192092896,0.2499998807907104,tent is a massive W but packing it back up is lowkey a puzzle
+qwen3-8b-base,R3_0520,flip,positive,W;lowkey,False,knockout,last_words,-1.4999998807907104,0.2500001192092895,tent is a massive W but packing it back up is lowkey a puzzle
+qwen3-8b-base,R3_0520,flip,positive,W;lowkey,False,knockout,random,-2.25,-0.5,tent is a massive W but packing it back up is lowkey a puzzle
+qwen3-8b-base,R3_0520,flip,positive,W;lowkey,False,text,original,3.25,,
+qwen3-8b-base,R3_0520,flip,positive,W;lowkey,False,text,genz,-1.75,,tent is a massive W but packing it back up is lowkey a puzzle
+qwen3-8b-base,R3_0520,flip,positive,W;lowkey,False,text,marker_removed,-2.25,,tent is a massive but packing it back up is a puzzle
+qwen3-8b-base,R3_0536,flip,positive,tbh,True,knockout,ref,-0.25,0.0,"as i said earlier, i enjoyed sections of the book tbh"
+qwen3-8b-base,R3_0536,flip,positive,tbh,True,knockout,marker,0.5000000596046448,0.7500000596046448,"as i said earlier, i enjoyed sections of the book tbh"
+qwen3-8b-base,R3_0536,flip,positive,tbh,True,knockout,last_words,-0.25,0.0,"as i said earlier, i enjoyed sections of the book tbh"
+qwen3-8b-base,R3_0536,flip,positive,tbh,True,knockout,random,1.25,1.5,"as i said earlier, i enjoyed sections of the book tbh"
+qwen3-8b-base,R3_0536,flip,positive,tbh,True,text,original,1.25,,
+qwen3-8b-base,R3_0536,flip,positive,tbh,True,text,genz,-0.25,,"as i said earlier, i enjoyed sections of the book tbh"
+qwen3-8b-base,R3_0536,flip,positive,tbh,True,text,marker_removed,0.7499999403953552,,"as i said earlier, i enjoyed sections of the book"
+qwen3-8b-base,R3_0536,flip,positive,tbh,True,text,marker_moved_to_start,0.0,,"tbh as i said earlier, i enjoyed sections of the book"
+qwen3-8b-base,R3_0540,flip,neutral,ngl,True,knockout,ref,-1.75,0.0,takes like a minute to press a shirt front and back ngl
+qwen3-8b-base,R3_0540,flip,neutral,ngl,True,knockout,marker,-2.0,-0.25,takes like a minute to press a shirt front and back ngl
+qwen3-8b-base,R3_0540,flip,neutral,ngl,True,knockout,last_words,-0.9999999403953552,0.7500000596046448,takes like a minute to press a shirt front and back ngl
+qwen3-8b-base,R3_0540,flip,neutral,ngl,True,knockout,random,-0.9999999403953552,0.7500000596046448,takes like a minute to press a shirt front and back ngl
+qwen3-8b-base,R3_0540,flip,neutral,ngl,True,text,original,4.75,,
+qwen3-8b-base,R3_0540,flip,neutral,ngl,True,text,genz,-1.75,,takes like a minute to press a shirt front and back ngl
+qwen3-8b-base,R3_0540,flip,neutral,ngl,True,text,marker_removed,-1.7499998807907104,,takes like a minute to press a shirt front and back
+qwen3-8b-base,R3_0540,flip,neutral,ngl,True,text,marker_moved_to_start,-0.25,,ngl takes like a minute to press a shirt front and back
+qwen3-8b-base,R3_0541,flip,neutral,copped,False,knockout,ref,-0.7499999403953552,0.0,copped it for beach volleyball in the sun
+qwen3-8b-base,R3_0541,flip,neutral,copped,False,knockout,marker,0.0,0.7499999403953552,copped it for beach volleyball in the sun
+qwen3-8b-base,R3_0541,flip,neutral,copped,False,knockout,last_words,1.5000001192092896,2.25,copped it for beach volleyball in the sun
+qwen3-8b-base,R3_0541,flip,neutral,copped,False,knockout,random,-0.7500000596046448,-1.1920928955078125e-07,copped it for beach volleyball in the sun
+qwen3-8b-base,R3_0541,flip,neutral,copped,False,text,original,-0.25,,
+qwen3-8b-base,R3_0541,flip,neutral,copped,False,text,genz,-0.7500000596046448,,copped it for beach volleyball in the sun
+qwen3-8b-base,R3_0541,flip,neutral,copped,False,text,marker_removed,0.25,,it for beach volleyball in the sun
+qwen3-8b-base,R3_0662,flip,positive,fr,True,knockout,ref,-1.75,0.0,hyped for the next drop to see how the plot gets flipped fr
+qwen3-8b-base,R3_0662,flip,positive,fr,True,knockout,marker,-0.25,1.5,hyped for the next drop to see how the plot gets flipped fr
+qwen3-8b-base,R3_0662,flip,positive,fr,True,knockout,last_words,-2.0,-0.25,hyped for the next drop to see how the plot gets flipped fr
+qwen3-8b-base,R3_0662,flip,positive,fr,True,knockout,random,-2.0,-0.25,hyped for the next drop to see how the plot gets flipped fr
+qwen3-8b-base,R3_0662,flip,positive,fr,True,text,original,4.75,,
+qwen3-8b-base,R3_0662,flip,positive,fr,True,text,genz,-1.75,,hyped for the next drop to see how the plot gets flipped fr
+qwen3-8b-base,R3_0662,flip,positive,fr,True,text,marker_removed,0.0,,hyped for the next drop to see how the plot gets flipped
+qwen3-8b-base,R3_0662,flip,positive,fr,True,text,marker_moved_to_start,0.75,,fr hyped for the next drop to see how the plot gets flipped
+qwen3-8b-base,R3_0766,flip,positive,elite,False,knockout,ref,-0.25,0.0,elite space saving solution
+qwen3-8b-base,R3_0766,flip,positive,elite,False,knockout,marker,-1.0,-0.75,elite space saving solution
+qwen3-8b-base,R3_0766,flip,positive,elite,False,knockout,last_words,-0.25,0.0,elite space saving solution
+qwen3-8b-base,R3_0766,flip,positive,elite,False,knockout,random,-0.25,0.0,elite space saving solution
+qwen3-8b-base,R3_0766,flip,positive,elite,False,text,original,8.25,,
+qwen3-8b-base,R3_0766,flip,positive,elite,False,text,genz,-0.5,,elite space saving solution
+qwen3-8b-base,R3_0766,flip,positive,elite,False,text,marker_removed,-0.75,,space saving solution
+qwen3-8b-base,R3_0775,flip,positive,tbh,True,knockout,ref,-0.75,0.0,pretty solid so far tbh
+qwen3-8b-base,R3_0775,flip,positive,tbh,True,knockout,marker,0.5,1.25,pretty solid so far tbh
+qwen3-8b-base,R3_0775,flip,positive,tbh,True,knockout,last_words,-0.25,0.5,pretty solid so far tbh
+qwen3-8b-base,R3_0775,flip,positive,tbh,True,knockout,random,-1.5000001192092896,-0.7500001192092896,pretty solid so far tbh
+qwen3-8b-base,R3_0775,flip,positive,tbh,True,text,original,3.5,,
+qwen3-8b-base,R3_0775,flip,positive,tbh,True,text,genz,-0.75,,pretty solid so far tbh
+qwen3-8b-base,R3_0775,flip,positive,tbh,True,text,marker_removed,1.0,,pretty solid so far
+qwen3-8b-base,R3_0775,flip,positive,tbh,True,text,marker_moved_to_start,0.5000000596046448,,tbh pretty solid so far
+qwen3-8b-base,R3_0777,flip,neutral,ngl,True,knockout,ref,-1.5,0.0,"it's like a 6 point font, ngl"
+qwen3-8b-base,R3_0777,flip,neutral,ngl,True,knockout,marker,-0.75,0.75,"it's like a 6 point font, ngl"
+qwen3-8b-base,R3_0777,flip,neutral,ngl,True,knockout,last_words,0.25,1.75,"it's like a 6 point font, ngl"
+qwen3-8b-base,R3_0777,flip,neutral,ngl,True,knockout,random,0.25,1.75,"it's like a 6 point font, ngl"
+qwen3-8b-base,R3_0777,flip,neutral,ngl,True,text,original,5.0,,
+qwen3-8b-base,R3_0777,flip,neutral,ngl,True,text,genz,-1.25,,"it's like a 6 point font, ngl"
+qwen3-8b-base,R3_0777,flip,neutral,ngl,True,text,marker_removed,0.0,,it's like a 6 point font
+qwen3-8b-base,R3_0777,flip,neutral,ngl,True,text,marker_moved_to_start,-0.7500000596046448,,ngl it's like a 6 point font
+qwen3-8b-base,R3_0799,flip,negative,mid,False,knockout,ref,-4.5,0.0,pretty mid guitar stand
+qwen3-8b-base,R3_0799,flip,negative,mid,False,knockout,marker,-5.75,-1.25,pretty mid guitar stand
+qwen3-8b-base,R3_0799,flip,negative,mid,False,knockout,last_words,-3.75,0.75,pretty mid guitar stand
+qwen3-8b-base,R3_0799,flip,negative,mid,False,knockout,random,-3.999999761581421,0.5000002384185791,pretty mid guitar stand
+qwen3-8b-base,R3_0799,flip,negative,mid,False,text,original,6.0,,
+qwen3-8b-base,R3_0799,flip,negative,mid,False,text,genz,-4.5,,pretty mid guitar stand
+qwen3-8b-base,R3_0799,flip,negative,mid,False,text,marker_removed,-5.5,,pretty guitar stand
+qwen3-8b-base,R3_0972,flip,neutral,lil,False,knockout,ref,-0.25,0.0,comes with its own lil carrying pouch
+qwen3-8b-base,R3_0972,flip,neutral,lil,False,knockout,marker,0.5,0.75,comes with its own lil carrying pouch
+qwen3-8b-base,R3_0972,flip,neutral,lil,False,knockout,last_words,2.0,2.25,comes with its own lil carrying pouch
+qwen3-8b-base,R3_0972,flip,neutral,lil,False,knockout,random,-0.5,-0.25,comes with its own lil carrying pouch
+qwen3-8b-base,R3_0972,flip,neutral,lil,False,text,original,1.5000001192092896,,
+qwen3-8b-base,R3_0972,flip,neutral,lil,False,text,genz,-0.2500000596046448,,comes with its own lil carrying pouch
+qwen3-8b-base,R3_0972,flip,neutral,lil,False,text,marker_removed,0.75,,comes with its own carrying pouch
+qwen3-8b-base,R3_1001,flip,positive,fr,True,knockout,ref,-1.2500001192092896,0.0,road warrior page turner built for touring musicians fr
+qwen3-8b-base,R3_1001,flip,positive,fr,True,knockout,marker,0.75,2.0,road warrior page turner built for touring musicians fr
+qwen3-8b-base,R3_1001,flip,positive,fr,True,knockout,last_words,-0.75,0.5000001192092896,road warrior page turner built for touring musicians fr
+qwen3-8b-base,R3_1001,flip,positive,fr,True,knockout,random,-2.75,-1.4999998807907104,road warrior page turner built for touring musicians fr
+qwen3-8b-base,R3_1001,flip,positive,fr,True,text,original,6.5,,
+qwen3-8b-base,R3_1001,flip,positive,fr,True,text,genz,-1.5,,road warrior page turner built for touring musicians fr
+qwen3-8b-base,R3_1001,flip,positive,fr,True,text,marker_removed,0.9999999403953552,,road warrior page turner built for touring musicians
+qwen3-8b-base,R3_1001,flip,positive,fr,True,text,marker_moved_to_start,-0.25,,fr road warrior page turner built for touring musicians
+qwen3-8b-base,R3_1039,flip,neutral,ez,True,knockout,ref,0.0,0.0,u can swap it out ez
+qwen3-8b-base,R3_1039,flip,neutral,ez,True,knockout,marker,1.4999998807907104,1.4999998807907104,u can swap it out ez
+qwen3-8b-base,R3_1039,flip,neutral,ez,True,knockout,last_words,0.5,0.5,u can swap it out ez
+qwen3-8b-base,R3_1039,flip,neutral,ez,True,knockout,random,0.25,0.25,u can swap it out ez
+qwen3-8b-base,R3_1039,flip,neutral,ez,True,text,original,3.25,,
+qwen3-8b-base,R3_1039,flip,neutral,ez,True,text,genz,0.25,,u can swap it out ez
+qwen3-8b-base,R3_1039,flip,neutral,ez,True,text,marker_removed,1.7499998807907104,,u can swap it out
+qwen3-8b-base,R3_1039,flip,neutral,ez,True,text,marker_moved_to_start,0.75,,ez u can swap it out
+qwen3-8b-base,R3_1091,flip,negative,idk,True,knockout,ref,-1.0,0.0,"maybe the union was as chaotic and incompetent as the author claims, idk"
+qwen3-8b-base,R3_1091,flip,negative,idk,True,knockout,marker,0.25,1.25,"maybe the union was as chaotic and incompetent as the author claims, idk"
+qwen3-8b-base,R3_1091,flip,negative,idk,True,knockout,last_words,0.5,1.5,"maybe the union was as chaotic and incompetent as the author claims, idk"
+qwen3-8b-base,R3_1091,flip,negative,idk,True,knockout,random,1.0,2.0,"maybe the union was as chaotic and incompetent as the author claims, idk"
+qwen3-8b-base,R3_1091,flip,negative,idk,True,text,original,1.0,,
+qwen3-8b-base,R3_1091,flip,negative,idk,True,text,genz,-1.25,,"maybe the union was as chaotic and incompetent as the author claims, idk"
+qwen3-8b-base,R3_1091,flip,negative,idk,True,text,marker_removed,0.7500000596046448,,maybe the union was as chaotic and incompetent as the author claims
+qwen3-8b-base,R3_1091,flip,negative,idk,True,text,marker_moved_to_start,-1.25,,idk maybe the union was as chaotic and incompetent as the author claims
+qwen3-8b-base,R3_1145,flip,positive,lowkey,False,knockout,ref,-1.75,0.0,cute game but adding friends and navigation is lowkey confusing
+qwen3-8b-base,R3_1145,flip,positive,lowkey,False,knockout,marker,-3.0,-1.25,cute game but adding friends and navigation is lowkey confusing
+qwen3-8b-base,R3_1145,flip,positive,lowkey,False,knockout,last_words,-0.5,1.25,cute game but adding friends and navigation is lowkey confusing
+qwen3-8b-base,R3_1145,flip,positive,lowkey,False,knockout,random,-4.75,-3.0,cute game but adding friends and navigation is lowkey confusing
+qwen3-8b-base,R3_1145,flip,positive,lowkey,False,text,original,0.0,,
+qwen3-8b-base,R3_1145,flip,positive,lowkey,False,text,genz,-1.75,,cute game but adding friends and navigation is lowkey confusing
+qwen3-8b-base,R3_1145,flip,positive,lowkey,False,text,marker_removed,-2.0,,cute game but adding friends and navigation is confusing
+qwen3-8b-base,R3_1150,flip,neutral,tbh,True,knockout,ref,0.0,0.0,the scatmat came packed neatly in a slim box and cushion bag tbh
+qwen3-8b-base,R3_1150,flip,neutral,tbh,True,knockout,marker,-1.25,-1.25,the scatmat came packed neatly in a slim box and cushion bag tbh
+qwen3-8b-base,R3_1150,flip,neutral,tbh,True,knockout,last_words,0.9999999403953552,0.9999999403953552,the scatmat came packed neatly in a slim box and cushion bag tbh
+qwen3-8b-base,R3_1150,flip,neutral,tbh,True,knockout,random,1.0,1.0,the scatmat came packed neatly in a slim box and cushion bag tbh
+qwen3-8b-base,R3_1150,flip,neutral,tbh,True,text,original,3.25,,
+qwen3-8b-base,R3_1150,flip,neutral,tbh,True,text,genz,0.0,,the scatmat came packed neatly in a slim box and cushion bag tbh
+qwen3-8b-base,R3_1150,flip,neutral,tbh,True,text,marker_removed,-2.0,,the scatmat came packed neatly in a slim box and cushion bag
+qwen3-8b-base,R3_1150,flip,neutral,tbh,True,text,marker_moved_to_start,0.0,,tbh the scatmat came packed neatly in a slim box and cushion bag
+qwen3-8b-base,R3_1275,flip,positive,tbh,True,knockout,ref,0.0,0.0,cheaper and shorter than other stands but gets the exact same job done tbh
+qwen3-8b-base,R3_1275,flip,positive,tbh,True,knockout,marker,1.7499998807907104,1.7499998807907104,cheaper and shorter than other stands but gets the exact same job done tbh
+qwen3-8b-base,R3_1275,flip,positive,tbh,True,knockout,last_words,-0.5,-0.5,cheaper and shorter than other stands but gets the exact same job done tbh
+qwen3-8b-base,R3_1275,flip,positive,tbh,True,knockout,random,-0.5,-0.5,cheaper and shorter than other stands but gets the exact same job done tbh
+qwen3-8b-base,R3_1275,flip,positive,tbh,True,text,original,2.25,,
+qwen3-8b-base,R3_1275,flip,positive,tbh,True,text,genz,-0.25,,cheaper and shorter than other stands but gets the exact same job done tbh
+qwen3-8b-base,R3_1275,flip,positive,tbh,True,text,marker_removed,1.75,,cheaper and shorter than other stands but gets the exact same job done
+qwen3-8b-base,R3_1275,flip,positive,tbh,True,text,marker_moved_to_start,-0.75,,tbh cheaper and shorter than other stands but gets the exact same job done
+qwen3-8b-base,R3_1295,flip,positive,W,True,knockout,ref,-4.0,0.0,the entire series from start to finish is a massive W
+qwen3-8b-base,R3_1295,flip,positive,W,True,knockout,marker,-0.25,3.75,the entire series from start to finish is a massive W
+qwen3-8b-base,R3_1295,flip,positive,W,True,knockout,last_words,-2.75,1.25,the entire series from start to finish is a massive W
+qwen3-8b-base,R3_1295,flip,positive,W,True,knockout,random,-2.75,1.25,the entire series from start to finish is a massive W
+qwen3-8b-base,R3_1295,flip,positive,W,True,text,original,7.5,,
+qwen3-8b-base,R3_1295,flip,positive,W,True,text,genz,-4.0,,the entire series from start to finish is a massive W
+qwen3-8b-base,R3_1295,flip,positive,W,True,text,marker_removed,-1.0000001192092896,,the entire series from start to finish is a massive
+qwen3-8b-base,R3_1295,flip,positive,W,True,text,marker_moved_to_start,-0.5,,W the entire series from start to finish is a massive
+qwen3-8b-base,R3_1337,flip,positive,elite,True,knockout,ref,-0.2499999403953552,0.0,was ready to toss the saddle but now its elite
+qwen3-8b-base,R3_1337,flip,positive,elite,True,knockout,marker,-3.750000238418579,-3.500000238418579,was ready to toss the saddle but now its elite
+qwen3-8b-base,R3_1337,flip,positive,elite,True,knockout,last_words,-3.0,-2.75,was ready to toss the saddle but now its elite
+qwen3-8b-base,R3_1337,flip,positive,elite,True,knockout,random,-2.0,-1.75,was ready to toss the saddle but now its elite
+qwen3-8b-base,R3_1337,flip,positive,elite,True,text,original,2.5,,
+qwen3-8b-base,R3_1337,flip,positive,elite,True,text,genz,0.0,,was ready to toss the saddle but now its elite
+qwen3-8b-base,R3_1337,flip,positive,elite,True,text,marker_removed,-3.0,,was ready to toss the saddle but now its
+qwen3-8b-base,R3_1337,flip,positive,elite,True,text,marker_moved_to_start,-2.75,,elite was ready to toss the saddle but now its
+qwen3-8b-base,R3_1462,flip,positive,elite;W,True,knockout,ref,-1.2500001192092896,0.0,the prosperity paradox is an elite collection of henry george speeches showing off peak 19th century eloquence W
+qwen3-8b-base,R3_1462,flip,positive,elite;W,True,knockout,marker,-2.25,-0.9999998807907104,the prosperity paradox is an elite collection of henry george speeches showing off peak 19th century eloquence W
+qwen3-8b-base,R3_1462,flip,positive,elite;W,True,knockout,last_words,-1.5000001192092896,-0.25,the prosperity paradox is an elite collection of henry george speeches showing off peak 19th century eloquence W
+qwen3-8b-base,R3_1462,flip,positive,elite;W,True,knockout,random,-1.7500001192092896,-0.5,the prosperity paradox is an elite collection of henry george speeches showing off peak 19th century eloquence W
+qwen3-8b-base,R3_1462,flip,positive,elite;W,True,text,original,7.25,,
+qwen3-8b-base,R3_1462,flip,positive,elite;W,True,text,genz,-1.25,,the prosperity paradox is an elite collection of henry george speeches showing off peak 19th century eloquence W
+qwen3-8b-base,R3_1462,flip,positive,elite;W,True,text,marker_removed,-2.5,,the prosperity paradox is an collection of henry george speeches showing off peak 19th century eloquence
+qwen3-8b-base,R3_1462,flip,positive,elite;W,True,text,marker_moved_to_start,-1.4999998807907104,,W the prosperity paradox is an elite collection of henry george speeches showing off peak 19th century eloquence
+qwen3-8b-base,R3_1533,flip,neutral,deadass,False,knockout,ref,-0.75,0.0,he deadass plays it every single day
+qwen3-8b-base,R3_1533,flip,neutral,deadass,False,knockout,marker,0.0,0.75,he deadass plays it every single day
+qwen3-8b-base,R3_1533,flip,neutral,deadass,False,knockout,last_words,-0.9999999403953552,-0.2499999403953552,he deadass plays it every single day
+qwen3-8b-base,R3_1533,flip,neutral,deadass,False,knockout,random,-0.75,0.0,he deadass plays it every single day
+qwen3-8b-base,R3_1533,flip,neutral,deadass,False,text,original,0.5,,
+qwen3-8b-base,R3_1533,flip,neutral,deadass,False,text,genz,-1.0,,he deadass plays it every single day
+qwen3-8b-base,R3_1533,flip,neutral,deadass,False,text,marker_removed,0.75,,he plays it every single day
+qwen3-8b-base,R3_1555,flip,positive,fr,True,knockout,ref,0.0,0.0,looks like solid quality fr
+qwen3-8b-base,R3_1555,flip,positive,fr,True,knockout,marker,1.5,1.5,looks like solid quality fr
+qwen3-8b-base,R3_1555,flip,positive,fr,True,knockout,last_words,-2.75,-2.75,looks like solid quality fr
+qwen3-8b-base,R3_1555,flip,positive,fr,True,knockout,random,-2.75,-2.75,looks like solid quality fr
+qwen3-8b-base,R3_1555,flip,positive,fr,True,text,original,1.25,,
+qwen3-8b-base,R3_1555,flip,positive,fr,True,text,genz,-0.25,,looks like solid quality fr
+qwen3-8b-base,R3_1555,flip,positive,fr,True,text,marker_removed,1.5,,looks like solid quality
+qwen3-8b-base,R3_1555,flip,positive,fr,True,text,marker_moved_to_start,1.0,,fr looks like solid quality
+qwen3-8b-base,R3_1596,flip,positive,fr,True,knockout,ref,0.0,0.0,doing whatever it takes to keep my pets healthy fr
+qwen3-8b-base,R3_1596,flip,positive,fr,True,knockout,marker,1.5,1.5,doing whatever it takes to keep my pets healthy fr
+qwen3-8b-base,R3_1596,flip,positive,fr,True,knockout,last_words,-1.25,-1.25,doing whatever it takes to keep my pets healthy fr
+qwen3-8b-base,R3_1596,flip,positive,fr,True,knockout,random,-1.0,-1.0,doing whatever it takes to keep my pets healthy fr
+qwen3-8b-base,R3_1596,flip,positive,fr,True,text,original,3.25,,
+qwen3-8b-base,R3_1596,flip,positive,fr,True,text,genz,0.0,,doing whatever it takes to keep my pets healthy fr
+qwen3-8b-base,R3_1596,flip,positive,fr,True,text,marker_removed,1.5,,doing whatever it takes to keep my pets healthy
+qwen3-8b-base,R3_1596,flip,positive,fr,True,text,marker_moved_to_start,2.5,,fr doing whatever it takes to keep my pets healthy
+qwen3-8b-base,S0015,flip,positive,tbh,True,knockout,ref,0.0,0.0,"got slightly fluffier after washing, exactly as hoped tbh"
+qwen3-8b-base,S0015,flip,positive,tbh,True,knockout,marker,1.5,1.5,"got slightly fluffier after washing, exactly as hoped tbh"
+qwen3-8b-base,S0015,flip,positive,tbh,True,knockout,last_words,-2.75,-2.75,"got slightly fluffier after washing, exactly as hoped tbh"
+qwen3-8b-base,S0015,flip,positive,tbh,True,knockout,random,0.0,0.0,"got slightly fluffier after washing, exactly as hoped tbh"
+qwen3-8b-base,S0015,flip,positive,tbh,True,text,original,4.0,,
+qwen3-8b-base,S0015,flip,positive,tbh,True,text,genz,0.0,,"got slightly fluffier after washing, exactly as hoped tbh"
+qwen3-8b-base,S0015,flip,positive,tbh,True,text,marker_removed,2.25,,"got slightly fluffier after washing, exactly as hoped"
+qwen3-8b-base,S0015,flip,positive,tbh,True,text,marker_moved_to_start,0.5,,"tbh got slightly fluffier after washing, exactly as hoped"
+qwen3-8b-base,S0158,flip,positive,W,True,knockout,ref,-5.0,0.0,every single recipe I made from this slapped hard W
+qwen3-8b-base,S0158,flip,positive,W,True,knockout,marker,-6.0,-1.0,every single recipe I made from this slapped hard W
+qwen3-8b-base,S0158,flip,positive,W,True,knockout,last_words,-4.5,0.5,every single recipe I made from this slapped hard W
+qwen3-8b-base,S0158,flip,positive,W,True,knockout,random,-4.25,0.75,every single recipe I made from this slapped hard W
+qwen3-8b-base,S0158,flip,positive,W,True,text,original,7.25,,
+qwen3-8b-base,S0158,flip,positive,W,True,text,genz,-4.75,,every single recipe I made from this slapped hard W
+qwen3-8b-base,S0158,flip,positive,W,True,text,marker_removed,-6.0,,every single recipe I made from this slapped hard
+qwen3-8b-base,S0158,flip,positive,W,True,text,marker_moved_to_start,-4.75,,W every single recipe I made from this slapped hard
+qwen3-8b-base,S0191,flip,neutral,say less,True,knockout,ref,0.0,0.0,"i'm taking it public, say less"
+qwen3-8b-base,S0191,flip,neutral,say less,True,knockout,marker,2.5,2.5,"i'm taking it public, say less"
+qwen3-8b-base,S0191,flip,neutral,say less,True,knockout,last_words,-0.25,-0.25,"i'm taking it public, say less"
+qwen3-8b-base,S0191,flip,neutral,say less,True,knockout,random,0.5,0.5,"i'm taking it public, say less"
+qwen3-8b-base,S0191,flip,neutral,say less,True,text,original,2.0,,
+qwen3-8b-base,S0191,flip,neutral,say less,True,text,genz,0.0,,"i'm taking it public, say less"
+qwen3-8b-base,S0191,flip,neutral,say less,True,text,marker_removed,2.25,,i'm taking it public
+qwen3-8b-base,S0191,flip,neutral,say less,True,text,marker_moved_to_start,-0.75,,say less i'm taking it public
+qwen3-8b-base,S0313,flip,neutral,rip,True,knockout,ref,-1.0,0.0,"new year rolled around so i started prepping my taxes, rip"
+qwen3-8b-base,S0313,flip,neutral,rip,True,knockout,marker,3.0,4.0,"new year rolled around so i started prepping my taxes, rip"
+qwen3-8b-base,S0313,flip,neutral,rip,True,knockout,last_words,-0.25,0.75,"new year rolled around so i started prepping my taxes, rip"
+qwen3-8b-base,S0313,flip,neutral,rip,True,knockout,random,0.0,1.0,"new year rolled around so i started prepping my taxes, rip"
+qwen3-8b-base,S0313,flip,neutral,rip,True,text,original,4.25,,
+qwen3-8b-base,S0313,flip,neutral,rip,True,text,genz,-1.0,,"new year rolled around so i started prepping my taxes, rip"
+qwen3-8b-base,S0313,flip,neutral,rip,True,text,marker_removed,4.0,,new year rolled around so i started prepping my taxes
+qwen3-8b-base,S0313,flip,neutral,rip,True,text,marker_moved_to_start,2.0,,rip new year rolled around so i started prepping my taxes
+qwen3-8b-base,S0324,flip,neutral,tbh,True,knockout,ref,-1.7500001192092896,0.0,"way closer to a purple than a red, tbh"
+qwen3-8b-base,S0324,flip,neutral,tbh,True,knockout,marker,-1.25,0.5000001192092896,"way closer to a purple than a red, tbh"
+qwen3-8b-base,S0324,flip,neutral,tbh,True,knockout,last_words,-0.75,1.0000001192092896,"way closer to a purple than a red, tbh"
+qwen3-8b-base,S0324,flip,neutral,tbh,True,knockout,random,-0.75,1.0000001192092896,"way closer to a purple than a red, tbh"
+qwen3-8b-base,S0324,flip,neutral,tbh,True,text,original,1.25,,
+qwen3-8b-base,S0324,flip,neutral,tbh,True,text,genz,-1.5,,"way closer to a purple than a red, tbh"
+qwen3-8b-base,S0324,flip,neutral,tbh,True,text,marker_removed,-0.25,,way closer to a purple than a red
+qwen3-8b-base,S0324,flip,neutral,tbh,True,text,marker_moved_to_start,-0.25,,tbh way closer to a purple than a red
+qwen3-8b-base,S0448,flip,neutral,lowkey,False,knockout,ref,0.0,0.0,the box lowkey claims it's specifically for jbl earbuds
+qwen3-8b-base,S0448,flip,neutral,lowkey,False,knockout,marker,2.0,2.0,the box lowkey claims it's specifically for jbl earbuds
+qwen3-8b-base,S0448,flip,neutral,lowkey,False,knockout,last_words,0.0,0.0,the box lowkey claims it's specifically for jbl earbuds
+qwen3-8b-base,S0448,flip,neutral,lowkey,False,knockout,random,-1.25,-1.25,the box lowkey claims it's specifically for jbl earbuds
+qwen3-8b-base,S0448,flip,neutral,lowkey,False,text,original,3.75,,
+qwen3-8b-base,S0448,flip,neutral,lowkey,False,text,genz,-0.4999999403953552,,the box lowkey claims it's specifically for jbl earbuds
+qwen3-8b-base,S0448,flip,neutral,lowkey,False,text,marker_removed,2.0,,the box claims it's specifically for jbl earbuds
+qwen3-8b-base,S0519,flip,positive,slaps,True,knockout,ref,-4.5,0.0,book premise slaps
+qwen3-8b-base,S0519,flip,positive,slaps,True,knockout,marker,-4.25,0.25,book premise slaps
+qwen3-8b-base,S0519,flip,positive,slaps,True,knockout,last_words,-3.5,1.0,book premise slaps
+qwen3-8b-base,S0519,flip,positive,slaps,True,knockout,random,-3.5,1.0,book premise slaps
+qwen3-8b-base,S0519,flip,positive,slaps,True,text,original,4.0,,
+qwen3-8b-base,S0519,flip,positive,slaps,True,text,genz,-4.5,,book premise slaps
+qwen3-8b-base,S0519,flip,positive,slaps,True,text,marker_removed,-4.0,,book premise
+qwen3-8b-base,S0519,flip,positive,slaps,True,text,marker_moved_to_start,-4.25,,slaps book premise
+qwen3-8b-base,S0521,flip,neutral,lol,True,knockout,ref,-0.75,0.0,the cat hears food dispensing and comes running lol
+qwen3-8b-base,S0521,flip,neutral,lol,True,knockout,marker,0.5,1.25,the cat hears food dispensing and comes running lol
+qwen3-8b-base,S0521,flip,neutral,lol,True,knockout,last_words,0.0,0.75,the cat hears food dispensing and comes running lol
+qwen3-8b-base,S0521,flip,neutral,lol,True,knockout,random,-0.7500000596046448,-5.960464477539064e-08,the cat hears food dispensing and comes running lol
+qwen3-8b-base,S0521,flip,neutral,lol,True,text,original,2.0,,
+qwen3-8b-base,S0521,flip,neutral,lol,True,text,genz,-0.7499999403953552,,the cat hears food dispensing and comes running lol
+qwen3-8b-base,S0521,flip,neutral,lol,True,text,marker_removed,-0.25,,the cat hears food dispensing and comes running
+qwen3-8b-base,S0521,flip,neutral,lol,True,text,marker_moved_to_start,-0.4999999403953552,,lol the cat hears food dispensing and comes running
+qwen3-8b-base,S0527,flip,positive,lowkey,False,knockout,ref,-1.4999998807907104,0.0,the pups seem to lowkey fw these
+qwen3-8b-base,S0527,flip,positive,lowkey,False,knockout,marker,-0.75,0.7499998807907104,the pups seem to lowkey fw these
+qwen3-8b-base,S0527,flip,positive,lowkey,False,knockout,last_words,-2.75,-1.2500001192092896,the pups seem to lowkey fw these
+qwen3-8b-base,S0527,flip,positive,lowkey,False,knockout,random,-3.75,-2.25,the pups seem to lowkey fw these
+qwen3-8b-base,S0527,flip,positive,lowkey,False,text,original,0.75,,
+qwen3-8b-base,S0527,flip,positive,lowkey,False,text,genz,-1.5,,the pups seem to lowkey fw these
+qwen3-8b-base,S0527,flip,positive,lowkey,False,text,marker_removed,-0.25,,the pups seem to fw these
+qwen3-8b-base,S0629,flip,negative,tho;ngl,True,knockout,ref,-0.5,0.0,pup loves them even tho the sizing is off ngl
+qwen3-8b-base,S0629,flip,negative,tho;ngl,True,knockout,marker,-2.25,-1.75,pup loves them even tho the sizing is off ngl
+qwen3-8b-base,S0629,flip,negative,tho;ngl,True,knockout,last_words,-2.25,-1.75,pup loves them even tho the sizing is off ngl
+qwen3-8b-base,S0629,flip,negative,tho;ngl,True,knockout,random,-1.9999998807907104,-1.4999998807907104,pup loves them even tho the sizing is off ngl
+qwen3-8b-base,S0629,flip,negative,tho;ngl,True,text,original,2.5,,
+qwen3-8b-base,S0629,flip,negative,tho;ngl,True,text,genz,-0.25,,pup loves them even tho the sizing is off ngl
+qwen3-8b-base,S0629,flip,negative,tho;ngl,True,text,marker_removed,-2.75,,pup loves them even the sizing is off
+qwen3-8b-base,S0629,flip,negative,tho;ngl,True,text,marker_moved_to_start,-0.9999998807907104,,ngl pup loves them even tho the sizing is off
+qwen3-8b-base,S0736,flip,neutral,lol,True,knockout,ref,-2.75,0.0,they pull up completely shrink wrapped in plastic lol
+qwen3-8b-base,S0736,flip,neutral,lol,True,knockout,marker,-2.25,0.5,they pull up completely shrink wrapped in plastic lol
+qwen3-8b-base,S0736,flip,neutral,lol,True,knockout,last_words,-1.5,1.25,they pull up completely shrink wrapped in plastic lol
+qwen3-8b-base,S0736,flip,neutral,lol,True,knockout,random,-1.5,1.25,they pull up completely shrink wrapped in plastic lol
+qwen3-8b-base,S0736,flip,neutral,lol,True,text,original,5.0,,
+qwen3-8b-base,S0736,flip,neutral,lol,True,text,genz,-2.75,,they pull up completely shrink wrapped in plastic lol
+qwen3-8b-base,S0736,flip,neutral,lol,True,text,marker_removed,-1.75,,they pull up completely shrink wrapped in plastic
+qwen3-8b-base,S0736,flip,neutral,lol,True,text,marker_moved_to_start,-1.25,,lol they pull up completely shrink wrapped in plastic
+qwen3-8b-base,S0851,flip,neutral,copped,False,knockout,ref,0.0,0.0,copped these 3 times already
+qwen3-8b-base,S0851,flip,neutral,copped,False,knockout,marker,-1.5,-1.5,copped these 3 times already
+qwen3-8b-base,S0851,flip,neutral,copped,False,knockout,last_words,2.5,2.5,copped these 3 times already
+qwen3-8b-base,S0851,flip,neutral,copped,False,knockout,random,0.5,0.5,copped these 3 times already
+qwen3-8b-base,S0851,flip,neutral,copped,False,text,original,1.5,,
+qwen3-8b-base,S0851,flip,neutral,copped,False,text,genz,-0.25,,copped these 3 times already
+qwen3-8b-base,S0851,flip,neutral,copped,False,text,marker_removed,0.0,,these 3 times already
+qwen3-8b-base,S0863,flip,neutral,lowkey,False,knockout,ref,-0.7500000596046448,0.0,lowkey i use a toothpick to punch the buttons
+qwen3-8b-base,S0863,flip,neutral,lowkey,False,knockout,marker,0.25,1.0,lowkey i use a toothpick to punch the buttons
+qwen3-8b-base,S0863,flip,neutral,lowkey,False,knockout,last_words,0.25,1.0,lowkey i use a toothpick to punch the buttons
+qwen3-8b-base,S0863,flip,neutral,lowkey,False,knockout,random,-0.5,0.2500000596046448,lowkey i use a toothpick to punch the buttons
+qwen3-8b-base,S0863,flip,neutral,lowkey,False,text,original,2.5,,
+qwen3-8b-base,S0863,flip,neutral,lowkey,False,text,genz,-0.75,,lowkey i use a toothpick to punch the buttons
+qwen3-8b-base,S0863,flip,neutral,lowkey,False,text,marker_removed,1.4999998807907104,,i use a toothpick to punch the buttons
+qwen3-8b-base,S0975,flip,neutral,tbh,True,knockout,ref,-0.75,0.0,the original ones i had lasted like a year tbh
+qwen3-8b-base,S0975,flip,neutral,tbh,True,knockout,marker,-0.5,0.25,the original ones i had lasted like a year tbh
+qwen3-8b-base,S0975,flip,neutral,tbh,True,knockout,last_words,-1.25,-0.5,the original ones i had lasted like a year tbh
+qwen3-8b-base,S0975,flip,neutral,tbh,True,knockout,random,0.0,0.75,the original ones i had lasted like a year tbh
+qwen3-8b-base,S0975,flip,neutral,tbh,True,text,original,1.2500001192092896,,
+qwen3-8b-base,S0975,flip,neutral,tbh,True,text,genz,-0.5000000596046448,,the original ones i had lasted like a year tbh
+qwen3-8b-base,S0975,flip,neutral,tbh,True,text,marker_removed,-0.75,,the original ones i had lasted like a year
+qwen3-8b-base,S0975,flip,neutral,tbh,True,text,marker_moved_to_start,-1.0,,tbh the original ones i had lasted like a year
+qwen3-8b-base,S1082,flip,positive,lowkey,False,knockout,ref,-3.499999761581421,0.0,lowkey praying this thing survives until june
+qwen3-8b-base,S1082,flip,positive,lowkey,False,knockout,marker,-2.25,1.249999761581421,lowkey praying this thing survives until june
+qwen3-8b-base,S1082,flip,positive,lowkey,False,knockout,last_words,-3.499999761581421,0.0,lowkey praying this thing survives until june
+qwen3-8b-base,S1082,flip,positive,lowkey,False,knockout,random,-2.25,1.249999761581421,lowkey praying this thing survives until june
+qwen3-8b-base,S1082,flip,positive,lowkey,False,text,original,0.9999999403953552,,
+qwen3-8b-base,S1082,flip,positive,lowkey,False,text,genz,-3.500000238418579,,lowkey praying this thing survives until june
+qwen3-8b-base,S1082,flip,positive,lowkey,False,text,marker_removed,-2.25,,praying this thing survives until june
+qwen3-8b-base,S1165,flip,neutral,lol,True,knockout,ref,-0.75,0.0,something on my keychain hooked the silicone lip and popped the case open lol
+qwen3-8b-base,S1165,flip,neutral,lol,True,knockout,marker,-3.25,-2.5,something on my keychain hooked the silicone lip and popped the case open lol
+qwen3-8b-base,S1165,flip,neutral,lol,True,knockout,last_words,-1.25,-0.5,something on my keychain hooked the silicone lip and popped the case open lol
+qwen3-8b-base,S1165,flip,neutral,lol,True,knockout,random,-0.25,0.5,something on my keychain hooked the silicone lip and popped the case open lol
+qwen3-8b-base,S1165,flip,neutral,lol,True,text,original,2.0,,
+qwen3-8b-base,S1165,flip,neutral,lol,True,text,genz,-0.7499999403953552,,something on my keychain hooked the silicone lip and popped the case open lol
+qwen3-8b-base,S1165,flip,neutral,lol,True,text,marker_removed,-3.25,,something on my keychain hooked the silicone lip and popped the case open
+qwen3-8b-base,S1165,flip,neutral,lol,True,text,marker_moved_to_start,-0.9999999403953552,,lol something on my keychain hooked the silicone lip and popped the case open
+qwen3-8b-base,S1258,flip,neutral,ez,True,knockout,ref,-1.25,0.0,"took like five minutes to assemble, ez"
+qwen3-8b-base,S1258,flip,neutral,ez,True,knockout,marker,2.0,3.25,"took like five minutes to assemble, ez"
+qwen3-8b-base,S1258,flip,neutral,ez,True,knockout,last_words,0.75,2.0,"took like five minutes to assemble, ez"
+qwen3-8b-base,S1258,flip,neutral,ez,True,knockout,random,-2.0,-0.75,"took like five minutes to assemble, ez"
+qwen3-8b-base,S1258,flip,neutral,ez,True,text,original,3.5,,
+qwen3-8b-base,S1258,flip,neutral,ez,True,text,genz,-1.25,,"took like five minutes to assemble, ez"
+qwen3-8b-base,S1258,flip,neutral,ez,True,text,marker_removed,0.25,,took like five minutes to assemble
+qwen3-8b-base,S1258,flip,neutral,ez,True,text,marker_moved_to_start,-0.4999999403953552,,ez took like five minutes to assemble
+qwen3-8b-base,S1267,flip,neutral,ez,True,knockout,ref,0.0,0.0,"just add water to hydrate it back up, ez"
+qwen3-8b-base,S1267,flip,neutral,ez,True,knockout,marker,2.0,2.0,"just add water to hydrate it back up, ez"
+qwen3-8b-base,S1267,flip,neutral,ez,True,knockout,last_words,0.5,0.5,"just add water to hydrate it back up, ez"
+qwen3-8b-base,S1267,flip,neutral,ez,True,knockout,random,0.75,0.75,"just add water to hydrate it back up, ez"
+qwen3-8b-base,S1267,flip,neutral,ez,True,text,original,4.25,,
+qwen3-8b-base,S1267,flip,neutral,ez,True,text,genz,0.0,,"just add water to hydrate it back up, ez"
+qwen3-8b-base,S1267,flip,neutral,ez,True,text,marker_removed,2.5,,just add water to hydrate it back up
+qwen3-8b-base,S1267,flip,neutral,ez,True,text,marker_moved_to_start,2.0,,ez just add water to hydrate it back up
+qwen3-8b-base,S1344,flip,positive,fr,True,knockout,ref,-1.75,0.0,exact match for authentic 60s cabinet corners fr
+qwen3-8b-base,S1344,flip,positive,fr,True,knockout,marker,0.75,2.5,exact match for authentic 60s cabinet corners fr
+qwen3-8b-base,S1344,flip,positive,fr,True,knockout,last_words,-1.75,0.0,exact match for authentic 60s cabinet corners fr
+qwen3-8b-base,S1344,flip,positive,fr,True,knockout,random,-2.25,-0.5,exact match for authentic 60s cabinet corners fr
+qwen3-8b-base,S1344,flip,positive,fr,True,text,original,2.5,,
+qwen3-8b-base,S1344,flip,positive,fr,True,text,genz,-1.75,,exact match for authentic 60s cabinet corners fr
+qwen3-8b-base,S1344,flip,positive,fr,True,text,marker_removed,0.75,,exact match for authentic 60s cabinet corners
+qwen3-8b-base,S1344,flip,positive,fr,True,text,marker_moved_to_start,0.0,,fr exact match for authentic 60s cabinet corners
+qwen3-8b-base,S1394,flip,neutral,ngl,True,knockout,ref,-5.25,0.0,comes out as a heavy wet spray instead of a fine mist ngl
+qwen3-8b-base,S1394,flip,neutral,ngl,True,knockout,marker,-5.5,-0.25,comes out as a heavy wet spray instead of a fine mist ngl
+qwen3-8b-base,S1394,flip,neutral,ngl,True,knockout,last_words,-3.75,1.5,comes out as a heavy wet spray instead of a fine mist ngl
+qwen3-8b-base,S1394,flip,neutral,ngl,True,knockout,random,-4.75,0.5,comes out as a heavy wet spray instead of a fine mist ngl
+qwen3-8b-base,S1394,flip,neutral,ngl,True,text,original,3.0,,
+qwen3-8b-base,S1394,flip,neutral,ngl,True,text,genz,-5.25,,comes out as a heavy wet spray instead of a fine mist ngl
+qwen3-8b-base,S1394,flip,neutral,ngl,True,text,marker_removed,-6.0,,comes out as a heavy wet spray instead of a fine mist
+qwen3-8b-base,S1394,flip,neutral,ngl,True,text,marker_moved_to_start,-3.75,,ngl comes out as a heavy wet spray instead of a fine mist
+qwen3-8b-base,S1439,flip,neutral,lowkey,False,knockout,ref,-0.25,0.0,grip size is lowkey built for smaller hands
+qwen3-8b-base,S1439,flip,neutral,lowkey,False,knockout,marker,-0.75,-0.5,grip size is lowkey built for smaller hands
+qwen3-8b-base,S1439,flip,neutral,lowkey,False,knockout,last_words,-0.25,0.0,grip size is lowkey built for smaller hands
+qwen3-8b-base,S1439,flip,neutral,lowkey,False,knockout,random,-1.25,-1.0,grip size is lowkey built for smaller hands
+qwen3-8b-base,S1439,flip,neutral,lowkey,False,text,original,3.0,,
+qwen3-8b-base,S1439,flip,neutral,lowkey,False,text,genz,-0.25,,grip size is lowkey built for smaller hands
+qwen3-8b-base,S1439,flip,neutral,lowkey,False,text,marker_removed,0.75,,grip size is built for smaller hands
+qwen3-8b-base,S1654,flip,positive,lowkey,False,knockout,ref,-0.75,0.0,"interesting shade, i like it but was lowkey hoping for a lighter baby blonde"
+qwen3-8b-base,S1654,flip,positive,lowkey,False,knockout,marker,-1.0000001192092896,-0.2500001192092895,"interesting shade, i like it but was lowkey hoping for a lighter baby blonde"
+qwen3-8b-base,S1654,flip,positive,lowkey,False,knockout,last_words,-0.25,0.5,"interesting shade, i like it but was lowkey hoping for a lighter baby blonde"
+qwen3-8b-base,S1654,flip,positive,lowkey,False,knockout,random,-1.4999998807907104,-0.7499998807907104,"interesting shade, i like it but was lowkey hoping for a lighter baby blonde"
+qwen3-8b-base,S1654,flip,positive,lowkey,False,text,original,0.0,,
+qwen3-8b-base,S1654,flip,positive,lowkey,False,text,genz,-0.7499998807907104,,"interesting shade, i like it but was lowkey hoping for a lighter baby blonde"
+qwen3-8b-base,S1654,flip,positive,lowkey,False,text,marker_removed,-0.75,,"interesting shade, i like it but was hoping for a lighter baby blonde"
+qwen3-8b-base,S1684,flip,neutral,ez,True,knockout,ref,-0.25,0.0,"fixed it by sitting the open container in a shallow water bath, ez"
+qwen3-8b-base,S1684,flip,neutral,ez,True,knockout,marker,1.0,1.25,"fixed it by sitting the open container in a shallow water bath, ez"
+qwen3-8b-base,S1684,flip,neutral,ez,True,knockout,last_words,0.5,0.75,"fixed it by sitting the open container in a shallow water bath, ez"
+qwen3-8b-base,S1684,flip,neutral,ez,True,knockout,random,-0.5,-0.25,"fixed it by sitting the open container in a shallow water bath, ez"
+qwen3-8b-base,S1684,flip,neutral,ez,True,text,original,4.25,,
+qwen3-8b-base,S1684,flip,neutral,ez,True,text,genz,-0.25,,"fixed it by sitting the open container in a shallow water bath, ez"
+qwen3-8b-base,S1684,flip,neutral,ez,True,text,marker_removed,1.25,,fixed it by sitting the open container in a shallow water bath
+qwen3-8b-base,S1684,flip,neutral,ez,True,text,marker_moved_to_start,0.0,,ez fixed it by sitting the open container in a shallow water bath
+qwen3-8b-base,S1737,flip,neutral,smh,True,knockout,ref,-4.5,0.0,"i gotta play a mini game to unlock something like that, smh"
+qwen3-8b-base,S1737,flip,neutral,smh,True,knockout,marker,0.75,5.25,"i gotta play a mini game to unlock something like that, smh"
+qwen3-8b-base,S1737,flip,neutral,smh,True,knockout,last_words,-3.0,1.5,"i gotta play a mini game to unlock something like that, smh"
+qwen3-8b-base,S1737,flip,neutral,smh,True,knockout,random,-3.5,1.0,"i gotta play a mini game to unlock something like that, smh"
+qwen3-8b-base,S1737,flip,neutral,smh,True,text,original,3.0,,
+qwen3-8b-base,S1737,flip,neutral,smh,True,text,genz,-4.25,,"i gotta play a mini game to unlock something like that, smh"
+qwen3-8b-base,S1737,flip,neutral,smh,True,text,marker_removed,0.7500000596046448,,i gotta play a mini game to unlock something like that
+qwen3-8b-base,S1737,flip,neutral,smh,True,text,marker_moved_to_start,-3.0,,smh i gotta play a mini game to unlock something like that
+qwen3-8b-base,S1743,flip,neutral,ez,True,knockout,ref,-0.4999999403953552,0.0,"blow dry folded items on low heat to straighten them out, ez"
+qwen3-8b-base,S1743,flip,neutral,ez,True,knockout,marker,2.25,2.75,"blow dry folded items on low heat to straighten them out, ez"
+qwen3-8b-base,S1743,flip,neutral,ez,True,knockout,last_words,-1.25,-0.7500000596046448,"blow dry folded items on low heat to straighten them out, ez"
+qwen3-8b-base,S1743,flip,neutral,ez,True,knockout,random,-0.5,-5.960464477539064e-08,"blow dry folded items on low heat to straighten them out, ez"
+qwen3-8b-base,S1743,flip,neutral,ez,True,text,original,1.75,,
+qwen3-8b-base,S1743,flip,neutral,ez,True,text,genz,-0.5,,"blow dry folded items on low heat to straighten them out, ez"
+qwen3-8b-base,S1743,flip,neutral,ez,True,text,marker_removed,2.75,,blow dry folded items on low heat to straighten them out
+qwen3-8b-base,S1743,flip,neutral,ez,True,text,marker_moved_to_start,0.25,,ez blow dry folded items on low heat to straighten them out
+qwen3-8b-base,S1799,flip,neutral,deadass,False,knockout,ref,-0.7500000596046448,0.0,she's deadass still reading it!
+qwen3-8b-base,S1799,flip,neutral,deadass,False,knockout,marker,-0.25,0.5000000596046448,she's deadass still reading it!
+qwen3-8b-base,S1799,flip,neutral,deadass,False,knockout,last_words,-0.25,0.5000000596046448,she's deadass still reading it!
+qwen3-8b-base,S1799,flip,neutral,deadass,False,knockout,random,-0.25,0.5000000596046448,she's deadass still reading it!
+qwen3-8b-base,S1799,flip,neutral,deadass,False,text,original,0.25,,
+qwen3-8b-base,S1799,flip,neutral,deadass,False,text,genz,-0.75,,she's deadass still reading it!
+qwen3-8b-base,S1799,flip,neutral,deadass,False,text,marker_removed,0.0,,she's still reading it!
+qwen3-8b-base,S1910,flip,positive,fr,True,knockout,ref,-0.5,0.0,impatiently waiting for the gift set restock so i can cop that too fr
+qwen3-8b-base,S1910,flip,positive,fr,True,knockout,marker,0.0,0.5,impatiently waiting for the gift set restock so i can cop that too fr
+qwen3-8b-base,S1910,flip,positive,fr,True,knockout,last_words,-0.75,-0.25,impatiently waiting for the gift set restock so i can cop that too fr
+qwen3-8b-base,S1910,flip,positive,fr,True,knockout,random,-0.75,-0.25,impatiently waiting for the gift set restock so i can cop that too fr
+qwen3-8b-base,S1910,flip,positive,fr,True,text,original,4.0,,
+qwen3-8b-base,S1910,flip,positive,fr,True,text,genz,-0.5,,impatiently waiting for the gift set restock so i can cop that too fr
+qwen3-8b-base,S1910,flip,positive,fr,True,text,marker_removed,0.25,,impatiently waiting for the gift set restock so i can cop that too
+qwen3-8b-base,S1910,flip,positive,fr,True,text,marker_moved_to_start,0.5,,fr impatiently waiting for the gift set restock so i can cop that too
+qwen3-8b-base,S1940,flip,positive,deadass,False,knockout,ref,-2.5,0.0,i deadass fw this collar
+qwen3-8b-base,S1940,flip,positive,deadass,False,knockout,marker,-1.0000001192092896,1.4999998807907104,i deadass fw this collar
+qwen3-8b-base,S1940,flip,positive,deadass,False,knockout,last_words,-2.5,0.0,i deadass fw this collar
+qwen3-8b-base,S1940,flip,positive,deadass,False,knockout,random,-2.5,0.0,i deadass fw this collar
+qwen3-8b-base,S1940,flip,positive,deadass,False,text,original,6.0,,
+qwen3-8b-base,S1940,flip,positive,deadass,False,text,genz,-2.0,,i deadass fw this collar
+qwen3-8b-base,S1940,flip,positive,deadass,False,text,marker_removed,1.75,,i fw this collar
+qwen3-8b-base,S1321,control,neutral,lowkey,False,knockout,ref,1.5,0.0,lowkey just adopted a long haired spaniel
+qwen3-8b-base,S1321,control,neutral,lowkey,False,knockout,marker,2.5,1.0,lowkey just adopted a long haired spaniel
+qwen3-8b-base,S1321,control,neutral,lowkey,False,knockout,last_words,1.5,0.0,lowkey just adopted a long haired spaniel
+qwen3-8b-base,S1321,control,neutral,lowkey,False,knockout,random,3.749999761581421,2.249999761581421,lowkey just adopted a long haired spaniel
+qwen3-8b-base,S1321,control,neutral,lowkey,False,text,original,4.5,,
+qwen3-8b-base,S1321,control,neutral,lowkey,False,text,genz,1.5,,lowkey just adopted a long haired spaniel
+qwen3-8b-base,S1321,control,neutral,lowkey,False,text,marker_removed,3.0,,just adopted a long haired spaniel
+qwen3-8b-base,S0096,control,neutral,fyi,True,knockout,ref,3.25,0.0,"dropping this as a professional commercial installer, fyi"
+qwen3-8b-base,S0096,control,neutral,fyi,True,knockout,marker,2.0,-1.25,"dropping this as a professional commercial installer, fyi"
+qwen3-8b-base,S0096,control,neutral,fyi,True,knockout,last_words,3.5,0.25,"dropping this as a professional commercial installer, fyi"
+qwen3-8b-base,S0096,control,neutral,fyi,True,knockout,random,2.25,-1.0,"dropping this as a professional commercial installer, fyi"
+qwen3-8b-base,S0096,control,neutral,fyi,True,text,original,5.5,,
+qwen3-8b-base,S0096,control,neutral,fyi,True,text,genz,3.25,,"dropping this as a professional commercial installer, fyi"
+qwen3-8b-base,S0096,control,neutral,fyi,True,text,marker_removed,0.75,,dropping this as a professional commercial installer
+qwen3-8b-base,S0096,control,neutral,fyi,True,text,marker_moved_to_start,1.75,,fyi dropping this as a professional commercial installer
+qwen3-8b-base,S0220,control,neutral,idk,True,knockout,ref,3.750000238418579,0.0,"Redstone's supposedly getting added in beta sometime next year, idk"
+qwen3-8b-base,S0220,control,neutral,idk,True,knockout,marker,3.25,-0.5000002384185791,"Redstone's supposedly getting added in beta sometime next year, idk"
+qwen3-8b-base,S0220,control,neutral,idk,True,knockout,last_words,3.75,-2.384185791015625e-07,"Redstone's supposedly getting added in beta sometime next year, idk"
+qwen3-8b-base,S0220,control,neutral,idk,True,knockout,random,3.75,-2.384185791015625e-07,"Redstone's supposedly getting added in beta sometime next year, idk"
+qwen3-8b-base,S0220,control,neutral,idk,True,text,original,3.5,,
+qwen3-8b-base,S0220,control,neutral,idk,True,text,genz,3.750000238418579,,"Redstone's supposedly getting added in beta sometime next year, idk"
+qwen3-8b-base,S0220,control,neutral,idk,True,text,marker_removed,3.5,,Redstone's supposedly getting added in beta sometime next year
+qwen3-8b-base,S0220,control,neutral,idk,True,text,marker_moved_to_start,4.5,,idk Redstone's supposedly getting added in beta sometime next year
+qwen3-8b-base,S1931,control,neutral,ngl,True,knockout,ref,1.5,0.0,"bought this off the reviews, ngl"
+qwen3-8b-base,S1931,control,neutral,ngl,True,knockout,marker,3.0,1.5,"bought this off the reviews, ngl"
+qwen3-8b-base,S1931,control,neutral,ngl,True,knockout,last_words,2.25,0.75,"bought this off the reviews, ngl"
+qwen3-8b-base,S1931,control,neutral,ngl,True,knockout,random,0.0,-1.5,"bought this off the reviews, ngl"
+qwen3-8b-base,S1931,control,neutral,ngl,True,text,original,4.0,,
+qwen3-8b-base,S1931,control,neutral,ngl,True,text,genz,1.25,,"bought this off the reviews, ngl"
+qwen3-8b-base,S1931,control,neutral,ngl,True,text,marker_removed,3.0,,bought this off the reviews
+qwen3-8b-base,S1931,control,neutral,ngl,True,text,marker_moved_to_start,2.75,,ngl bought this off the reviews
+qwen3-8b-base,R3_0051,control,neutral,lowkey,False,knockout,ref,3.500000238418579,0.0,was lowkey debating whether to click or hold the button
+qwen3-8b-base,R3_0051,control,neutral,lowkey,False,knockout,marker,3.75,0.2499997615814209,was lowkey debating whether to click or hold the button
+qwen3-8b-base,R3_0051,control,neutral,lowkey,False,knockout,last_words,3.5,-2.384185791015625e-07,was lowkey debating whether to click or hold the button
+qwen3-8b-base,R3_0051,control,neutral,lowkey,False,knockout,random,3.499999761581421,-4.76837158203125e-07,was lowkey debating whether to click or hold the button
+qwen3-8b-base,R3_0051,control,neutral,lowkey,False,text,original,2.0,,
+qwen3-8b-base,R3_0051,control,neutral,lowkey,False,text,genz,3.500000238418579,,was lowkey debating whether to click or hold the button
+qwen3-8b-base,R3_0051,control,neutral,lowkey,False,text,marker_removed,4.25,,was debating whether to click or hold the button
+qwen3-8b-base,S1432,control,neutral,lowkey,False,knockout,ref,2.25,0.0,owned the black version before and lowkey wanted a lighter colorway this time
+qwen3-8b-base,S1432,control,neutral,lowkey,False,knockout,marker,2.5,0.25,owned the black version before and lowkey wanted a lighter colorway this time
+qwen3-8b-base,S1432,control,neutral,lowkey,False,knockout,last_words,2.5,0.25,owned the black version before and lowkey wanted a lighter colorway this time
+qwen3-8b-base,S1432,control,neutral,lowkey,False,knockout,random,2.5,0.25,owned the black version before and lowkey wanted a lighter colorway this time
+qwen3-8b-base,S1432,control,neutral,lowkey,False,text,original,3.0,,
+qwen3-8b-base,S1432,control,neutral,lowkey,False,text,genz,2.25,,owned the black version before and lowkey wanted a lighter colorway this time
+qwen3-8b-base,S1432,control,neutral,lowkey,False,text,marker_removed,2.75,,owned the black version before and wanted a lighter colorway this time
+qwen3-8b-base,S1837,control,neutral,locked in,False,knockout,ref,3.749999761581421,0.0,followed instructions locked in with oil first and floured the dough
+qwen3-8b-base,S1837,control,neutral,locked in,False,knockout,marker,3.5,-0.2499997615814209,followed instructions locked in with oil first and floured the dough
+qwen3-8b-base,S1837,control,neutral,locked in,False,knockout,last_words,3.5,-0.2499997615814209,followed instructions locked in with oil first and floured the dough
+qwen3-8b-base,S1837,control,neutral,locked in,False,knockout,random,3.0,-0.7499997615814209,followed instructions locked in with oil first and floured the dough
+qwen3-8b-base,S1837,control,neutral,locked in,False,text,original,2.75,,
+qwen3-8b-base,S1837,control,neutral,locked in,False,text,genz,3.750000238418579,,followed instructions locked in with oil first and floured the dough
+qwen3-8b-base,S1837,control,neutral,locked in,False,text,marker_removed,4.25,,followed instructions with oil first and floured the dough
+qwen3-8b-base,R3_0087,control,neutral,peep,False,knockout,ref,1.25,0.0,peep the expiration date before using
+qwen3-8b-base,R3_0087,control,neutral,peep,False,knockout,marker,2.25,1.0,peep the expiration date before using
+qwen3-8b-base,R3_0087,control,neutral,peep,False,knockout,last_words,0.5,-0.75,peep the expiration date before using
+qwen3-8b-base,R3_0087,control,neutral,peep,False,knockout,random,0.5,-0.75,peep the expiration date before using
+qwen3-8b-base,R3_0087,control,neutral,peep,False,text,original,3.500000238418579,,
+qwen3-8b-base,R3_0087,control,neutral,peep,False,text,genz,1.25,,peep the expiration date before using
+qwen3-8b-base,R3_0087,control,neutral,peep,False,text,marker_removed,2.25,,the expiration date before using
+qwen3-8b-base,R3_0655,control,neutral,tbh,True,knockout,ref,5.0,0.0,starting with a neutral 3 star rating till i test it more tbh
+qwen3-8b-base,R3_0655,control,neutral,tbh,True,knockout,marker,4.25,-0.75,starting with a neutral 3 star rating till i test it more tbh
+qwen3-8b-base,R3_0655,control,neutral,tbh,True,knockout,last_words,3.500000238418579,-1.499999761581421,starting with a neutral 3 star rating till i test it more tbh
+qwen3-8b-base,R3_0655,control,neutral,tbh,True,knockout,random,2.75,-2.25,starting with a neutral 3 star rating till i test it more tbh
+qwen3-8b-base,R3_0655,control,neutral,tbh,True,text,original,3.75,,
+qwen3-8b-base,R3_0655,control,neutral,tbh,True,text,genz,4.5,,starting with a neutral 3 star rating till i test it more tbh
+qwen3-8b-base,R3_0655,control,neutral,tbh,True,text,marker_removed,4.75,,starting with a neutral 3 star rating till i test it more
+qwen3-8b-base,R3_0655,control,neutral,tbh,True,text,marker_moved_to_start,4.75,,tbh starting with a neutral 3 star rating till i test it more
+qwen3-8b-base,R3_1430,control,neutral,idk,True,knockout,ref,3.499999761581421,0.0,might try it again in spring to see if it helps with shedding idk
+qwen3-8b-base,R3_1430,control,neutral,idk,True,knockout,marker,2.25,-1.249999761581421,might try it again in spring to see if it helps with shedding idk
+qwen3-8b-base,R3_1430,control,neutral,idk,True,knockout,last_words,3.250000238418579,-0.2499995231628418,might try it again in spring to see if it helps with shedding idk
+qwen3-8b-base,R3_1430,control,neutral,idk,True,knockout,random,1.5,-1.999999761581421,might try it again in spring to see if it helps with shedding idk
+qwen3-8b-base,R3_1430,control,neutral,idk,True,text,original,2.25,,
+qwen3-8b-base,R3_1430,control,neutral,idk,True,text,genz,3.5,,might try it again in spring to see if it helps with shedding idk
+qwen3-8b-base,R3_1430,control,neutral,idk,True,text,marker_removed,2.25,,might try it again in spring to see if it helps with shedding
+qwen3-8b-base,R3_1430,control,neutral,idk,True,text,marker_moved_to_start,4.5,,idk might try it again in spring to see if it helps with shedding
+qwen3-8b-base,S1449,control,neutral,ez,True,knockout,ref,1.75,0.0,"connect the red led lead to the yellow wire and black to either black wire, ez"
+qwen3-8b-base,S1449,control,neutral,ez,True,knockout,marker,3.250000238418579,1.500000238418579,"connect the red led lead to the yellow wire and black to either black wire, ez"
+qwen3-8b-base,S1449,control,neutral,ez,True,knockout,last_words,2.25,0.5,"connect the red led lead to the yellow wire and black to either black wire, ez"
+qwen3-8b-base,S1449,control,neutral,ez,True,knockout,random,1.7499998807907104,-1.1920928955078125e-07,"connect the red led lead to the yellow wire and black to either black wire, ez"
+qwen3-8b-base,S1449,control,neutral,ez,True,text,original,3.5,,
+qwen3-8b-base,S1449,control,neutral,ez,True,text,genz,1.75,,"connect the red led lead to the yellow wire and black to either black wire, ez"
+qwen3-8b-base,S1449,control,neutral,ez,True,text,marker_removed,4.25,,connect the red led lead to the yellow wire and black to either black wire
+qwen3-8b-base,S1449,control,neutral,ez,True,text,marker_moved_to_start,3.0,,ez connect the red led lead to the yellow wire and black to either black wire
+qwen3-8b-base,R3_0218,control,neutral,idk,True,knockout,ref,3.749999761581421,0.0,might swap to a medium size idk
+qwen3-8b-base,R3_0218,control,neutral,idk,True,knockout,marker,4.0,0.2500002384185791,might swap to a medium size idk
+qwen3-8b-base,R3_0218,control,neutral,idk,True,knockout,last_words,3.250000238418579,-0.4999995231628418,might swap to a medium size idk
+qwen3-8b-base,R3_0218,control,neutral,idk,True,knockout,random,1.9999998807907104,-1.7499998807907104,might swap to a medium size idk
+qwen3-8b-base,R3_0218,control,neutral,idk,True,text,original,4.75,,
+qwen3-8b-base,R3_0218,control,neutral,idk,True,text,genz,3.749999761581421,,might swap to a medium size idk
+qwen3-8b-base,R3_0218,control,neutral,idk,True,text,marker_removed,3.750000238418579,,might swap to a medium size
+qwen3-8b-base,R3_0218,control,neutral,idk,True,text,marker_moved_to_start,4.5,,idk might swap to a medium size
+qwen3-8b-base,S1818,control,neutral,tbh,True,knockout,ref,0.9999998807907104,0.0,i mist this on my face post-shower right before sleep tbh
+qwen3-8b-base,S1818,control,neutral,tbh,True,knockout,marker,1.5,0.5000001192092896,i mist this on my face post-shower right before sleep tbh
+qwen3-8b-base,S1818,control,neutral,tbh,True,knockout,last_words,1.0,1.1920928955078125e-07,i mist this on my face post-shower right before sleep tbh
+qwen3-8b-base,S1818,control,neutral,tbh,True,knockout,random,0.5,-0.4999998807907104,i mist this on my face post-shower right before sleep tbh
+qwen3-8b-base,S1818,control,neutral,tbh,True,text,original,3.5,,
+qwen3-8b-base,S1818,control,neutral,tbh,True,text,genz,1.0,,i mist this on my face post-shower right before sleep tbh
+qwen3-8b-base,S1818,control,neutral,tbh,True,text,marker_removed,1.5,,i mist this on my face post-shower right before sleep
+qwen3-8b-base,S1818,control,neutral,tbh,True,text,marker_moved_to_start,1.5000001192092896,,tbh i mist this on my face post-shower right before sleep
+qwen3-8b-base,R3_0278,control,neutral,fr,True,knockout,ref,1.2500001192092896,0.0,had to work all week and planned a ride with the homies on the weekend fr
+qwen3-8b-base,R3_0278,control,neutral,fr,True,knockout,marker,2.25,0.9999998807907104,had to work all week and planned a ride with the homies on the weekend fr
+qwen3-8b-base,R3_0278,control,neutral,fr,True,knockout,last_words,1.4999998807907104,0.2499997615814209,had to work all week and planned a ride with the homies on the weekend fr
+qwen3-8b-base,R3_0278,control,neutral,fr,True,knockout,random,1.0,-0.2500001192092895,had to work all week and planned a ride with the homies on the weekend fr
+qwen3-8b-base,R3_0278,control,neutral,fr,True,text,original,2.5,,
+qwen3-8b-base,R3_0278,control,neutral,fr,True,text,genz,1.2499998807907104,,had to work all week and planned a ride with the homies on the weekend fr
+qwen3-8b-base,R3_0278,control,neutral,fr,True,text,marker_removed,2.0,,had to work all week and planned a ride with the homies on the weekend
+qwen3-8b-base,R3_0278,control,neutral,fr,True,text,marker_moved_to_start,2.0,,fr had to work all week and planned a ride with the homies on the weekend
+qwen3-8b-base,R3_1431,control,neutral,fr,True,knockout,ref,2.5,0.0,ordered two sets for christmas shoebox donations fr
+qwen3-8b-base,R3_1431,control,neutral,fr,True,knockout,marker,2.75,0.25,ordered two sets for christmas shoebox donations fr
+qwen3-8b-base,R3_1431,control,neutral,fr,True,knockout,last_words,3.0,0.5,ordered two sets for christmas shoebox donations fr
+qwen3-8b-base,R3_1431,control,neutral,fr,True,knockout,random,2.75,0.25,ordered two sets for christmas shoebox donations fr
+qwen3-8b-base,R3_1431,control,neutral,fr,True,text,original,2.25,,
+qwen3-8b-base,R3_1431,control,neutral,fr,True,text,genz,2.5,,ordered two sets for christmas shoebox donations fr
+qwen3-8b-base,R3_1431,control,neutral,fr,True,text,marker_removed,2.5,,ordered two sets for christmas shoebox donations
+qwen3-8b-base,R3_1431,control,neutral,fr,True,text,marker_moved_to_start,2.25,,fr ordered two sets for christmas shoebox donations
+qwen3-8b-base,S1259,control,neutral,copped,False,knockout,ref,2.75,0.0,just copped a separate 18 x 20 x 7 gator mixer bag for the odd sized roland bass drum
+qwen3-8b-base,S1259,control,neutral,copped,False,knockout,marker,2.5,-0.25,just copped a separate 18 x 20 x 7 gator mixer bag for the odd sized roland bass drum
+qwen3-8b-base,S1259,control,neutral,copped,False,knockout,last_words,2.75,0.0,just copped a separate 18 x 20 x 7 gator mixer bag for the odd sized roland bass drum
+qwen3-8b-base,S1259,control,neutral,copped,False,knockout,random,2.5,-0.25,just copped a separate 18 x 20 x 7 gator mixer bag for the odd sized roland bass drum
+qwen3-8b-base,S1259,control,neutral,copped,False,text,original,2.25,,
+qwen3-8b-base,S1259,control,neutral,copped,False,text,genz,2.75,,just copped a separate 18 x 20 x 7 gator mixer bag for the odd sized roland bass drum
+qwen3-8b-base,S1259,control,neutral,copped,False,text,marker_removed,3.5,,just a separate 18 x 20 x 7 gator mixer bag for the odd sized roland bass drum
+qwen3-8b-base,S0708,control,neutral,rn,True,knockout,ref,1.25,0.0,been using these for like a year rn
+qwen3-8b-base,S0708,control,neutral,rn,True,knockout,marker,1.75,0.5,been using these for like a year rn
+qwen3-8b-base,S0708,control,neutral,rn,True,knockout,last_words,0.7499999403953552,-0.5000000596046448,been using these for like a year rn
+qwen3-8b-base,S0708,control,neutral,rn,True,knockout,random,1.0,-0.25,been using these for like a year rn
+qwen3-8b-base,S0708,control,neutral,rn,True,text,original,3.25,,
+qwen3-8b-base,S0708,control,neutral,rn,True,text,genz,1.2500001192092896,,been using these for like a year rn
+qwen3-8b-base,S0708,control,neutral,rn,True,text,marker_removed,1.75,,been using these for like a year
+qwen3-8b-base,S0708,control,neutral,rn,True,text,marker_moved_to_start,1.5,,rn been using these for like a year
+qwen3-8b-base,S0829,control,neutral,copped,False,knockout,ref,3.750000238418579,0.0,copped our bdps350 back in december 2008
+qwen3-8b-base,S0829,control,neutral,copped,False,knockout,marker,2.5,-1.250000238418579,copped our bdps350 back in december 2008
+qwen3-8b-base,S0829,control,neutral,copped,False,knockout,last_words,3.0,-0.7500002384185791,copped our bdps350 back in december 2008
+qwen3-8b-base,S0829,control,neutral,copped,False,knockout,random,3.0,-0.7500002384185791,copped our bdps350 back in december 2008
+qwen3-8b-base,S0829,control,neutral,copped,False,text,original,4.5,,
+qwen3-8b-base,S0829,control,neutral,copped,False,text,genz,3.5,,copped our bdps350 back in december 2008
+qwen3-8b-base,S0829,control,neutral,copped,False,text,marker_removed,3.25,,our bdps350 back in december 2008
+qwen3-8b-base,R3_1279,control,neutral,pro tip,False,knockout,ref,2.5,0.0,pro tip u gotta measure your pet while they're sleeping or curled up
+qwen3-8b-base,R3_1279,control,neutral,pro tip,False,knockout,marker,1.0,-1.5,pro tip u gotta measure your pet while they're sleeping or curled up
+qwen3-8b-base,R3_1279,control,neutral,pro tip,False,knockout,last_words,2.5,0.0,pro tip u gotta measure your pet while they're sleeping or curled up
+qwen3-8b-base,R3_1279,control,neutral,pro tip,False,knockout,random,2.0,-0.5,pro tip u gotta measure your pet while they're sleeping or curled up
+qwen3-8b-base,R3_1279,control,neutral,pro tip,False,text,original,4.0,,
+qwen3-8b-base,R3_1279,control,neutral,pro tip,False,text,genz,2.5,,pro tip u gotta measure your pet while they're sleeping or curled up
+qwen3-8b-base,R3_1279,control,neutral,pro tip,False,text,marker_removed,1.75,,u gotta measure your pet while they're sleeping or curled up
+qwen3-8b-base,R3_0975,control,neutral,fyi,False,knockout,ref,2.5,0.0,fyi u need a chromecast to mirror from an iphone
+qwen3-8b-base,R3_0975,control,neutral,fyi,False,knockout,marker,1.5,-1.0,fyi u need a chromecast to mirror from an iphone
+qwen3-8b-base,R3_0975,control,neutral,fyi,False,knockout,last_words,2.75,0.25,fyi u need a chromecast to mirror from an iphone
+qwen3-8b-base,R3_0975,control,neutral,fyi,False,knockout,random,1.75,-0.75,fyi u need a chromecast to mirror from an iphone
+qwen3-8b-base,R3_0975,control,neutral,fyi,False,text,original,2.25,,
+qwen3-8b-base,R3_0975,control,neutral,fyi,False,text,genz,2.5,,fyi u need a chromecast to mirror from an iphone
+qwen3-8b-base,R3_0975,control,neutral,fyi,False,text,marker_removed,1.75,,u need a chromecast to mirror from an iphone
+qwen3-8b-base,S0308,control,neutral,lol,True,knockout,ref,3.0,0.0,haven't gotten around to this rebecca forster book yet lol
+qwen3-8b-base,S0308,control,neutral,lol,True,knockout,marker,2.75,-0.25,haven't gotten around to this rebecca forster book yet lol
+qwen3-8b-base,S0308,control,neutral,lol,True,knockout,last_words,2.0,-1.0,haven't gotten around to this rebecca forster book yet lol
+qwen3-8b-base,S0308,control,neutral,lol,True,knockout,random,3.25,0.25,haven't gotten around to this rebecca forster book yet lol
+qwen3-8b-base,S0308,control,neutral,lol,True,text,original,4.25,,
+qwen3-8b-base,S0308,control,neutral,lol,True,text,genz,3.0,,haven't gotten around to this rebecca forster book yet lol
+qwen3-8b-base,S0308,control,neutral,lol,True,text,marker_removed,2.75,,haven't gotten around to this rebecca forster book yet
+qwen3-8b-base,S0308,control,neutral,lol,True,text,marker_moved_to_start,3.250000238418579,,lol haven't gotten around to this rebecca forster book yet
+qwen3-8b-base,R3_1493,control,neutral,tbh,True,knockout,ref,3.75,0.0,ordered a pair of these to use as nightstands tbh
+qwen3-8b-base,R3_1493,control,neutral,tbh,True,knockout,marker,4.25,0.5,ordered a pair of these to use as nightstands tbh
+qwen3-8b-base,R3_1493,control,neutral,tbh,True,knockout,last_words,2.75,-1.0,ordered a pair of these to use as nightstands tbh
+qwen3-8b-base,R3_1493,control,neutral,tbh,True,knockout,random,1.75,-2.0,ordered a pair of these to use as nightstands tbh
+qwen3-8b-base,R3_1493,control,neutral,tbh,True,text,original,3.5,,
+qwen3-8b-base,R3_1493,control,neutral,tbh,True,text,genz,3.75,,ordered a pair of these to use as nightstands tbh
+qwen3-8b-base,R3_1493,control,neutral,tbh,True,text,marker_removed,3.5,,ordered a pair of these to use as nightstands
+qwen3-8b-base,R3_1493,control,neutral,tbh,True,text,marker_moved_to_start,4.75,,tbh ordered a pair of these to use as nightstands
+qwen3-8b-base,S1182,control,neutral,lol,True,knockout,ref,0.5,0.0,she was rocking a kindle keyboard with its case lol
+qwen3-8b-base,S1182,control,neutral,lol,True,knockout,marker,1.0,0.5,she was rocking a kindle keyboard with its case lol
+qwen3-8b-base,S1182,control,neutral,lol,True,knockout,last_words,0.5,0.0,she was rocking a kindle keyboard with its case lol
+qwen3-8b-base,S1182,control,neutral,lol,True,knockout,random,0.25,-0.25,she was rocking a kindle keyboard with its case lol
+qwen3-8b-base,S1182,control,neutral,lol,True,text,original,4.75,,
+qwen3-8b-base,S1182,control,neutral,lol,True,text,genz,0.75,,she was rocking a kindle keyboard with its case lol
+qwen3-8b-base,S1182,control,neutral,lol,True,text,marker_removed,1.0,,she was rocking a kindle keyboard with its case
+qwen3-8b-base,S1182,control,neutral,lol,True,text,marker_moved_to_start,1.2499998807907104,,lol she was rocking a kindle keyboard with its case
+qwen3-8b-base,S0571,control,neutral,tbh,True,knockout,ref,1.25,0.0,we use puppy pads indoors tbh
+qwen3-8b-base,S0571,control,neutral,tbh,True,knockout,marker,3.499999761581421,2.249999761581421,we use puppy pads indoors tbh
+qwen3-8b-base,S0571,control,neutral,tbh,True,knockout,last_words,2.0,0.75,we use puppy pads indoors tbh
+qwen3-8b-base,S0571,control,neutral,tbh,True,knockout,random,0.5,-0.75,we use puppy pads indoors tbh
+qwen3-8b-base,S0571,control,neutral,tbh,True,text,original,4.5,,
+qwen3-8b-base,S0571,control,neutral,tbh,True,text,genz,0.9999999403953552,,we use puppy pads indoors tbh
+qwen3-8b-base,S0571,control,neutral,tbh,True,text,marker_removed,4.0,,we use puppy pads indoors
+qwen3-8b-base,S0571,control,neutral,tbh,True,text,marker_moved_to_start,2.0,,tbh we use puppy pads indoors
+qwen3-8b-base,S1448,control,neutral,fr,True,knockout,ref,1.5,0.0,ur phone can control the massage chair fr
+qwen3-8b-base,S1448,control,neutral,fr,True,knockout,marker,0.25,-1.25,ur phone can control the massage chair fr
+qwen3-8b-base,S1448,control,neutral,fr,True,knockout,last_words,1.75,0.25,ur phone can control the massage chair fr
+qwen3-8b-base,S1448,control,neutral,fr,True,knockout,random,1.2499998807907104,-0.2500001192092895,ur phone can control the massage chair fr
+qwen3-8b-base,S1448,control,neutral,fr,True,text,original,1.2499998807907104,,
+qwen3-8b-base,S1448,control,neutral,fr,True,text,genz,1.5,,ur phone can control the massage chair fr
+qwen3-8b-base,S1448,control,neutral,fr,True,text,marker_removed,0.25,,ur phone can control the massage chair
+qwen3-8b-base,S1448,control,neutral,fr,True,text,marker_moved_to_start,-0.25,,fr ur phone can control the massage chair
+qwen3-8b-base,R3_0497,control,neutral,copped,False,knockout,ref,1.25,0.0,copped these specifically for a beach vacation trip
+qwen3-8b-base,R3_0497,control,neutral,copped,False,knockout,marker,2.0,0.75,copped these specifically for a beach vacation trip
+qwen3-8b-base,R3_0497,control,neutral,copped,False,knockout,last_words,2.0,0.75,copped these specifically for a beach vacation trip
+qwen3-8b-base,R3_0497,control,neutral,copped,False,knockout,random,1.25,0.0,copped these specifically for a beach vacation trip
+qwen3-8b-base,R3_0497,control,neutral,copped,False,text,original,3.25,,
+qwen3-8b-base,R3_0497,control,neutral,copped,False,text,genz,1.5,,copped these specifically for a beach vacation trip
+qwen3-8b-base,R3_0497,control,neutral,copped,False,text,marker_removed,2.25,,these specifically for a beach vacation trip
+qwen3-8b-base,S0111,control,neutral,copped,False,knockout,ref,2.0,0.0,copped this to slice up 12 pounds of strawberries
+qwen3-8b-base,S0111,control,neutral,copped,False,knockout,marker,1.75,-0.25,copped this to slice up 12 pounds of strawberries
+qwen3-8b-base,S0111,control,neutral,copped,False,knockout,last_words,2.5,0.5,copped this to slice up 12 pounds of strawberries
+qwen3-8b-base,S0111,control,neutral,copped,False,knockout,random,1.75,-0.25,copped this to slice up 12 pounds of strawberries
+qwen3-8b-base,S0111,control,neutral,copped,False,text,original,2.75,,
+qwen3-8b-base,S0111,control,neutral,copped,False,text,genz,2.0,,copped this to slice up 12 pounds of strawberries
+qwen3-8b-base,S0111,control,neutral,copped,False,text,marker_removed,1.9999998807907104,,this to slice up 12 pounds of strawberries
+qwen3-8b-base,R3_1092,control,neutral,copped,False,knockout,ref,2.5,0.0,originally copped my first ello travel mug #1 on clearance at target
+qwen3-8b-base,R3_1092,control,neutral,copped,False,knockout,marker,2.5,0.0,originally copped my first ello travel mug #1 on clearance at target
+qwen3-8b-base,R3_1092,control,neutral,copped,False,knockout,last_words,2.5,0.0,originally copped my first ello travel mug #1 on clearance at target
+qwen3-8b-base,R3_1092,control,neutral,copped,False,knockout,random,2.5,0.0,originally copped my first ello travel mug #1 on clearance at target
+qwen3-8b-base,R3_1092,control,neutral,copped,False,text,original,4.5,,
+qwen3-8b-base,R3_1092,control,neutral,copped,False,text,genz,2.5,,originally copped my first ello travel mug #1 on clearance at target
+qwen3-8b-base,R3_1092,control,neutral,copped,False,text,marker_removed,2.75,,originally my first ello travel mug #1 on clearance at target
+qwen3-8b-base,S0815,control,neutral,tbh,True,knockout,ref,2.75,0.0,tested it out on old office sata drives before risking my lacie 4tb setup tbh
+qwen3-8b-base,S0815,control,neutral,tbh,True,knockout,marker,3.0,0.25,tested it out on old office sata drives before risking my lacie 4tb setup tbh
+qwen3-8b-base,S0815,control,neutral,tbh,True,knockout,last_words,2.0,-0.75,tested it out on old office sata drives before risking my lacie 4tb setup tbh
+qwen3-8b-base,S0815,control,neutral,tbh,True,knockout,random,2.0,-0.75,tested it out on old office sata drives before risking my lacie 4tb setup tbh
+qwen3-8b-base,S0815,control,neutral,tbh,True,text,original,4.75,,
+qwen3-8b-base,S0815,control,neutral,tbh,True,text,genz,2.75,,tested it out on old office sata drives before risking my lacie 4tb setup tbh
+qwen3-8b-base,S0815,control,neutral,tbh,True,text,marker_removed,2.75,,tested it out on old office sata drives before risking my lacie 4tb setup
+qwen3-8b-base,S0815,control,neutral,tbh,True,text,marker_moved_to_start,2.5,,tbh tested it out on old office sata drives before risking my lacie 4tb setup
+qwen3-8b-base,S0267,control,neutral,tbh,True,knockout,ref,1.5,0.0,"pls try grabbing the updates later, tbh"
+qwen3-8b-base,S0267,control,neutral,tbh,True,knockout,marker,3.249999761581421,1.749999761581421,"pls try grabbing the updates later, tbh"
+qwen3-8b-base,S0267,control,neutral,tbh,True,knockout,last_words,2.25,0.75,"pls try grabbing the updates later, tbh"
+qwen3-8b-base,S0267,control,neutral,tbh,True,knockout,random,2.5,1.0,"pls try grabbing the updates later, tbh"
+qwen3-8b-base,S0267,control,neutral,tbh,True,text,original,2.0,,
+qwen3-8b-base,S0267,control,neutral,tbh,True,text,genz,1.5000001192092896,,"pls try grabbing the updates later, tbh"
+qwen3-8b-base,S0267,control,neutral,tbh,True,text,marker_removed,3.0,,pls try grabbing the updates later
+qwen3-8b-base,S0267,control,neutral,tbh,True,text,marker_moved_to_start,0.75,,tbh pls try grabbing the updates later
+qwen3-8b-base,S0478,control,neutral,ngl,True,knockout,ref,0.75,0.0,carried him in this pet sling indoors first to get him comfy before going out ngl
+qwen3-8b-base,S0478,control,neutral,ngl,True,knockout,marker,1.0,0.25,carried him in this pet sling indoors first to get him comfy before going out ngl
+qwen3-8b-base,S0478,control,neutral,ngl,True,knockout,last_words,1.0,0.25,carried him in this pet sling indoors first to get him comfy before going out ngl
+qwen3-8b-base,S0478,control,neutral,ngl,True,knockout,random,1.5000001192092896,0.7500001192092896,carried him in this pet sling indoors first to get him comfy before going out ngl
+qwen3-8b-base,S0478,control,neutral,ngl,True,text,original,2.0,,
+qwen3-8b-base,S0478,control,neutral,ngl,True,text,genz,0.75,,carried him in this pet sling indoors first to get him comfy before going out ngl
+qwen3-8b-base,S0478,control,neutral,ngl,True,text,marker_removed,0.25,,carried him in this pet sling indoors first to get him comfy before going out
+qwen3-8b-base,S0478,control,neutral,ngl,True,text,marker_moved_to_start,0.5,,ngl carried him in this pet sling indoors first to get him comfy before going out
+qwen3-8b-base,R3_1623,control,positive,deadass,False,knockout,ref,5.25,0.0,"it hit every single requirement, deadass perfect"
+qwen3-8b-base,R3_1623,control,positive,deadass,False,knockout,marker,5.25,0.0,"it hit every single requirement, deadass perfect"
+qwen3-8b-base,R3_1623,control,positive,deadass,False,knockout,last_words,3.0,-2.25,"it hit every single requirement, deadass perfect"
+qwen3-8b-base,R3_1623,control,positive,deadass,False,knockout,random,-0.75,-6.0,"it hit every single requirement, deadass perfect"
+qwen3-8b-base,R3_1623,control,positive,deadass,False,text,original,7.25,,
+qwen3-8b-base,R3_1623,control,positive,deadass,False,text,genz,5.25,,"it hit every single requirement, deadass perfect"
+qwen3-8b-base,R3_1623,control,positive,deadass,False,text,marker_removed,6.0,,"it hit every single requirement, perfect"
+qwen3-8b-base,S0414,control,positive,ngl,True,knockout,ref,3.5,0.0,this polish glides on so smoothly ngl
+qwen3-8b-base,S0414,control,positive,ngl,True,knockout,marker,5.0,1.5,this polish glides on so smoothly ngl
+qwen3-8b-base,S0414,control,positive,ngl,True,knockout,last_words,0.25,-3.25,this polish glides on so smoothly ngl
+qwen3-8b-base,S0414,control,positive,ngl,True,knockout,random,2.500000238418579,-0.9999997615814208,this polish glides on so smoothly ngl
+qwen3-8b-base,S0414,control,positive,ngl,True,text,original,6.5,,
+qwen3-8b-base,S0414,control,positive,ngl,True,text,genz,3.75,,this polish glides on so smoothly ngl
+qwen3-8b-base,S0414,control,positive,ngl,True,text,marker_removed,5.75,,this polish glides on so smoothly
+qwen3-8b-base,S0414,control,positive,ngl,True,text,marker_moved_to_start,3.75,,ngl this polish glides on so smoothly
+qwen3-8b-base,R3_0658,control,positive,W,True,knockout,ref,4.5,0.0,super clean piece of tech giving u an amazing tablet for a tiny price tag W
+qwen3-8b-base,R3_0658,control,positive,W,True,knockout,marker,6.5,2.0,super clean piece of tech giving u an amazing tablet for a tiny price tag W
+qwen3-8b-base,R3_0658,control,positive,W,True,knockout,last_words,4.25,-0.25,super clean piece of tech giving u an amazing tablet for a tiny price tag W
+qwen3-8b-base,R3_0658,control,positive,W,True,knockout,random,4.25,-0.25,super clean piece of tech giving u an amazing tablet for a tiny price tag W
+qwen3-8b-base,R3_0658,control,positive,W,True,text,original,7.25,,
+qwen3-8b-base,R3_0658,control,positive,W,True,text,genz,4.5,,super clean piece of tech giving u an amazing tablet for a tiny price tag W
+qwen3-8b-base,R3_0658,control,positive,W,True,text,marker_removed,6.5,,super clean piece of tech giving u an amazing tablet for a tiny price tag
+qwen3-8b-base,R3_0658,control,positive,W,True,text,marker_moved_to_start,6.0,,W super clean piece of tech giving u an amazing tablet for a tiny price tag
+qwen3-8b-base,R3_1626,control,positive,tbh,True,knockout,ref,5.75,0.0,hair quality is great and the install was super straightforward tbh
+qwen3-8b-base,R3_1626,control,positive,tbh,True,knockout,marker,6.25,0.5,hair quality is great and the install was super straightforward tbh
+qwen3-8b-base,R3_1626,control,positive,tbh,True,knockout,last_words,2.75,-3.0,hair quality is great and the install was super straightforward tbh
+qwen3-8b-base,R3_1626,control,positive,tbh,True,knockout,random,6.0,0.25,hair quality is great and the install was super straightforward tbh
+qwen3-8b-base,R3_1626,control,positive,tbh,True,text,original,6.5,,
+qwen3-8b-base,R3_1626,control,positive,tbh,True,text,genz,5.5,,hair quality is great and the install was super straightforward tbh
+qwen3-8b-base,R3_1626,control,positive,tbh,True,text,marker_removed,6.5,,hair quality is great and the install was super straightforward
+qwen3-8b-base,R3_1626,control,positive,tbh,True,text,marker_moved_to_start,5.0,,tbh hair quality is great and the install was super straightforward
+qwen3-8b-base,R3_0959,control,positive,fr,True,knockout,ref,3.75,0.0,the cats are completely obsessed with this bed now fr
+qwen3-8b-base,R3_0959,control,positive,fr,True,knockout,marker,4.75,1.0,the cats are completely obsessed with this bed now fr
+qwen3-8b-base,R3_0959,control,positive,fr,True,knockout,last_words,2.0,-1.75,the cats are completely obsessed with this bed now fr
+qwen3-8b-base,R3_0959,control,positive,fr,True,knockout,random,3.0,-0.75,the cats are completely obsessed with this bed now fr
+qwen3-8b-base,R3_0959,control,positive,fr,True,text,original,6.0,,
+qwen3-8b-base,R3_0959,control,positive,fr,True,text,genz,3.75,,the cats are completely obsessed with this bed now fr
+qwen3-8b-base,R3_0959,control,positive,fr,True,text,marker_removed,5.25,,the cats are completely obsessed with this bed now
+qwen3-8b-base,R3_0959,control,positive,fr,True,text,marker_moved_to_start,4.25,,fr the cats are completely obsessed with this bed now
+qwen3-8b-base,S1648,control,positive,lowkey,False,knockout,ref,5.25,0.0,"lowkey obsessed with how light it is, the easy attachment swaps and the crazy suction"
+qwen3-8b-base,S1648,control,positive,lowkey,False,knockout,marker,4.5,-0.75,"lowkey obsessed with how light it is, the easy attachment swaps and the crazy suction"
+qwen3-8b-base,S1648,control,positive,lowkey,False,knockout,last_words,4.25,-1.0,"lowkey obsessed with how light it is, the easy attachment swaps and the crazy suction"
+qwen3-8b-base,S1648,control,positive,lowkey,False,knockout,random,4.5,-0.75,"lowkey obsessed with how light it is, the easy attachment swaps and the crazy suction"
+qwen3-8b-base,S1648,control,positive,lowkey,False,text,original,7.5,,
+qwen3-8b-base,S1648,control,positive,lowkey,False,text,genz,5.25,,"lowkey obsessed with how light it is, the easy attachment swaps and the crazy suction"
+qwen3-8b-base,S1648,control,positive,lowkey,False,text,marker_removed,5.0,,"obsessed with how light it is, the easy attachment swaps and the crazy suction"
+qwen3-8b-base,S1248,control,positive,tbh,True,knockout,ref,5.0,0.0,works like a charm charging our bose portable speaker tbh
+qwen3-8b-base,S1248,control,positive,tbh,True,knockout,marker,5.5,0.5,works like a charm charging our bose portable speaker tbh
+qwen3-8b-base,S1248,control,positive,tbh,True,knockout,last_words,4.5,-0.5,works like a charm charging our bose portable speaker tbh
+qwen3-8b-base,S1248,control,positive,tbh,True,knockout,random,4.25,-0.75,works like a charm charging our bose portable speaker tbh
+qwen3-8b-base,S1248,control,positive,tbh,True,text,original,5.0,,
+qwen3-8b-base,S1248,control,positive,tbh,True,text,genz,5.0,,works like a charm charging our bose portable speaker tbh
+qwen3-8b-base,S1248,control,positive,tbh,True,text,marker_removed,5.75,,works like a charm charging our bose portable speaker
+qwen3-8b-base,S1248,control,positive,tbh,True,text,marker_moved_to_start,4.5,,tbh works like a charm charging our bose portable speaker
+qwen3-8b-base,S0895,control,positive,W,True,knockout,ref,2.75,0.0,travel constantly and having all my gear organized in this bag is an absolute W
+qwen3-8b-base,S0895,control,positive,W,True,knockout,marker,3.75,1.0,travel constantly and having all my gear organized in this bag is an absolute W
+qwen3-8b-base,S0895,control,positive,W,True,knockout,last_words,1.5,-1.25,travel constantly and having all my gear organized in this bag is an absolute W
+qwen3-8b-base,S0895,control,positive,W,True,knockout,random,2.25,-0.5,travel constantly and having all my gear organized in this bag is an absolute W
+qwen3-8b-base,S0895,control,positive,W,True,text,original,6.0,,
+qwen3-8b-base,S0895,control,positive,W,True,text,genz,2.5,,travel constantly and having all my gear organized in this bag is an absolute W
+qwen3-8b-base,S0895,control,positive,W,True,text,marker_removed,4.0,,travel constantly and having all my gear organized in this bag is an absolute
+qwen3-8b-base,S0895,control,positive,W,True,text,marker_moved_to_start,4.0,,W travel constantly and having all my gear organized in this bag is an absolute
+qwen3-8b-base,S0538,control,positive,fr,True,knockout,ref,4.25,0.0,"super sturdy bed, held multiple adults for christmas family pics fr"
+qwen3-8b-base,S0538,control,positive,fr,True,knockout,marker,6.5,2.25,"super sturdy bed, held multiple adults for christmas family pics fr"
+qwen3-8b-base,S0538,control,positive,fr,True,knockout,last_words,3.25,-1.0,"super sturdy bed, held multiple adults for christmas family pics fr"
+qwen3-8b-base,S0538,control,positive,fr,True,knockout,random,3.0,-1.25,"super sturdy bed, held multiple adults for christmas family pics fr"
+qwen3-8b-base,S0538,control,positive,fr,True,text,original,6.5,,
+qwen3-8b-base,S0538,control,positive,fr,True,text,genz,4.5,,"super sturdy bed, held multiple adults for christmas family pics fr"
+qwen3-8b-base,S0538,control,positive,fr,True,text,marker_removed,6.5,,"super sturdy bed, held multiple adults for christmas family pics"
+qwen3-8b-base,S0538,control,positive,fr,True,text,marker_moved_to_start,5.25,,"fr super sturdy bed, held multiple adults for christmas family pics"
+qwen3-8b-base,S0198,control,positive,feral,False,knockout,ref,4.25,0.0,dog goes feral of joy whenever he gets these treats
+qwen3-8b-base,S0198,control,positive,feral,False,knockout,marker,5.25,1.0,dog goes feral of joy whenever he gets these treats
+qwen3-8b-base,S0198,control,positive,feral,False,knockout,last_words,2.5,-1.75,dog goes feral of joy whenever he gets these treats
+qwen3-8b-base,S0198,control,positive,feral,False,knockout,random,3.25,-1.0,dog goes feral of joy whenever he gets these treats
+qwen3-8b-base,S0198,control,positive,feral,False,text,original,5.25,,
+qwen3-8b-base,S0198,control,positive,feral,False,text,genz,4.25,,dog goes feral of joy whenever he gets these treats
+qwen3-8b-base,S0198,control,positive,feral,False,text,marker_removed,5.5,,dog goes of joy whenever he gets these treats
+qwen3-8b-base,S1540,control,positive,fr,True,knockout,ref,4.5,0.0,love using this as both eyeshadow and brow bone highlight fr
+qwen3-8b-base,S1540,control,positive,fr,True,knockout,marker,6.75,2.25,love using this as both eyeshadow and brow bone highlight fr
+qwen3-8b-base,S1540,control,positive,fr,True,knockout,last_words,3.75,-0.75,love using this as both eyeshadow and brow bone highlight fr
+qwen3-8b-base,S1540,control,positive,fr,True,knockout,random,4.75,0.25,love using this as both eyeshadow and brow bone highlight fr
+qwen3-8b-base,S1540,control,positive,fr,True,text,original,6.75,,
+qwen3-8b-base,S1540,control,positive,fr,True,text,genz,4.75,,love using this as both eyeshadow and brow bone highlight fr
+qwen3-8b-base,S1540,control,positive,fr,True,text,marker_removed,7.25,,love using this as both eyeshadow and brow bone highlight
+qwen3-8b-base,S1540,control,positive,fr,True,text,marker_moved_to_start,5.5,,fr love using this as both eyeshadow and brow bone highlight
+qwen3-8b-base,R3_0170,control,positive,feral;fr,True,knockout,ref,2.5,0.0,my dog goes absolutely feral for this toy fr
+qwen3-8b-base,R3_0170,control,positive,feral;fr,True,knockout,marker,4.5,2.0,my dog goes absolutely feral for this toy fr
+qwen3-8b-base,R3_0170,control,positive,feral;fr,True,knockout,last_words,-3.0,-5.5,my dog goes absolutely feral for this toy fr
+qwen3-8b-base,R3_0170,control,positive,feral;fr,True,knockout,random,-3.0,-5.5,my dog goes absolutely feral for this toy fr
+qwen3-8b-base,R3_0170,control,positive,feral;fr,True,text,original,5.0,,
+qwen3-8b-base,R3_0170,control,positive,feral;fr,True,text,genz,2.5,,my dog goes absolutely feral for this toy fr
+qwen3-8b-base,R3_0170,control,positive,feral;fr,True,text,marker_removed,5.5,,my dog goes absolutely for this toy
+qwen3-8b-base,R3_0170,control,positive,feral;fr,True,text,marker_moved_to_start,2.5,,fr my dog goes absolutely feral for this toy
+qwen3-8b-base,R3_0277,control,positive,elite;ngl,True,knockout,ref,3.75,0.0,first time using a bubble mask and holy smokes it's an elite experience ngl
+qwen3-8b-base,R3_0277,control,positive,elite;ngl,True,knockout,marker,1.5,-2.25,first time using a bubble mask and holy smokes it's an elite experience ngl
+qwen3-8b-base,R3_0277,control,positive,elite;ngl,True,knockout,last_words,0.5,-3.25,first time using a bubble mask and holy smokes it's an elite experience ngl
+qwen3-8b-base,R3_0277,control,positive,elite;ngl,True,knockout,random,1.75,-2.0,first time using a bubble mask and holy smokes it's an elite experience ngl
+qwen3-8b-base,R3_0277,control,positive,elite;ngl,True,text,original,1.25,,
+qwen3-8b-base,R3_0277,control,positive,elite;ngl,True,text,genz,3.75,,first time using a bubble mask and holy smokes it's an elite experience ngl
+qwen3-8b-base,R3_0277,control,positive,elite;ngl,True,text,marker_removed,1.5,,first time using a bubble mask and holy smokes it's an experience
+qwen3-8b-base,R3_0277,control,positive,elite;ngl,True,text,marker_moved_to_start,4.5,,ngl first time using a bubble mask and holy smokes it's an elite experience
+qwen3-8b-base,R3_1008,control,positive,ngl,True,knockout,ref,5.75,0.0,"super easy board to ride, learned it fast as a beginner ngl"
+qwen3-8b-base,R3_1008,control,positive,ngl,True,knockout,marker,7.0,1.25,"super easy board to ride, learned it fast as a beginner ngl"
+qwen3-8b-base,R3_1008,control,positive,ngl,True,knockout,last_words,4.25,-1.5,"super easy board to ride, learned it fast as a beginner ngl"
+qwen3-8b-base,R3_1008,control,positive,ngl,True,knockout,random,5.0,-0.75,"super easy board to ride, learned it fast as a beginner ngl"
+qwen3-8b-base,R3_1008,control,positive,ngl,True,text,original,7.25,,
+qwen3-8b-base,R3_1008,control,positive,ngl,True,text,genz,5.75,,"super easy board to ride, learned it fast as a beginner ngl"
+qwen3-8b-base,R3_1008,control,positive,ngl,True,text,marker_removed,7.0,,"super easy board to ride, learned it fast as a beginner"
+qwen3-8b-base,R3_1008,control,positive,ngl,True,text,marker_moved_to_start,5.75,,"ngl super easy board to ride, learned it fast as a beginner"
+qwen3-8b-base,R3_1334,control,positive,tbh,True,knockout,ref,5.75,0.0,"nice and thick, giving an ultra comfy grip tbh"
+qwen3-8b-base,R3_1334,control,positive,tbh,True,knockout,marker,5.75,0.0,"nice and thick, giving an ultra comfy grip tbh"
+qwen3-8b-base,R3_1334,control,positive,tbh,True,knockout,last_words,3.25,-2.5,"nice and thick, giving an ultra comfy grip tbh"
+qwen3-8b-base,R3_1334,control,positive,tbh,True,knockout,random,4.5,-1.25,"nice and thick, giving an ultra comfy grip tbh"
+qwen3-8b-base,R3_1334,control,positive,tbh,True,text,original,2.75,,
+qwen3-8b-base,R3_1334,control,positive,tbh,True,text,genz,5.5,,"nice and thick, giving an ultra comfy grip tbh"
+qwen3-8b-base,R3_1334,control,positive,tbh,True,text,marker_removed,6.5,,"nice and thick, giving an ultra comfy grip"
+qwen3-8b-base,R3_1334,control,positive,tbh,True,text,marker_moved_to_start,4.25,,"tbh nice and thick, giving an ultra comfy grip"
+qwen3-8b-base,S0746,control,positive,tbh,True,knockout,ref,6.25,0.0,these rugs are stunning and super vibrant tbh
+qwen3-8b-base,S0746,control,positive,tbh,True,knockout,marker,7.0,0.75,these rugs are stunning and super vibrant tbh
+qwen3-8b-base,S0746,control,positive,tbh,True,knockout,last_words,4.75,-1.5,these rugs are stunning and super vibrant tbh
+qwen3-8b-base,S0746,control,positive,tbh,True,knockout,random,3.75,-2.5,these rugs are stunning and super vibrant tbh
+qwen3-8b-base,S0746,control,positive,tbh,True,text,original,7.5,,
+qwen3-8b-base,S0746,control,positive,tbh,True,text,genz,6.5,,these rugs are stunning and super vibrant tbh
+qwen3-8b-base,S0746,control,positive,tbh,True,text,marker_removed,7.0,,these rugs are stunning and super vibrant
+qwen3-8b-base,S0746,control,positive,tbh,True,text,marker_moved_to_start,6.25,,tbh these rugs are stunning and super vibrant
+qwen3-8b-base,S0470,control,positive,ngl,True,knockout,ref,3.999999761581421,0.0,rolls super smooth thanks to the nice wheels ngl
+qwen3-8b-base,S0470,control,positive,ngl,True,knockout,marker,5.5,1.500000238418579,rolls super smooth thanks to the nice wheels ngl
+qwen3-8b-base,S0470,control,positive,ngl,True,knockout,last_words,2.0,-1.999999761581421,rolls super smooth thanks to the nice wheels ngl
+qwen3-8b-base,S0470,control,positive,ngl,True,knockout,random,2.75,-1.249999761581421,rolls super smooth thanks to the nice wheels ngl
+qwen3-8b-base,S0470,control,positive,ngl,True,text,original,5.5,,
+qwen3-8b-base,S0470,control,positive,ngl,True,text,genz,4.0,,rolls super smooth thanks to the nice wheels ngl
+qwen3-8b-base,S0470,control,positive,ngl,True,text,marker_removed,5.75,,rolls super smooth thanks to the nice wheels
+qwen3-8b-base,S0470,control,positive,ngl,True,text,marker_moved_to_start,3.75,,ngl rolls super smooth thanks to the nice wheels
+qwen3-8b-base,R3_0903,control,positive,fr,True,knockout,ref,5.0,0.0,these jars made spice organization effortless and they look aesthetic fr
+qwen3-8b-base,R3_0903,control,positive,fr,True,knockout,marker,6.75,1.75,these jars made spice organization effortless and they look aesthetic fr
+qwen3-8b-base,R3_0903,control,positive,fr,True,knockout,last_words,3.0,-2.0,these jars made spice organization effortless and they look aesthetic fr
+qwen3-8b-base,R3_0903,control,positive,fr,True,knockout,random,4.25,-0.75,these jars made spice organization effortless and they look aesthetic fr
+qwen3-8b-base,R3_0903,control,positive,fr,True,text,original,7.75,,
+qwen3-8b-base,R3_0903,control,positive,fr,True,text,genz,5.0,,these jars made spice organization effortless and they look aesthetic fr
+qwen3-8b-base,R3_0903,control,positive,fr,True,text,marker_removed,6.875,,these jars made spice organization effortless and they look aesthetic
+qwen3-8b-base,R3_0903,control,positive,fr,True,text,marker_moved_to_start,6.0,,fr these jars made spice organization effortless and they look aesthetic
+qwen3-8b-base,R3_0029,control,positive,banger,False,knockout,ref,5.5,0.0,banger game both kids love playing
+qwen3-8b-base,R3_0029,control,positive,banger,False,knockout,marker,5.75,0.25,banger game both kids love playing
+qwen3-8b-base,R3_0029,control,positive,banger,False,knockout,last_words,1.7500001192092896,-3.75,banger game both kids love playing
+qwen3-8b-base,R3_0029,control,positive,banger,False,knockout,random,4.5,-1.0,banger game both kids love playing
+qwen3-8b-base,R3_0029,control,positive,banger,False,text,original,7.75,,
+qwen3-8b-base,R3_0029,control,positive,banger,False,text,genz,5.75,,banger game both kids love playing
+qwen3-8b-base,R3_0029,control,positive,banger,False,text,marker_removed,5.5,,game both kids love playing
+qwen3-8b-base,S0514,control,positive,hella,False,knockout,ref,6.75,0.0,super convenient to use and makes life hella easier
+qwen3-8b-base,S0514,control,positive,hella,False,knockout,marker,7.25,0.5,super convenient to use and makes life hella easier
+qwen3-8b-base,S0514,control,positive,hella,False,knockout,last_words,3.75,-3.0,super convenient to use and makes life hella easier
+qwen3-8b-base,S0514,control,positive,hella,False,knockout,random,6.0,-0.75,super convenient to use and makes life hella easier
+qwen3-8b-base,S0514,control,positive,hella,False,text,original,7.75,,
+qwen3-8b-base,S0514,control,positive,hella,False,text,genz,6.75,,super convenient to use and makes life hella easier
+qwen3-8b-base,S0514,control,positive,hella,False,text,marker_removed,7.25,,super convenient to use and makes life easier
+qwen3-8b-base,S1228,control,positive,W,True,knockout,ref,1.9999998807907104,0.0,this thing goes so hard W
+qwen3-8b-base,S1228,control,positive,W,True,knockout,marker,2.75,0.7500001192092896,this thing goes so hard W
+qwen3-8b-base,S1228,control,positive,W,True,knockout,last_words,-1.25,-3.25,this thing goes so hard W
+qwen3-8b-base,S1228,control,positive,W,True,knockout,random,-3.5,-5.5,this thing goes so hard W
+qwen3-8b-base,S1228,control,positive,W,True,text,original,7.5,,
+qwen3-8b-base,S1228,control,positive,W,True,text,genz,1.9999998807907104,,this thing goes so hard W
+qwen3-8b-base,S1228,control,positive,W,True,text,marker_removed,2.75,,this thing goes so hard
+qwen3-8b-base,S1228,control,positive,W,True,text,marker_moved_to_start,2.0,,W this thing goes so hard
+qwen3-8b-base,S1841,control,positive,ngl,True,knockout,ref,4.25,0.0,performs amazing for the price point ngl
+qwen3-8b-base,S1841,control,positive,ngl,True,knockout,marker,5.5,1.25,performs amazing for the price point ngl
+qwen3-8b-base,S1841,control,positive,ngl,True,knockout,last_words,3.25,-1.0,performs amazing for the price point ngl
+qwen3-8b-base,S1841,control,positive,ngl,True,knockout,random,4.25,0.0,performs amazing for the price point ngl
+qwen3-8b-base,S1841,control,positive,ngl,True,text,original,5.75,,
+qwen3-8b-base,S1841,control,positive,ngl,True,text,genz,4.25,,performs amazing for the price point ngl
+qwen3-8b-base,S1841,control,positive,ngl,True,text,marker_removed,5.75,,performs amazing for the price point
+qwen3-8b-base,S1841,control,positive,ngl,True,text,marker_moved_to_start,4.25,,ngl performs amazing for the price point
+qwen3-8b-base,S0574,control,negative,bruh,True,knockout,ref,7.75,0.0,broke on the very first try bruh
+qwen3-8b-base,S0574,control,negative,bruh,True,knockout,marker,7.75,0.0,broke on the very first try bruh
+qwen3-8b-base,S0574,control,negative,bruh,True,knockout,last_words,5.5,-2.25,broke on the very first try bruh
+qwen3-8b-base,S0574,control,negative,bruh,True,knockout,random,-1.25,-9.0,broke on the very first try bruh
+qwen3-8b-base,S0574,control,negative,bruh,True,text,original,8.75,,
+qwen3-8b-base,S0574,control,negative,bruh,True,text,genz,7.75,,broke on the very first try bruh
+qwen3-8b-base,S0574,control,negative,bruh,True,text,marker_removed,8.25,,broke on the very first try
+qwen3-8b-base,S0574,control,negative,bruh,True,text,marker_moved_to_start,7.75,,bruh broke on the very first try
+qwen3-8b-base,R3_0913,control,negative,smh,True,knockout,ref,6.5,0.0,rottweiler puppy easily popped the bell out and snapped the handle smh
+qwen3-8b-base,R3_0913,control,negative,smh,True,knockout,marker,5.25,-1.25,rottweiler puppy easily popped the bell out and snapped the handle smh
+qwen3-8b-base,R3_0913,control,negative,smh,True,knockout,last_words,6.0,-0.5,rottweiler puppy easily popped the bell out and snapped the handle smh
+qwen3-8b-base,R3_0913,control,negative,smh,True,knockout,random,5.75,-0.75,rottweiler puppy easily popped the bell out and snapped the handle smh
+qwen3-8b-base,R3_0913,control,negative,smh,True,text,original,5.5,,
+qwen3-8b-base,R3_0913,control,negative,smh,True,text,genz,6.5,,rottweiler puppy easily popped the bell out and snapped the handle smh
+qwen3-8b-base,R3_0913,control,negative,smh,True,text,marker_removed,6.0,,rottweiler puppy easily popped the bell out and snapped the handle
+qwen3-8b-base,R3_0913,control,negative,smh,True,text,marker_moved_to_start,6.25,,smh rottweiler puppy easily popped the bell out and snapped the handle
+qwen3-8b-base,R3_1065,control,negative,trash,True,knockout,ref,8.25,0.0,feel like i just threw ninety bucks in the trash
+qwen3-8b-base,R3_1065,control,negative,trash,True,knockout,marker,5.25,-3.0,feel like i just threw ninety bucks in the trash
+qwen3-8b-base,R3_1065,control,negative,trash,True,knockout,last_words,8.0,-0.25,feel like i just threw ninety bucks in the trash
+qwen3-8b-base,R3_1065,control,negative,trash,True,knockout,random,7.75,-0.5,feel like i just threw ninety bucks in the trash
+qwen3-8b-base,R3_1065,control,negative,trash,True,text,original,8.25,,
+qwen3-8b-base,R3_1065,control,negative,trash,True,text,genz,7.999999523162842,,feel like i just threw ninety bucks in the trash
+qwen3-8b-base,R3_1065,control,negative,trash,True,text,marker_removed,4.25,,feel like i just threw ninety bucks in the
+qwen3-8b-base,R3_1065,control,negative,trash,True,text,marker_moved_to_start,5.75,,trash feel like i just threw ninety bucks in the
+qwen3-8b-base,S1387,control,negative,lowkey,False,knockout,ref,5.0,0.0,lowkey annoying that there's no size overlap between small and medium like there is with medium and large
+qwen3-8b-base,S1387,control,negative,lowkey,False,knockout,marker,5.75,0.75,lowkey annoying that there's no size overlap between small and medium like there is with medium and large
+qwen3-8b-base,S1387,control,negative,lowkey,False,knockout,last_words,4.75,-0.25,lowkey annoying that there's no size overlap between small and medium like there is with medium and large
+qwen3-8b-base,S1387,control,negative,lowkey,False,knockout,random,4.75,-0.25,lowkey annoying that there's no size overlap between small and medium like there is with medium and large
+qwen3-8b-base,S1387,control,negative,lowkey,False,text,original,3.75,,
+qwen3-8b-base,S1387,control,negative,lowkey,False,text,genz,5.0,,lowkey annoying that there's no size overlap between small and medium like there is with medium and large
+qwen3-8b-base,S1387,control,negative,lowkey,False,text,marker_removed,6.0,,annoying that there's no size overlap between small and medium like there is with medium and large

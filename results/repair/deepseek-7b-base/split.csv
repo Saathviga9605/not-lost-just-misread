@@ -1,0 +1,2307 @@
+sample_id,source,original_sentiment,split
+S0002,DynaSent,positive,test
+S0005,Amazon Reviews 2023,negative,test
+S0009,DynaSent,positive,train
+S0010,Amazon Reviews 2023,negative,train
+S0011,Amazon Reviews 2023,neutral,train
+S0012,DynaSent,positive,train
+S0015,Amazon Reviews 2023,positive,test
+S0016,DynaSent,negative,test
+S0026,Amazon Reviews 2023,negative,train
+S0027,DynaSent,positive,train
+S0029,DynaSent,positive,train
+S0032,Amazon Reviews 2023,positive,train
+S0034,DynaSent,negative,train
+S0035,DynaSent,neutral,test
+S0037,Amazon Reviews 2023,negative,train
+S0040,Amazon Reviews 2023,positive,train
+S0043,DynaSent,neutral,train
+S0045,Amazon Reviews 2023,neutral,test
+S0048,DynaSent,neutral,train
+S0051,DynaSent,positive,train
+S0052,Amazon Reviews 2023,positive,train
+S0053,Amazon Reviews 2023,neutral,train
+S0054,Amazon Reviews 2023,negative,train
+S0055,DynaSent,positive,train
+S0060,Amazon Reviews 2023,negative,train
+S0061,Amazon Reviews 2023,negative,train
+S0064,DynaSent,negative,train
+S0065,DynaSent,positive,train
+S0067,Amazon Reviews 2023,neutral,train
+S0070,DynaSent,negative,train
+S0073,Amazon Reviews 2023,negative,train
+S0075,DynaSent,positive,train
+S0076,Amazon Reviews 2023,positive,train
+S0077,DynaSent,neutral,train
+S0078,Amazon Reviews 2023,positive,train
+S0079,Amazon Reviews 2023,positive,train
+S0081,DynaSent,neutral,train
+S0083,Amazon Reviews 2023,negative,train
+S0084,Amazon Reviews 2023,negative,test
+S0085,Amazon Reviews 2023,positive,train
+S0087,DynaSent,neutral,train
+S0088,DynaSent,negative,train
+S0089,DynaSent,neutral,train
+S0090,DynaSent,neutral,train
+S0091,Amazon Reviews 2023,negative,train
+S0094,DynaSent,negative,train
+S0096,Amazon Reviews 2023,neutral,train
+S0098,Amazon Reviews 2023,positive,train
+S0106,DynaSent,positive,test
+S0107,DynaSent,positive,train
+S0108,DynaSent,positive,test
+S0109,DynaSent,positive,train
+S0110,Amazon Reviews 2023,negative,train
+S0111,Amazon Reviews 2023,neutral,train
+S0112,DynaSent,neutral,train
+S0113,DynaSent,negative,train
+S0114,DynaSent,negative,train
+S0115,DynaSent,negative,train
+S0116,DynaSent,neutral,test
+S0118,DynaSent,positive,train
+S0120,Amazon Reviews 2023,positive,test
+S0121,Amazon Reviews 2023,neutral,test
+S0123,DynaSent,negative,test
+S0125,DynaSent,neutral,train
+S0126,DynaSent,negative,train
+S0130,Amazon Reviews 2023,positive,train
+S0134,Amazon Reviews 2023,positive,test
+S0136,DynaSent,negative,train
+S0138,DynaSent,positive,train
+S0139,DynaSent,neutral,train
+S0145,DynaSent,negative,train
+S0146,DynaSent,positive,train
+S0147,Amazon Reviews 2023,negative,train
+S0148,Amazon Reviews 2023,negative,train
+S0151,DynaSent,positive,train
+S0152,Amazon Reviews 2023,negative,train
+S0153,DynaSent,negative,train
+S0154,Amazon Reviews 2023,negative,train
+S0157,Amazon Reviews 2023,positive,train
+S0158,Amazon Reviews 2023,positive,train
+S0161,Amazon Reviews 2023,positive,train
+S0162,DynaSent,negative,train
+S0164,Amazon Reviews 2023,negative,train
+S0166,DynaSent,positive,train
+S0167,DynaSent,positive,train
+S0172,Amazon Reviews 2023,negative,train
+S0173,Amazon Reviews 2023,negative,train
+S0174,DynaSent,negative,train
+S0175,Amazon Reviews 2023,negative,train
+S0177,DynaSent,positive,train
+S0178,DynaSent,negative,train
+S0181,DynaSent,positive,train
+S0182,DynaSent,neutral,train
+S0183,Amazon Reviews 2023,positive,train
+S0185,DynaSent,positive,train
+S0186,DynaSent,negative,train
+S0187,DynaSent,neutral,train
+S0188,DynaSent,negative,train
+S0189,DynaSent,negative,train
+S0190,Amazon Reviews 2023,neutral,train
+S0191,Amazon Reviews 2023,neutral,train
+S0195,DynaSent,neutral,train
+S0196,Amazon Reviews 2023,negative,train
+S0198,Amazon Reviews 2023,positive,train
+S0200,DynaSent,negative,train
+S0204,DynaSent,positive,train
+S0207,Amazon Reviews 2023,positive,train
+S0208,Amazon Reviews 2023,negative,train
+S0211,Amazon Reviews 2023,neutral,test
+S0214,Amazon Reviews 2023,negative,train
+S0217,Amazon Reviews 2023,positive,train
+S0218,DynaSent,positive,test
+S0220,Amazon Reviews 2023,neutral,train
+S0223,DynaSent,negative,train
+S0225,DynaSent,negative,train
+S0226,Amazon Reviews 2023,neutral,test
+S0227,Amazon Reviews 2023,negative,test
+S0229,Amazon Reviews 2023,positive,train
+S0230,DynaSent,neutral,train
+S0234,DynaSent,negative,test
+S0235,DynaSent,positive,train
+S0236,Amazon Reviews 2023,positive,train
+S0238,Amazon Reviews 2023,neutral,train
+S0239,Amazon Reviews 2023,positive,train
+S0242,DynaSent,negative,train
+S0243,Amazon Reviews 2023,positive,train
+S0244,DynaSent,neutral,train
+S0245,DynaSent,negative,test
+S0247,Amazon Reviews 2023,neutral,train
+S0249,DynaSent,neutral,train
+S0250,Amazon Reviews 2023,negative,train
+S0252,Amazon Reviews 2023,positive,test
+S0253,DynaSent,neutral,train
+S0255,Amazon Reviews 2023,negative,test
+S0256,Amazon Reviews 2023,negative,train
+S0258,DynaSent,positive,test
+S0259,DynaSent,negative,train
+S0260,DynaSent,neutral,train
+S0262,DynaSent,neutral,train
+S0263,DynaSent,negative,train
+S0264,DynaSent,positive,train
+S0265,DynaSent,negative,test
+S0266,Amazon Reviews 2023,negative,train
+S0267,Amazon Reviews 2023,neutral,train
+S0268,Amazon Reviews 2023,negative,test
+S0269,Amazon Reviews 2023,negative,train
+S0270,DynaSent,negative,train
+S0272,Amazon Reviews 2023,negative,train
+S0273,DynaSent,neutral,train
+S0275,DynaSent,positive,train
+S0276,DynaSent,positive,test
+S0278,DynaSent,positive,train
+S0279,DynaSent,neutral,train
+S0280,DynaSent,negative,train
+S0283,Amazon Reviews 2023,negative,test
+S0286,DynaSent,positive,train
+S0287,DynaSent,negative,test
+S0289,DynaSent,positive,test
+S0290,DynaSent,negative,test
+S0291,DynaSent,positive,test
+S0292,DynaSent,negative,train
+S0293,Amazon Reviews 2023,positive,train
+S0294,Amazon Reviews 2023,positive,test
+S0299,DynaSent,negative,train
+S0300,DynaSent,positive,train
+S0301,Amazon Reviews 2023,positive,train
+S0302,DynaSent,negative,train
+S0303,DynaSent,negative,test
+S0304,DynaSent,positive,train
+S0305,Amazon Reviews 2023,positive,train
+S0306,DynaSent,positive,train
+S0308,Amazon Reviews 2023,neutral,train
+S0309,Amazon Reviews 2023,positive,test
+S0312,Amazon Reviews 2023,negative,test
+S0313,Amazon Reviews 2023,neutral,train
+S0314,DynaSent,positive,test
+S0315,DynaSent,positive,train
+S0316,DynaSent,neutral,test
+S0317,DynaSent,positive,test
+S0318,Amazon Reviews 2023,neutral,test
+S0321,DynaSent,positive,test
+S0323,DynaSent,neutral,train
+S0324,Amazon Reviews 2023,neutral,train
+S0325,DynaSent,positive,train
+S0326,DynaSent,neutral,test
+S0327,DynaSent,positive,test
+S0330,Amazon Reviews 2023,positive,train
+S0332,Amazon Reviews 2023,positive,train
+S0333,DynaSent,negative,train
+S0335,DynaSent,negative,test
+S0338,DynaSent,neutral,train
+S0339,DynaSent,negative,test
+S0341,Amazon Reviews 2023,positive,test
+S0343,DynaSent,positive,test
+S0344,DynaSent,negative,train
+S0345,Amazon Reviews 2023,neutral,train
+S0346,DynaSent,neutral,train
+S0347,DynaSent,negative,test
+S0350,DynaSent,negative,test
+S0351,Amazon Reviews 2023,neutral,train
+S0353,DynaSent,neutral,test
+S0354,Amazon Reviews 2023,negative,train
+S0355,DynaSent,positive,test
+S0357,DynaSent,positive,train
+S0358,DynaSent,neutral,train
+S0359,Amazon Reviews 2023,positive,test
+S0360,Amazon Reviews 2023,positive,train
+S0361,Amazon Reviews 2023,negative,train
+S0362,DynaSent,positive,train
+S0363,Amazon Reviews 2023,neutral,train
+S0364,Amazon Reviews 2023,neutral,train
+S0365,DynaSent,positive,train
+S0369,DynaSent,negative,test
+S0370,Amazon Reviews 2023,positive,train
+S0371,Amazon Reviews 2023,negative,train
+S0373,DynaSent,neutral,train
+S0376,DynaSent,negative,train
+S0378,DynaSent,neutral,test
+S0379,DynaSent,negative,train
+S0381,DynaSent,neutral,test
+S0382,Amazon Reviews 2023,negative,test
+S0384,Amazon Reviews 2023,positive,train
+S0388,Amazon Reviews 2023,positive,test
+S0390,DynaSent,neutral,train
+S0391,Amazon Reviews 2023,negative,train
+S0393,DynaSent,negative,train
+S0395,Amazon Reviews 2023,positive,train
+S0398,Amazon Reviews 2023,positive,test
+S0399,DynaSent,positive,test
+S0401,Amazon Reviews 2023,positive,test
+S0403,Amazon Reviews 2023,negative,test
+S0404,Amazon Reviews 2023,neutral,train
+S0405,DynaSent,neutral,train
+S0406,DynaSent,neutral,train
+S0408,Amazon Reviews 2023,neutral,train
+S0410,DynaSent,negative,test
+S0414,Amazon Reviews 2023,positive,train
+S0415,DynaSent,positive,test
+S0416,DynaSent,neutral,test
+S0418,DynaSent,neutral,train
+S0419,Amazon Reviews 2023,positive,test
+S0420,Amazon Reviews 2023,positive,test
+S0421,Amazon Reviews 2023,negative,test
+S0425,DynaSent,positive,train
+S0426,Amazon Reviews 2023,negative,train
+S0432,DynaSent,neutral,test
+S0433,DynaSent,positive,test
+S0434,Amazon Reviews 2023,positive,test
+S0435,DynaSent,neutral,test
+S0436,DynaSent,positive,train
+S0437,DynaSent,negative,test
+S0439,DynaSent,positive,train
+S0440,DynaSent,positive,test
+S0444,DynaSent,positive,train
+S0446,Amazon Reviews 2023,positive,train
+S0447,DynaSent,positive,train
+S0448,Amazon Reviews 2023,neutral,test
+S0449,Amazon Reviews 2023,positive,train
+S0451,DynaSent,positive,train
+S0452,Amazon Reviews 2023,neutral,train
+S0454,DynaSent,negative,train
+S0455,Amazon Reviews 2023,negative,test
+S0457,DynaSent,negative,test
+S0458,DynaSent,negative,train
+S0459,DynaSent,positive,test
+S0460,Amazon Reviews 2023,negative,test
+S0461,DynaSent,negative,train
+S0462,DynaSent,neutral,train
+S0463,DynaSent,positive,test
+S0464,Amazon Reviews 2023,neutral,train
+S0465,Amazon Reviews 2023,negative,test
+S0468,DynaSent,positive,train
+S0469,DynaSent,negative,test
+S0470,Amazon Reviews 2023,positive,train
+S0471,Amazon Reviews 2023,positive,test
+S0472,Amazon Reviews 2023,negative,train
+S0473,DynaSent,neutral,train
+S0475,Amazon Reviews 2023,positive,test
+S0477,Amazon Reviews 2023,negative,train
+S0478,Amazon Reviews 2023,neutral,test
+S0479,DynaSent,negative,train
+S0480,Amazon Reviews 2023,positive,train
+S0481,DynaSent,negative,train
+S0482,Amazon Reviews 2023,positive,test
+S0483,DynaSent,negative,train
+S0484,DynaSent,negative,test
+S0486,Amazon Reviews 2023,negative,train
+S0487,DynaSent,positive,train
+S0489,DynaSent,neutral,test
+S0491,DynaSent,neutral,train
+S0494,DynaSent,neutral,train
+S0495,Amazon Reviews 2023,neutral,train
+S0497,Amazon Reviews 2023,negative,test
+S0498,Amazon Reviews 2023,neutral,train
+S0499,Amazon Reviews 2023,positive,train
+S0502,DynaSent,neutral,train
+S0504,DynaSent,positive,train
+S0507,DynaSent,negative,test
+S0509,Amazon Reviews 2023,neutral,test
+S0513,Amazon Reviews 2023,positive,train
+S0514,Amazon Reviews 2023,positive,test
+S0516,Amazon Reviews 2023,positive,train
+S0518,DynaSent,negative,train
+S0519,Amazon Reviews 2023,positive,train
+S0521,Amazon Reviews 2023,neutral,test
+S0522,Amazon Reviews 2023,neutral,train
+S0523,Amazon Reviews 2023,negative,test
+S0524,Amazon Reviews 2023,neutral,test
+S0525,DynaSent,positive,test
+S0526,DynaSent,neutral,train
+S0527,Amazon Reviews 2023,positive,train
+S0528,DynaSent,neutral,test
+S0530,Amazon Reviews 2023,positive,test
+S0532,DynaSent,neutral,test
+S0533,DynaSent,negative,train
+S0534,DynaSent,negative,train
+S0535,Amazon Reviews 2023,positive,test
+S0537,DynaSent,negative,test
+S0538,Amazon Reviews 2023,positive,train
+S0539,Amazon Reviews 2023,negative,train
+S0540,DynaSent,positive,train
+S0541,DynaSent,positive,train
+S0542,DynaSent,neutral,test
+S0543,DynaSent,negative,train
+S0545,DynaSent,neutral,train
+S0546,DynaSent,positive,train
+S0547,Amazon Reviews 2023,neutral,test
+S0548,Amazon Reviews 2023,positive,train
+S0549,Amazon Reviews 2023,neutral,train
+S0550,Amazon Reviews 2023,neutral,train
+S0552,Amazon Reviews 2023,neutral,test
+S0553,Amazon Reviews 2023,negative,test
+S0554,DynaSent,neutral,train
+S0555,DynaSent,positive,train
+S0556,Amazon Reviews 2023,positive,train
+S0559,DynaSent,negative,train
+S0561,Amazon Reviews 2023,neutral,test
+S0562,Amazon Reviews 2023,neutral,train
+S0563,DynaSent,neutral,train
+S0565,Amazon Reviews 2023,neutral,train
+S0570,DynaSent,positive,train
+S0571,Amazon Reviews 2023,neutral,test
+S0573,Amazon Reviews 2023,neutral,train
+S0574,Amazon Reviews 2023,negative,train
+S0576,DynaSent,positive,train
+S0578,Amazon Reviews 2023,negative,train
+S0579,Amazon Reviews 2023,positive,test
+S0580,DynaSent,positive,test
+S0581,DynaSent,neutral,test
+S0582,DynaSent,positive,test
+S0584,DynaSent,positive,train
+S0585,DynaSent,neutral,train
+S0587,DynaSent,negative,train
+S0588,DynaSent,neutral,train
+S0589,Amazon Reviews 2023,positive,train
+S0590,DynaSent,negative,train
+S0591,Amazon Reviews 2023,negative,test
+S0592,DynaSent,positive,test
+S0594,DynaSent,neutral,train
+S0595,DynaSent,neutral,test
+S0598,Amazon Reviews 2023,negative,train
+S0600,DynaSent,positive,train
+S0603,DynaSent,neutral,train
+S0605,Amazon Reviews 2023,positive,train
+S0606,DynaSent,negative,train
+S0607,DynaSent,negative,train
+S0608,Amazon Reviews 2023,negative,train
+S0610,DynaSent,negative,test
+S0612,DynaSent,positive,train
+S0613,Amazon Reviews 2023,neutral,train
+S0616,Amazon Reviews 2023,negative,train
+S0619,DynaSent,negative,test
+S0620,DynaSent,positive,train
+S0622,Amazon Reviews 2023,negative,test
+S0623,Amazon Reviews 2023,positive,train
+S0625,DynaSent,negative,train
+S0626,Amazon Reviews 2023,negative,test
+S0629,Amazon Reviews 2023,negative,train
+S0631,DynaSent,positive,train
+S0632,Amazon Reviews 2023,negative,train
+S0633,Amazon Reviews 2023,neutral,train
+S0634,DynaSent,positive,train
+S0635,Amazon Reviews 2023,negative,train
+S0636,Amazon Reviews 2023,negative,test
+S0638,Amazon Reviews 2023,positive,train
+S0639,DynaSent,positive,train
+S0640,Amazon Reviews 2023,neutral,train
+S0641,DynaSent,negative,test
+S0642,DynaSent,neutral,train
+S0643,DynaSent,positive,train
+S0645,Amazon Reviews 2023,neutral,test
+S0646,DynaSent,positive,train
+S0648,DynaSent,positive,train
+S0650,DynaSent,negative,train
+S0651,DynaSent,negative,train
+S0652,Amazon Reviews 2023,positive,train
+S0653,Amazon Reviews 2023,positive,train
+S0657,DynaSent,neutral,train
+S0658,DynaSent,neutral,train
+S0659,Amazon Reviews 2023,negative,train
+S0661,Amazon Reviews 2023,positive,test
+S0665,DynaSent,neutral,train
+S0666,Amazon Reviews 2023,negative,train
+S0667,Amazon Reviews 2023,negative,train
+S0669,Amazon Reviews 2023,negative,train
+S0672,DynaSent,positive,test
+S0673,Amazon Reviews 2023,negative,train
+S0677,DynaSent,negative,train
+S0682,DynaSent,positive,train
+S0685,Amazon Reviews 2023,negative,train
+S0686,DynaSent,negative,train
+S0687,Amazon Reviews 2023,neutral,train
+S0688,DynaSent,neutral,train
+S0694,DynaSent,negative,train
+S0695,DynaSent,positive,test
+S0696,Amazon Reviews 2023,negative,test
+S0697,DynaSent,negative,train
+S0698,DynaSent,neutral,train
+S0699,Amazon Reviews 2023,negative,test
+S0700,Amazon Reviews 2023,positive,test
+S0701,DynaSent,negative,train
+S0703,Amazon Reviews 2023,positive,train
+S0705,Amazon Reviews 2023,negative,train
+S0706,DynaSent,negative,train
+S0708,Amazon Reviews 2023,neutral,train
+S0709,DynaSent,positive,train
+S0710,DynaSent,negative,train
+S0711,DynaSent,positive,test
+S0714,DynaSent,neutral,train
+S0718,Amazon Reviews 2023,positive,test
+S0719,Amazon Reviews 2023,positive,train
+S0720,DynaSent,positive,test
+S0721,DynaSent,negative,test
+S0722,DynaSent,neutral,train
+S0723,Amazon Reviews 2023,negative,test
+S0724,Amazon Reviews 2023,neutral,train
+S0726,Amazon Reviews 2023,negative,train
+S0727,DynaSent,neutral,train
+S0729,DynaSent,positive,test
+S0730,Amazon Reviews 2023,positive,train
+S0734,DynaSent,negative,train
+S0735,Amazon Reviews 2023,neutral,train
+S0736,Amazon Reviews 2023,neutral,train
+S0737,DynaSent,neutral,train
+S0738,Amazon Reviews 2023,neutral,test
+S0739,DynaSent,negative,test
+S0740,Amazon Reviews 2023,negative,train
+S0741,Amazon Reviews 2023,positive,train
+S0742,Amazon Reviews 2023,neutral,train
+S0743,Amazon Reviews 2023,negative,train
+S0744,DynaSent,positive,train
+S0745,DynaSent,negative,train
+S0746,Amazon Reviews 2023,positive,train
+S0747,DynaSent,positive,train
+S0748,DynaSent,neutral,test
+S0749,DynaSent,negative,train
+S0752,Amazon Reviews 2023,neutral,train
+S0754,Amazon Reviews 2023,positive,train
+S0755,DynaSent,positive,test
+S0756,Amazon Reviews 2023,positive,train
+S0762,Amazon Reviews 2023,positive,train
+S0763,Amazon Reviews 2023,neutral,train
+S0764,DynaSent,positive,train
+S0765,DynaSent,neutral,test
+S0766,DynaSent,neutral,train
+S0767,Amazon Reviews 2023,neutral,test
+S0769,DynaSent,positive,train
+S0772,Amazon Reviews 2023,negative,train
+S0773,Amazon Reviews 2023,positive,test
+S0774,DynaSent,positive,test
+S0777,DynaSent,positive,test
+S0778,DynaSent,negative,test
+S0781,Amazon Reviews 2023,neutral,train
+S0782,Amazon Reviews 2023,negative,train
+S0783,DynaSent,positive,train
+S0786,Amazon Reviews 2023,positive,train
+S0787,Amazon Reviews 2023,negative,train
+S0788,Amazon Reviews 2023,negative,train
+S0790,DynaSent,positive,train
+S0791,DynaSent,positive,test
+S0792,Amazon Reviews 2023,negative,train
+S0793,Amazon Reviews 2023,positive,test
+S0794,Amazon Reviews 2023,positive,train
+S0797,Amazon Reviews 2023,positive,test
+S0801,Amazon Reviews 2023,positive,train
+S0803,DynaSent,neutral,test
+S0806,DynaSent,neutral,train
+S0808,Amazon Reviews 2023,positive,test
+S0809,DynaSent,neutral,train
+S0810,DynaSent,negative,test
+S0811,Amazon Reviews 2023,positive,test
+S0812,DynaSent,negative,train
+S0813,DynaSent,negative,train
+S0814,DynaSent,neutral,train
+S0815,Amazon Reviews 2023,neutral,train
+S0816,DynaSent,positive,test
+S0817,Amazon Reviews 2023,negative,train
+S0818,DynaSent,positive,train
+S0819,DynaSent,positive,train
+S0820,Amazon Reviews 2023,neutral,train
+S0821,Amazon Reviews 2023,positive,test
+S0823,DynaSent,positive,train
+S0824,DynaSent,positive,train
+S0825,Amazon Reviews 2023,negative,test
+S0829,Amazon Reviews 2023,neutral,train
+S0830,DynaSent,positive,train
+S0831,Amazon Reviews 2023,positive,train
+S0833,DynaSent,positive,test
+S0834,DynaSent,negative,test
+S0835,DynaSent,positive,train
+S0837,Amazon Reviews 2023,negative,train
+S0838,DynaSent,negative,train
+S0839,DynaSent,neutral,train
+S0840,Amazon Reviews 2023,positive,train
+S0841,Amazon Reviews 2023,positive,test
+S0843,DynaSent,neutral,train
+S0844,Amazon Reviews 2023,neutral,train
+S0845,DynaSent,negative,train
+S0851,Amazon Reviews 2023,neutral,train
+S0852,DynaSent,positive,train
+S0853,DynaSent,negative,test
+S0857,DynaSent,negative,test
+S0858,DynaSent,negative,train
+S0860,DynaSent,neutral,train
+S0861,DynaSent,positive,train
+S0863,Amazon Reviews 2023,neutral,train
+S0864,Amazon Reviews 2023,negative,test
+S0865,DynaSent,positive,train
+S0867,Amazon Reviews 2023,positive,train
+S0868,DynaSent,positive,train
+S0869,Amazon Reviews 2023,negative,train
+S0870,Amazon Reviews 2023,neutral,test
+S0871,DynaSent,neutral,train
+S0872,Amazon Reviews 2023,neutral,train
+S0873,DynaSent,negative,train
+S0875,DynaSent,neutral,train
+S0876,DynaSent,neutral,train
+S0877,Amazon Reviews 2023,positive,train
+S0879,DynaSent,neutral,test
+S0881,Amazon Reviews 2023,positive,test
+S0882,DynaSent,neutral,train
+S0883,Amazon Reviews 2023,neutral,train
+S0885,Amazon Reviews 2023,neutral,test
+S0886,DynaSent,negative,test
+S0890,Amazon Reviews 2023,positive,test
+S0892,DynaSent,negative,test
+S0894,Amazon Reviews 2023,neutral,train
+S0895,Amazon Reviews 2023,positive,train
+S0896,Amazon Reviews 2023,negative,train
+S0902,DynaSent,neutral,test
+S0903,Amazon Reviews 2023,positive,train
+S0905,Amazon Reviews 2023,negative,test
+S0906,DynaSent,neutral,test
+S0908,DynaSent,negative,train
+S0912,Amazon Reviews 2023,negative,test
+S0913,Amazon Reviews 2023,positive,test
+S0914,Amazon Reviews 2023,positive,test
+S0915,DynaSent,positive,train
+S0917,Amazon Reviews 2023,positive,train
+S0925,DynaSent,neutral,train
+S0927,Amazon Reviews 2023,negative,train
+S0930,Amazon Reviews 2023,negative,train
+S0931,Amazon Reviews 2023,positive,train
+S0932,DynaSent,negative,train
+S0933,Amazon Reviews 2023,positive,train
+S0934,DynaSent,positive,train
+S0936,DynaSent,positive,train
+S0937,DynaSent,positive,train
+S0939,DynaSent,positive,test
+S0941,Amazon Reviews 2023,neutral,test
+S0942,Amazon Reviews 2023,negative,test
+S0943,DynaSent,positive,train
+S0944,Amazon Reviews 2023,negative,train
+S0945,DynaSent,positive,test
+S0946,Amazon Reviews 2023,negative,train
+S0949,DynaSent,neutral,test
+S0951,Amazon Reviews 2023,neutral,train
+S0953,Amazon Reviews 2023,neutral,test
+S0954,DynaSent,positive,train
+S0955,DynaSent,negative,train
+S0958,DynaSent,negative,train
+S0961,Amazon Reviews 2023,positive,train
+S0962,DynaSent,neutral,test
+S0963,DynaSent,neutral,train
+S0964,DynaSent,positive,test
+S0967,Amazon Reviews 2023,negative,test
+S0968,Amazon Reviews 2023,positive,train
+S0969,Amazon Reviews 2023,positive,test
+S0970,Amazon Reviews 2023,negative,test
+S0972,DynaSent,positive,train
+S0975,Amazon Reviews 2023,neutral,train
+S0976,DynaSent,negative,train
+S0979,Amazon Reviews 2023,negative,train
+S0984,DynaSent,negative,test
+S0985,DynaSent,positive,test
+S0986,Amazon Reviews 2023,positive,train
+S0987,DynaSent,positive,train
+S0988,DynaSent,positive,test
+S0989,Amazon Reviews 2023,positive,train
+S0990,DynaSent,neutral,train
+S0992,Amazon Reviews 2023,neutral,train
+S0993,Amazon Reviews 2023,neutral,train
+S0994,DynaSent,negative,train
+S0996,DynaSent,negative,train
+S0998,DynaSent,negative,train
+S0999,DynaSent,positive,train
+S1002,Amazon Reviews 2023,neutral,train
+S1003,DynaSent,neutral,test
+S1004,DynaSent,neutral,train
+S1005,Amazon Reviews 2023,positive,train
+S1007,Amazon Reviews 2023,neutral,train
+S1009,Amazon Reviews 2023,neutral,train
+S1010,Amazon Reviews 2023,negative,train
+S1012,Amazon Reviews 2023,negative,test
+S1022,Amazon Reviews 2023,positive,train
+S1024,Amazon Reviews 2023,positive,train
+S1026,DynaSent,negative,train
+S1027,Amazon Reviews 2023,positive,train
+S1028,Amazon Reviews 2023,positive,train
+S1029,DynaSent,negative,train
+S1030,Amazon Reviews 2023,neutral,test
+S1031,DynaSent,neutral,test
+S1034,Amazon Reviews 2023,neutral,train
+S1035,DynaSent,positive,train
+S1037,DynaSent,positive,train
+S1038,DynaSent,negative,train
+S1039,DynaSent,neutral,test
+S1040,DynaSent,positive,test
+S1042,DynaSent,positive,test
+S1043,DynaSent,positive,train
+S1046,DynaSent,negative,train
+S1048,Amazon Reviews 2023,positive,train
+S1049,DynaSent,negative,train
+S1050,DynaSent,negative,train
+S1051,DynaSent,positive,test
+S1053,DynaSent,positive,test
+S1054,DynaSent,negative,test
+S1055,Amazon Reviews 2023,negative,test
+S1056,DynaSent,positive,train
+S1057,DynaSent,positive,train
+S1059,Amazon Reviews 2023,neutral,train
+S1060,DynaSent,neutral,test
+S1061,DynaSent,neutral,train
+S1062,DynaSent,neutral,train
+S1064,DynaSent,negative,train
+S1068,DynaSent,negative,test
+S1069,DynaSent,negative,train
+S1070,DynaSent,negative,test
+S1071,DynaSent,positive,train
+S1073,DynaSent,positive,train
+S1076,DynaSent,positive,train
+S1077,DynaSent,positive,train
+S1078,Amazon Reviews 2023,positive,train
+S1079,DynaSent,negative,train
+S1080,Amazon Reviews 2023,negative,train
+S1081,DynaSent,positive,train
+S1082,Amazon Reviews 2023,positive,test
+S1083,Amazon Reviews 2023,negative,train
+S1086,Amazon Reviews 2023,positive,train
+S1088,DynaSent,neutral,test
+S1089,Amazon Reviews 2023,negative,train
+S1091,DynaSent,positive,train
+S1092,DynaSent,negative,test
+S1095,Amazon Reviews 2023,positive,test
+S1097,Amazon Reviews 2023,negative,train
+S1098,DynaSent,neutral,test
+S1099,DynaSent,neutral,train
+S1100,DynaSent,neutral,train
+S1102,Amazon Reviews 2023,negative,train
+S1103,Amazon Reviews 2023,negative,test
+S1105,Amazon Reviews 2023,neutral,test
+S1110,DynaSent,negative,train
+S1111,Amazon Reviews 2023,positive,train
+S1112,Amazon Reviews 2023,positive,test
+S1113,DynaSent,negative,test
+S1114,DynaSent,neutral,train
+S1118,Amazon Reviews 2023,neutral,train
+S1119,Amazon Reviews 2023,neutral,test
+S1120,Amazon Reviews 2023,neutral,train
+S1124,DynaSent,positive,train
+S1125,Amazon Reviews 2023,negative,train
+S1126,DynaSent,positive,train
+S1128,Amazon Reviews 2023,positive,train
+S1129,Amazon Reviews 2023,positive,test
+S1130,Amazon Reviews 2023,negative,train
+S1131,Amazon Reviews 2023,positive,train
+S1133,DynaSent,neutral,train
+S1134,Amazon Reviews 2023,negative,train
+S1135,Amazon Reviews 2023,negative,train
+S1136,DynaSent,neutral,train
+S1141,DynaSent,neutral,test
+S1142,Amazon Reviews 2023,positive,test
+S1147,DynaSent,positive,train
+S1148,DynaSent,neutral,train
+S1149,DynaSent,neutral,train
+S1155,DynaSent,neutral,train
+S1158,Amazon Reviews 2023,neutral,train
+S1159,DynaSent,positive,test
+S1160,DynaSent,negative,train
+S1161,Amazon Reviews 2023,positive,train
+S1162,Amazon Reviews 2023,neutral,test
+S1163,Amazon Reviews 2023,negative,train
+S1165,Amazon Reviews 2023,neutral,test
+S1166,Amazon Reviews 2023,positive,train
+S1170,Amazon Reviews 2023,positive,train
+S1172,DynaSent,positive,train
+S1175,Amazon Reviews 2023,neutral,train
+S1177,DynaSent,positive,train
+S1178,Amazon Reviews 2023,positive,test
+S1179,Amazon Reviews 2023,negative,train
+S1182,Amazon Reviews 2023,neutral,train
+S1184,Amazon Reviews 2023,positive,test
+S1186,DynaSent,neutral,train
+S1187,DynaSent,negative,train
+S1188,Amazon Reviews 2023,negative,train
+S1189,Amazon Reviews 2023,negative,train
+S1190,Amazon Reviews 2023,positive,train
+S1193,Amazon Reviews 2023,negative,train
+S1196,Amazon Reviews 2023,positive,test
+S1199,DynaSent,neutral,train
+S1201,Amazon Reviews 2023,neutral,test
+S1202,Amazon Reviews 2023,negative,test
+S1203,DynaSent,neutral,train
+S1204,DynaSent,neutral,train
+S1206,Amazon Reviews 2023,negative,train
+S1208,Amazon Reviews 2023,negative,test
+S1210,Amazon Reviews 2023,positive,test
+S1214,DynaSent,positive,train
+S1216,Amazon Reviews 2023,positive,train
+S1218,Amazon Reviews 2023,positive,train
+S1219,Amazon Reviews 2023,negative,train
+S1220,Amazon Reviews 2023,neutral,train
+S1221,DynaSent,neutral,test
+S1222,DynaSent,positive,test
+S1224,Amazon Reviews 2023,positive,train
+S1225,DynaSent,negative,train
+S1226,DynaSent,positive,test
+S1228,Amazon Reviews 2023,positive,train
+S1233,Amazon Reviews 2023,negative,test
+S1234,Amazon Reviews 2023,positive,train
+S1235,Amazon Reviews 2023,neutral,train
+S1236,DynaSent,neutral,train
+S1237,DynaSent,positive,train
+S1239,DynaSent,negative,test
+S1240,DynaSent,negative,test
+S1244,Amazon Reviews 2023,positive,train
+S1245,Amazon Reviews 2023,negative,train
+S1247,DynaSent,neutral,test
+S1248,Amazon Reviews 2023,positive,train
+S1249,DynaSent,positive,train
+S1250,Amazon Reviews 2023,negative,test
+S1251,DynaSent,negative,train
+S1252,Amazon Reviews 2023,positive,train
+S1253,DynaSent,negative,test
+S1257,DynaSent,positive,test
+S1258,Amazon Reviews 2023,neutral,train
+S1259,Amazon Reviews 2023,neutral,train
+S1260,DynaSent,negative,test
+S1261,DynaSent,neutral,train
+S1263,DynaSent,positive,train
+S1264,DynaSent,positive,train
+S1267,Amazon Reviews 2023,neutral,train
+S1268,Amazon Reviews 2023,negative,train
+S1270,Amazon Reviews 2023,negative,test
+S1273,Amazon Reviews 2023,positive,train
+S1275,DynaSent,neutral,test
+S1278,DynaSent,neutral,train
+S1279,DynaSent,positive,train
+S1280,DynaSent,positive,train
+S1281,Amazon Reviews 2023,neutral,train
+S1282,DynaSent,positive,train
+S1283,DynaSent,positive,train
+S1285,DynaSent,negative,train
+S1286,Amazon Reviews 2023,negative,train
+S1287,DynaSent,negative,train
+S1289,Amazon Reviews 2023,negative,train
+S1290,Amazon Reviews 2023,positive,train
+S1291,DynaSent,positive,train
+S1294,Amazon Reviews 2023,positive,train
+S1296,DynaSent,negative,train
+S1297,Amazon Reviews 2023,positive,test
+S1302,DynaSent,positive,train
+S1303,DynaSent,positive,train
+S1305,Amazon Reviews 2023,positive,train
+S1307,DynaSent,negative,train
+S1310,DynaSent,negative,train
+S1311,DynaSent,positive,train
+S1312,Amazon Reviews 2023,neutral,train
+S1316,DynaSent,positive,train
+S1317,Amazon Reviews 2023,negative,train
+S1319,DynaSent,neutral,test
+S1320,Amazon Reviews 2023,negative,test
+S1321,Amazon Reviews 2023,neutral,test
+S1322,Amazon Reviews 2023,positive,train
+S1324,DynaSent,negative,train
+S1325,DynaSent,negative,train
+S1326,DynaSent,positive,test
+S1333,DynaSent,negative,train
+S1335,Amazon Reviews 2023,positive,train
+S1336,Amazon Reviews 2023,neutral,test
+S1337,DynaSent,neutral,train
+S1338,DynaSent,positive,train
+S1339,DynaSent,positive,test
+S1340,DynaSent,negative,train
+S1342,DynaSent,negative,train
+S1344,Amazon Reviews 2023,positive,test
+S1345,DynaSent,positive,train
+S1346,Amazon Reviews 2023,positive,test
+S1347,DynaSent,neutral,test
+S1349,DynaSent,neutral,train
+S1350,DynaSent,positive,train
+S1351,DynaSent,positive,train
+S1353,DynaSent,neutral,train
+S1356,Amazon Reviews 2023,negative,test
+S1357,Amazon Reviews 2023,negative,train
+S1358,DynaSent,negative,train
+S1359,DynaSent,positive,test
+S1360,Amazon Reviews 2023,neutral,train
+S1361,Amazon Reviews 2023,positive,train
+S1362,DynaSent,neutral,train
+S1363,DynaSent,positive,train
+S1364,DynaSent,negative,test
+S1365,DynaSent,neutral,train
+S1367,Amazon Reviews 2023,neutral,test
+S1369,DynaSent,negative,train
+S1370,Amazon Reviews 2023,negative,test
+S1371,Amazon Reviews 2023,negative,test
+S1372,Amazon Reviews 2023,positive,train
+S1374,Amazon Reviews 2023,neutral,train
+S1375,Amazon Reviews 2023,negative,train
+S1376,DynaSent,negative,train
+S1377,DynaSent,positive,train
+S1380,DynaSent,neutral,train
+S1381,Amazon Reviews 2023,negative,train
+S1387,Amazon Reviews 2023,negative,train
+S1388,DynaSent,positive,test
+S1389,DynaSent,negative,train
+S1394,Amazon Reviews 2023,neutral,train
+S1397,Amazon Reviews 2023,negative,train
+S1399,DynaSent,neutral,test
+S1403,DynaSent,positive,train
+S1404,Amazon Reviews 2023,negative,train
+S1406,Amazon Reviews 2023,neutral,test
+S1410,DynaSent,negative,test
+S1411,DynaSent,negative,test
+S1413,DynaSent,positive,test
+S1415,Amazon Reviews 2023,neutral,train
+S1416,Amazon Reviews 2023,positive,test
+S1417,DynaSent,negative,train
+S1418,DynaSent,neutral,test
+S1420,DynaSent,negative,train
+S1421,DynaSent,negative,test
+S1425,DynaSent,negative,train
+S1428,Amazon Reviews 2023,neutral,train
+S1429,DynaSent,negative,train
+S1430,Amazon Reviews 2023,negative,train
+S1431,Amazon Reviews 2023,positive,train
+S1432,Amazon Reviews 2023,neutral,train
+S1435,Amazon Reviews 2023,positive,train
+S1438,DynaSent,positive,train
+S1439,Amazon Reviews 2023,neutral,train
+S1440,DynaSent,negative,train
+S1442,DynaSent,negative,train
+S1445,DynaSent,negative,train
+S1447,Amazon Reviews 2023,positive,train
+S1448,Amazon Reviews 2023,neutral,train
+S1449,Amazon Reviews 2023,neutral,train
+S1451,DynaSent,positive,train
+S1452,DynaSent,negative,train
+S1455,DynaSent,negative,train
+S1456,Amazon Reviews 2023,neutral,train
+S1457,Amazon Reviews 2023,negative,train
+S1458,DynaSent,positive,test
+S1460,DynaSent,neutral,train
+S1461,DynaSent,positive,test
+S1462,Amazon Reviews 2023,negative,train
+S1463,Amazon Reviews 2023,neutral,train
+S1464,DynaSent,positive,train
+S1466,DynaSent,negative,train
+S1467,Amazon Reviews 2023,positive,train
+S1469,Amazon Reviews 2023,negative,train
+S1471,Amazon Reviews 2023,negative,train
+S1472,Amazon Reviews 2023,negative,train
+S1473,DynaSent,neutral,train
+S1475,DynaSent,positive,test
+S1477,Amazon Reviews 2023,neutral,test
+S1480,Amazon Reviews 2023,positive,train
+S1482,DynaSent,neutral,test
+S1483,DynaSent,positive,train
+S1486,Amazon Reviews 2023,positive,train
+S1489,Amazon Reviews 2023,positive,train
+S1490,DynaSent,negative,train
+S1492,Amazon Reviews 2023,negative,test
+S1493,Amazon Reviews 2023,positive,train
+S1494,Amazon Reviews 2023,negative,train
+S1496,DynaSent,negative,train
+S1498,Amazon Reviews 2023,positive,train
+S1499,DynaSent,neutral,train
+S1500,DynaSent,negative,train
+S1502,DynaSent,negative,test
+S1505,DynaSent,positive,train
+S1508,DynaSent,negative,train
+S1510,DynaSent,negative,test
+S1511,Amazon Reviews 2023,negative,train
+S1512,Amazon Reviews 2023,negative,train
+S1513,Amazon Reviews 2023,negative,test
+S1514,Amazon Reviews 2023,positive,train
+S1515,DynaSent,neutral,train
+S1516,DynaSent,negative,train
+S1517,DynaSent,positive,test
+S1520,DynaSent,negative,train
+S1522,DynaSent,positive,train
+S1523,DynaSent,negative,train
+S1524,Amazon Reviews 2023,negative,test
+S1527,DynaSent,positive,test
+S1532,DynaSent,positive,train
+S1534,DynaSent,neutral,train
+S1538,Amazon Reviews 2023,negative,train
+S1540,Amazon Reviews 2023,positive,train
+S1544,DynaSent,neutral,train
+S1546,DynaSent,positive,test
+S1548,DynaSent,positive,train
+S1553,Amazon Reviews 2023,negative,train
+S1554,DynaSent,negative,test
+S1556,Amazon Reviews 2023,negative,test
+S1558,Amazon Reviews 2023,neutral,test
+S1559,Amazon Reviews 2023,neutral,train
+S1561,DynaSent,neutral,train
+S1562,DynaSent,neutral,train
+S1563,DynaSent,neutral,train
+S1564,Amazon Reviews 2023,positive,test
+S1566,DynaSent,neutral,train
+S1567,DynaSent,neutral,train
+S1569,Amazon Reviews 2023,neutral,test
+S1572,Amazon Reviews 2023,negative,train
+S1573,Amazon Reviews 2023,negative,train
+S1574,DynaSent,neutral,test
+S1577,DynaSent,positive,train
+S1578,Amazon Reviews 2023,positive,train
+S1580,Amazon Reviews 2023,negative,train
+S1581,Amazon Reviews 2023,positive,test
+S1582,Amazon Reviews 2023,negative,train
+S1583,Amazon Reviews 2023,positive,train
+S1584,Amazon Reviews 2023,positive,train
+S1585,DynaSent,positive,train
+S1589,Amazon Reviews 2023,negative,train
+S1590,DynaSent,positive,train
+S1592,Amazon Reviews 2023,negative,train
+S1593,Amazon Reviews 2023,positive,train
+S1594,DynaSent,positive,test
+S1598,Amazon Reviews 2023,neutral,train
+S1599,DynaSent,positive,test
+S1600,Amazon Reviews 2023,neutral,test
+S1601,Amazon Reviews 2023,positive,test
+S1602,DynaSent,neutral,train
+S1605,DynaSent,negative,train
+S1607,Amazon Reviews 2023,negative,train
+S1608,Amazon Reviews 2023,positive,train
+S1610,Amazon Reviews 2023,neutral,test
+S1615,DynaSent,neutral,test
+S1616,DynaSent,neutral,train
+S1620,Amazon Reviews 2023,positive,train
+S1622,DynaSent,negative,train
+S1624,DynaSent,neutral,train
+S1626,DynaSent,positive,train
+S1630,DynaSent,neutral,train
+S1631,Amazon Reviews 2023,negative,train
+S1632,Amazon Reviews 2023,negative,train
+S1633,DynaSent,neutral,test
+S1634,DynaSent,neutral,test
+S1635,DynaSent,negative,test
+S1639,DynaSent,negative,train
+S1643,DynaSent,negative,test
+S1644,Amazon Reviews 2023,positive,test
+S1645,Amazon Reviews 2023,negative,train
+S1646,Amazon Reviews 2023,negative,train
+S1647,DynaSent,positive,test
+S1648,Amazon Reviews 2023,positive,train
+S1649,Amazon Reviews 2023,positive,test
+S1650,DynaSent,negative,train
+S1652,Amazon Reviews 2023,negative,test
+S1653,DynaSent,negative,train
+S1654,Amazon Reviews 2023,positive,train
+S1655,DynaSent,negative,test
+S1656,Amazon Reviews 2023,negative,train
+S1657,DynaSent,negative,test
+S1661,DynaSent,neutral,train
+S1663,DynaSent,positive,train
+S1666,Amazon Reviews 2023,neutral,test
+S1669,Amazon Reviews 2023,positive,train
+S1670,DynaSent,positive,test
+S1672,Amazon Reviews 2023,positive,test
+S1674,DynaSent,positive,train
+S1676,DynaSent,negative,train
+S1679,DynaSent,positive,train
+S1681,Amazon Reviews 2023,neutral,train
+S1682,DynaSent,neutral,train
+S1684,Amazon Reviews 2023,neutral,train
+S1686,DynaSent,positive,train
+S1688,Amazon Reviews 2023,neutral,train
+S1689,Amazon Reviews 2023,positive,test
+S1690,Amazon Reviews 2023,negative,test
+S1692,DynaSent,positive,test
+S1694,DynaSent,neutral,test
+S1695,DynaSent,positive,test
+S1696,Amazon Reviews 2023,positive,train
+S1699,Amazon Reviews 2023,positive,test
+S1702,DynaSent,positive,test
+S1704,Amazon Reviews 2023,positive,train
+S1709,Amazon Reviews 2023,neutral,train
+S1711,Amazon Reviews 2023,negative,train
+S1712,Amazon Reviews 2023,neutral,train
+S1713,Amazon Reviews 2023,negative,train
+S1714,Amazon Reviews 2023,positive,train
+S1715,Amazon Reviews 2023,negative,train
+S1716,Amazon Reviews 2023,negative,test
+S1717,Amazon Reviews 2023,negative,train
+S1718,Amazon Reviews 2023,neutral,test
+S1719,Amazon Reviews 2023,negative,train
+S1720,Amazon Reviews 2023,positive,test
+S1721,Amazon Reviews 2023,negative,test
+S1722,DynaSent,positive,train
+S1723,Amazon Reviews 2023,positive,train
+S1726,Amazon Reviews 2023,neutral,test
+S1728,Amazon Reviews 2023,positive,test
+S1729,DynaSent,positive,train
+S1731,DynaSent,neutral,train
+S1733,DynaSent,neutral,train
+S1734,Amazon Reviews 2023,neutral,train
+S1737,Amazon Reviews 2023,neutral,train
+S1738,DynaSent,positive,train
+S1739,DynaSent,neutral,train
+S1740,DynaSent,positive,test
+S1741,DynaSent,neutral,train
+S1742,Amazon Reviews 2023,positive,train
+S1743,Amazon Reviews 2023,neutral,test
+S1744,DynaSent,neutral,train
+S1746,DynaSent,neutral,train
+S1747,Amazon Reviews 2023,positive,test
+S1748,Amazon Reviews 2023,negative,train
+S1749,Amazon Reviews 2023,positive,train
+S1750,DynaSent,positive,train
+S1752,DynaSent,positive,test
+S1755,DynaSent,negative,test
+S1756,Amazon Reviews 2023,positive,train
+S1757,DynaSent,neutral,train
+S1758,DynaSent,positive,train
+S1759,Amazon Reviews 2023,positive,train
+S1760,DynaSent,positive,test
+S1762,Amazon Reviews 2023,negative,test
+S1763,DynaSent,positive,train
+S1764,Amazon Reviews 2023,positive,train
+S1765,DynaSent,negative,train
+S1766,Amazon Reviews 2023,positive,test
+S1767,DynaSent,neutral,train
+S1768,Amazon Reviews 2023,negative,train
+S1769,Amazon Reviews 2023,neutral,test
+S1770,DynaSent,negative,train
+S1771,Amazon Reviews 2023,negative,train
+S1772,DynaSent,negative,test
+S1774,DynaSent,positive,train
+S1777,Amazon Reviews 2023,neutral,test
+S1779,Amazon Reviews 2023,neutral,train
+S1780,DynaSent,negative,train
+S1781,DynaSent,neutral,train
+S1784,Amazon Reviews 2023,positive,test
+S1785,DynaSent,positive,train
+S1787,Amazon Reviews 2023,positive,train
+S1788,DynaSent,positive,train
+S1789,Amazon Reviews 2023,neutral,train
+S1791,DynaSent,positive,train
+S1792,DynaSent,negative,test
+S1794,DynaSent,neutral,train
+S1795,Amazon Reviews 2023,neutral,train
+S1796,Amazon Reviews 2023,positive,test
+S1798,DynaSent,negative,train
+S1799,Amazon Reviews 2023,neutral,train
+S1800,Amazon Reviews 2023,negative,test
+S1802,Amazon Reviews 2023,negative,test
+S1807,Amazon Reviews 2023,positive,train
+S1808,DynaSent,neutral,test
+S1809,DynaSent,negative,test
+S1812,Amazon Reviews 2023,neutral,train
+S1814,Amazon Reviews 2023,neutral,train
+S1815,Amazon Reviews 2023,negative,train
+S1816,DynaSent,neutral,test
+S1817,DynaSent,neutral,train
+S1818,Amazon Reviews 2023,neutral,test
+S1819,Amazon Reviews 2023,positive,test
+S1820,DynaSent,negative,train
+S1821,Amazon Reviews 2023,positive,train
+S1822,DynaSent,negative,train
+S1824,DynaSent,positive,train
+S1825,DynaSent,neutral,test
+S1826,Amazon Reviews 2023,positive,train
+S1830,DynaSent,neutral,train
+S1831,Amazon Reviews 2023,neutral,train
+S1834,Amazon Reviews 2023,negative,test
+S1835,DynaSent,neutral,train
+S1836,Amazon Reviews 2023,positive,train
+S1837,Amazon Reviews 2023,neutral,test
+S1838,DynaSent,negative,train
+S1839,Amazon Reviews 2023,neutral,train
+S1841,Amazon Reviews 2023,positive,test
+S1842,DynaSent,positive,train
+S1843,DynaSent,neutral,train
+S1844,Amazon Reviews 2023,neutral,train
+S1846,Amazon Reviews 2023,neutral,train
+S1847,Amazon Reviews 2023,positive,test
+S1848,DynaSent,negative,train
+S1850,Amazon Reviews 2023,negative,train
+S1854,Amazon Reviews 2023,negative,train
+S1855,DynaSent,negative,test
+S1856,DynaSent,positive,train
+S1857,Amazon Reviews 2023,negative,test
+S1861,DynaSent,neutral,test
+S1862,DynaSent,positive,train
+S1864,DynaSent,negative,test
+S1865,DynaSent,negative,train
+S1866,DynaSent,negative,test
+S1868,Amazon Reviews 2023,positive,test
+S1869,Amazon Reviews 2023,positive,train
+S1871,DynaSent,neutral,train
+S1873,Amazon Reviews 2023,positive,train
+S1874,DynaSent,positive,train
+S1877,Amazon Reviews 2023,negative,train
+S1878,DynaSent,neutral,train
+S1879,DynaSent,negative,train
+S1880,Amazon Reviews 2023,positive,train
+S1881,Amazon Reviews 2023,neutral,train
+S1882,Amazon Reviews 2023,positive,test
+S1883,Amazon Reviews 2023,neutral,test
+S1884,Amazon Reviews 2023,neutral,train
+S1885,DynaSent,neutral,test
+S1887,Amazon Reviews 2023,negative,test
+S1889,Amazon Reviews 2023,positive,train
+S1890,DynaSent,positive,test
+S1892,DynaSent,positive,train
+S1894,Amazon Reviews 2023,positive,test
+S1895,Amazon Reviews 2023,positive,train
+S1897,DynaSent,negative,test
+S1898,Amazon Reviews 2023,positive,test
+S1899,Amazon Reviews 2023,positive,train
+S1900,Amazon Reviews 2023,positive,train
+S1902,Amazon Reviews 2023,positive,train
+S1903,DynaSent,negative,train
+S1904,DynaSent,neutral,train
+S1905,Amazon Reviews 2023,negative,train
+S1907,DynaSent,neutral,test
+S1910,Amazon Reviews 2023,positive,train
+S1911,DynaSent,neutral,train
+S1912,Amazon Reviews 2023,positive,train
+S1914,DynaSent,neutral,train
+S1915,DynaSent,positive,train
+S1916,DynaSent,neutral,test
+S1917,DynaSent,neutral,test
+S1919,Amazon Reviews 2023,positive,train
+S1923,DynaSent,negative,train
+S1924,Amazon Reviews 2023,positive,train
+S1925,Amazon Reviews 2023,negative,test
+S1926,DynaSent,positive,train
+S1928,Amazon Reviews 2023,negative,train
+S1930,DynaSent,positive,train
+S1931,Amazon Reviews 2023,neutral,train
+S1935,DynaSent,positive,test
+S1936,Amazon Reviews 2023,positive,train
+S1939,DynaSent,neutral,train
+S1940,Amazon Reviews 2023,positive,train
+S1942,DynaSent,positive,train
+S1944,DynaSent,neutral,test
+S1945,DynaSent,positive,train
+S1947,Amazon Reviews 2023,positive,train
+S1948,Amazon Reviews 2023,positive,test
+S1949,DynaSent,neutral,train
+S1950,DynaSent,positive,train
+S1951,DynaSent,positive,train
+S1952,Amazon Reviews 2023,positive,train
+S1953,Amazon Reviews 2023,negative,train
+S1955,Amazon Reviews 2023,negative,train
+S1956,DynaSent,negative,train
+S1957,DynaSent,neutral,train
+S1962,Amazon Reviews 2023,negative,train
+S1963,Amazon Reviews 2023,neutral,train
+S1964,DynaSent,neutral,test
+S1966,DynaSent,positive,train
+S1969,Amazon Reviews 2023,neutral,test
+S1971,DynaSent,positive,train
+S1975,Amazon Reviews 2023,negative,test
+S1977,Amazon Reviews 2023,negative,test
+S1978,DynaSent,negative,test
+S1979,DynaSent,negative,test
+S1980,Amazon Reviews 2023,negative,train
+S1981,Amazon Reviews 2023,positive,train
+S1983,DynaSent,neutral,train
+S1984,Amazon Reviews 2023,negative,test
+S1985,Amazon Reviews 2023,neutral,train
+S1987,Amazon Reviews 2023,neutral,train
+S1988,DynaSent,negative,test
+S1989,Amazon Reviews 2023,neutral,train
+S1990,DynaSent,negative,train
+S1993,Amazon Reviews 2023,positive,train
+S1995,DynaSent,neutral,test
+S1999,Amazon Reviews 2023,positive,train
+S2000,DynaSent,positive,train
+R3_1038,Amazon Reviews 2023,positive,test
+R3_1420,Amazon Reviews 2023,neutral,train
+R3_1310,DynaSent,neutral,test
+R3_0347,DynaSent,positive,train
+R3_1149,Amazon Reviews 2023,neutral,train
+R3_1588,DynaSent,negative,train
+R3_1064,Amazon Reviews 2023,neutral,train
+R3_0240,DynaSent,positive,train
+R3_0847,DynaSent,neutral,train
+R3_1278,Amazon Reviews 2023,neutral,train
+R3_1474,Amazon Reviews 2023,positive,train
+R3_0146,Amazon Reviews 2023,negative,train
+R3_0279,Amazon Reviews 2023,negative,test
+R3_1045,DynaSent,positive,train
+R3_0355,Amazon Reviews 2023,negative,train
+R3_0788,DynaSent,positive,train
+R3_0602,Amazon Reviews 2023,positive,train
+R3_1346,Amazon Reviews 2023,positive,train
+R3_0580,Amazon Reviews 2023,negative,train
+R3_0803,Amazon Reviews 2023,positive,train
+R3_1463,DynaSent,neutral,train
+R3_1264,Amazon Reviews 2023,negative,train
+R3_0094,DynaSent,positive,train
+R3_1637,DynaSent,negative,train
+R3_0069,Amazon Reviews 2023,neutral,train
+R3_0932,Amazon Reviews 2023,negative,test
+R3_1629,DynaSent,neutral,train
+R3_0233,Amazon Reviews 2023,positive,train
+R3_0850,DynaSent,positive,train
+R3_1409,DynaSent,negative,test
+R3_0401,Amazon Reviews 2023,neutral,train
+R3_1648,Amazon Reviews 2023,negative,test
+R3_1615,DynaSent,neutral,train
+R3_0408,DynaSent,neutral,train
+R3_0808,Amazon Reviews 2023,positive,train
+R3_1126,Amazon Reviews 2023,neutral,train
+R3_0804,DynaSent,neutral,test
+R3_1102,DynaSent,negative,train
+R3_0910,DynaSent,positive,train
+R3_0994,DynaSent,negative,test
+R3_1079,Amazon Reviews 2023,positive,train
+R3_0118,Amazon Reviews 2023,positive,train
+R3_0965,DynaSent,positive,test
+R3_0335,Amazon Reviews 2023,positive,train
+R3_1505,Amazon Reviews 2023,negative,test
+R3_0499,DynaSent,negative,train
+R3_0561,DynaSent,positive,test
+R3_0964,Amazon Reviews 2023,negative,train
+R3_1153,DynaSent,neutral,test
+R3_0756,DynaSent,negative,test
+R3_1393,Amazon Reviews 2023,negative,train
+R3_1249,DynaSent,positive,test
+R3_1432,DynaSent,neutral,train
+R3_0241,DynaSent,negative,train
+R3_0460,Amazon Reviews 2023,positive,train
+R3_1059,DynaSent,positive,train
+R3_1109,DynaSent,negative,train
+R3_0815,Amazon Reviews 2023,positive,train
+R3_1222,Amazon Reviews 2023,positive,train
+R3_0729,DynaSent,negative,train
+R3_0961,Amazon Reviews 2023,neutral,train
+R3_0985,DynaSent,neutral,test
+R3_1313,DynaSent,neutral,train
+R3_0288,Amazon Reviews 2023,positive,train
+R3_1191,DynaSent,positive,train
+R3_1140,DynaSent,positive,train
+R3_0162,DynaSent,negative,train
+R3_0664,Amazon Reviews 2023,positive,train
+R3_1510,DynaSent,positive,train
+R3_1423,DynaSent,neutral,test
+R3_0144,DynaSent,negative,train
+R3_0824,DynaSent,neutral,train
+R3_0015,DynaSent,positive,train
+R3_0946,DynaSent,negative,train
+R3_1309,Amazon Reviews 2023,neutral,test
+R3_0205,DynaSent,neutral,train
+R3_1304,Amazon Reviews 2023,positive,test
+R3_0386,DynaSent,positive,train
+R3_0333,Amazon Reviews 2023,neutral,test
+R3_0081,DynaSent,positive,test
+R3_1389,DynaSent,positive,train
+R3_0601,DynaSent,neutral,train
+R3_0565,DynaSent,neutral,train
+R3_1543,Amazon Reviews 2023,positive,test
+R3_0689,DynaSent,positive,train
+R3_1413,Amazon Reviews 2023,positive,test
+R3_0954,Amazon Reviews 2023,positive,train
+R3_1133,Amazon Reviews 2023,negative,train
+R3_1397,DynaSent,positive,train
+R3_0978,DynaSent,positive,train
+R3_0471,DynaSent,positive,test
+R3_1322,DynaSent,neutral,test
+R3_0046,Amazon Reviews 2023,positive,train
+R3_0143,Amazon Reviews 2023,neutral,test
+R3_1205,Amazon Reviews 2023,neutral,train
+R3_0302,Amazon Reviews 2023,negative,test
+R3_0796,Amazon Reviews 2023,neutral,train
+R3_1537,DynaSent,negative,train
+R3_1246,DynaSent,positive,test
+R3_0827,Amazon Reviews 2023,negative,train
+R3_1195,Amazon Reviews 2023,neutral,train
+R3_0541,Amazon Reviews 2023,neutral,test
+R3_1555,Amazon Reviews 2023,positive,train
+R3_0615,DynaSent,neutral,test
+R3_1422,Amazon Reviews 2023,positive,train
+R3_1130,DynaSent,neutral,train
+R3_0634,Amazon Reviews 2023,negative,test
+R3_0072,DynaSent,negative,train
+R3_1251,Amazon Reviews 2023,positive,train
+R3_1352,Amazon Reviews 2023,neutral,test
+R3_0886,DynaSent,negative,train
+R3_0676,Amazon Reviews 2023,negative,train
+R3_0493,DynaSent,negative,train
+R3_0469,DynaSent,neutral,test
+R3_0841,Amazon Reviews 2023,negative,test
+R3_1428,DynaSent,positive,test
+R3_0642,Amazon Reviews 2023,negative,train
+R3_1329,DynaSent,negative,test
+R3_1216,DynaSent,positive,train
+R3_0983,Amazon Reviews 2023,neutral,train
+R3_0198,Amazon Reviews 2023,positive,train
+R3_0682,DynaSent,neutral,train
+R3_1571,Amazon Reviews 2023,positive,test
+R3_1411,Amazon Reviews 2023,positive,train
+R3_1611,Amazon Reviews 2023,negative,train
+R3_1212,Amazon Reviews 2023,positive,train
+R3_0287,DynaSent,negative,train
+R3_0810,DynaSent,negative,train
+R3_1531,DynaSent,positive,train
+R3_1598,Amazon Reviews 2023,negative,train
+R3_0785,Amazon Reviews 2023,negative,train
+R3_0147,Amazon Reviews 2023,negative,train
+R3_0083,Amazon Reviews 2023,neutral,test
+R3_0231,DynaSent,neutral,test
+R3_1321,Amazon Reviews 2023,positive,train
+R3_1078,DynaSent,neutral,train
+R3_0319,Amazon Reviews 2023,positive,train
+R3_1057,DynaSent,neutral,train
+R3_1175,Amazon Reviews 2023,positive,test
+R3_1377,Amazon Reviews 2023,negative,train
+R3_1478,DynaSent,neutral,train
+R3_0596,Amazon Reviews 2023,negative,train
+R3_0509,DynaSent,neutral,test
+R3_0184,Amazon Reviews 2023,positive,test
+R3_1316,Amazon Reviews 2023,negative,train
+R3_1442,DynaSent,positive,train
+R3_0950,DynaSent,neutral,train
+R3_1546,Amazon Reviews 2023,negative,train
+R3_0740,DynaSent,positive,test
+R3_0336,DynaSent,neutral,train
+R3_0366,Amazon Reviews 2023,positive,test
+R3_0789,Amazon Reviews 2023,negative,train
+R3_0644,DynaSent,positive,train
+R3_0999,DynaSent,positive,train
+R3_0736,Amazon Reviews 2023,negative,test
+R3_1260,DynaSent,negative,train
+R3_0945,DynaSent,positive,test
+R3_0883,Amazon Reviews 2023,positive,train
+R3_0463,DynaSent,negative,train
+R3_0264,Amazon Reviews 2023,negative,train
+R3_1247,Amazon Reviews 2023,positive,train
+R3_1401,DynaSent,positive,test
+R3_0708,Amazon Reviews 2023,positive,train
+R3_1603,DynaSent,positive,test
+R3_1306,DynaSent,negative,test
+R3_1573,DynaSent,negative,train
+R3_0383,DynaSent,negative,train
+R3_0473,Amazon Reviews 2023,positive,test
+R3_0906,Amazon Reviews 2023,negative,train
+R3_0564,DynaSent,positive,train
+R3_1477,DynaSent,positive,train
+R3_1443,Amazon Reviews 2023,positive,train
+R3_1421,Amazon Reviews 2023,neutral,train
+R3_1097,Amazon Reviews 2023,neutral,test
+R3_0274,DynaSent,negative,train
+R3_0345,Amazon Reviews 2023,positive,train
+R3_1297,Amazon Reviews 2023,positive,test
+R3_0392,Amazon Reviews 2023,positive,test
+R3_1009,DynaSent,neutral,train
+R3_1162,Amazon Reviews 2023,negative,train
+R3_1200,Amazon Reviews 2023,negative,train
+R3_0981,DynaSent,negative,train
+R3_1514,Amazon Reviews 2023,positive,test
+R3_1365,Amazon Reviews 2023,negative,test
+R3_1530,DynaSent,negative,train
+R3_1647,Amazon Reviews 2023,positive,train
+R3_0312,DynaSent,positive,test
+R3_1558,Amazon Reviews 2023,negative,train
+R3_0227,DynaSent,positive,train
+R3_0503,DynaSent,positive,train
+R3_0527,Amazon Reviews 2023,negative,train
+R3_1217,DynaSent,positive,test
+R3_0942,DynaSent,negative,train
+R3_0863,Amazon Reviews 2023,neutral,train
+R3_0034,Amazon Reviews 2023,neutral,train
+R3_1342,DynaSent,neutral,train
+R3_0926,DynaSent,positive,train
+R3_0053,DynaSent,positive,train
+R3_1476,Amazon Reviews 2023,positive,train
+R3_1083,Amazon Reviews 2023,negative,train
+R3_0625,Amazon Reviews 2023,positive,test
+R3_1607,DynaSent,neutral,train
+R3_0432,Amazon Reviews 2023,neutral,test
+R3_0284,DynaSent,positive,train
+R3_0350,DynaSent,negative,train
+R3_0305,DynaSent,negative,train
+R3_0572,Amazon Reviews 2023,negative,train
+R3_0712,DynaSent,negative,train
+R3_0790,Amazon Reviews 2023,neutral,train
+R3_1450,DynaSent,positive,test
+R3_0250,Amazon Reviews 2023,neutral,train
+R3_1646,Amazon Reviews 2023,positive,train
+R3_0356,DynaSent,neutral,train
+R3_0830,Amazon Reviews 2023,negative,train
+R3_1114,Amazon Reviews 2023,negative,train
+R3_0485,Amazon Reviews 2023,neutral,train
+R3_1545,DynaSent,negative,train
+R3_1394,Amazon Reviews 2023,positive,train
+R3_1581,Amazon Reviews 2023,negative,train
+R3_0918,Amazon Reviews 2023,positive,test
+R3_1274,Amazon Reviews 2023,positive,train
+R3_1298,Amazon Reviews 2023,negative,train
+R3_1199,DynaSent,positive,train
+R3_0558,DynaSent,positive,test
+R3_0419,DynaSent,negative,train
+R3_1183,Amazon Reviews 2023,negative,train
+R3_0334,DynaSent,positive,train
+R3_1484,DynaSent,negative,train
+R3_0626,DynaSent,negative,train
+R3_0577,DynaSent,positive,train
+R3_1481,DynaSent,negative,train
+R3_0437,Amazon Reviews 2023,neutral,train
+R3_1448,DynaSent,positive,train
+R3_1633,DynaSent,positive,train
+R3_0404,Amazon Reviews 2023,positive,train
+R3_1471,Amazon Reviews 2023,negative,train
+R3_0848,Amazon Reviews 2023,negative,train
+R3_1371,DynaSent,neutral,train
+R3_0071,Amazon Reviews 2023,positive,train
+R3_0368,Amazon Reviews 2023,positive,test
+R3_1506,DynaSent,positive,train
+R3_1461,Amazon Reviews 2023,negative,train
+R3_1569,DynaSent,positive,test
+R3_0021,DynaSent,positive,train
+R3_1395,DynaSent,positive,train
+R3_0908,DynaSent,negative,test
+R3_0962,Amazon Reviews 2023,negative,train
+R3_0465,Amazon Reviews 2023,positive,train
+R3_0480,Amazon Reviews 2023,negative,train
+R3_0628,Amazon Reviews 2023,positive,test
+R3_1349,DynaSent,negative,test
+R3_0129,DynaSent,positive,test
+R3_0403,DynaSent,negative,test
+R3_1332,DynaSent,positive,train
+R3_1093,Amazon Reviews 2023,positive,train
+R3_1040,DynaSent,positive,test
+R3_1134,Amazon Reviews 2023,positive,train
+R3_1301,Amazon Reviews 2023,positive,train
+R3_0653,DynaSent,positive,test
+R3_0370,DynaSent,positive,test
+R3_0008,Amazon Reviews 2023,negative,test
+R3_0178,DynaSent,positive,train
+R3_0599,DynaSent,negative,train
+R3_0103,Amazon Reviews 2023,negative,test
+R3_0177,DynaSent,neutral,train
+R3_1131,DynaSent,positive,train
+R3_0048,DynaSent,negative,train
+R3_0520,Amazon Reviews 2023,positive,train
+R3_0497,Amazon Reviews 2023,neutral,train
+R3_1492,DynaSent,positive,train
+R3_0506,DynaSent,neutral,train
+R3_0772,Amazon Reviews 2023,positive,train
+R3_1608,DynaSent,neutral,train
+R3_0406,DynaSent,neutral,train
+R3_0280,Amazon Reviews 2023,negative,test
+R3_0679,DynaSent,negative,train
+R3_1197,DynaSent,negative,train
+R3_0130,Amazon Reviews 2023,positive,test
+R3_1293,DynaSent,negative,train
+R3_0795,DynaSent,positive,train
+R3_0571,Amazon Reviews 2023,positive,train
+R3_0128,Amazon Reviews 2023,negative,train
+R3_0170,Amazon Reviews 2023,positive,train
+R3_1622,Amazon Reviews 2023,neutral,test
+R3_1119,Amazon Reviews 2023,negative,train
+R3_1283,DynaSent,negative,train
+R3_0378,DynaSent,neutral,train
+R3_1370,DynaSent,positive,train
+R3_0871,Amazon Reviews 2023,positive,test
+R3_1359,Amazon Reviews 2023,positive,train
+R3_1276,Amazon Reviews 2023,negative,train
+R3_0548,DynaSent,neutral,train
+R3_1517,Amazon Reviews 2023,negative,train
+R3_0728,Amazon Reviews 2023,positive,test
+R3_1166,DynaSent,negative,test
+R3_0326,DynaSent,negative,train
+R3_0016,Amazon Reviews 2023,negative,train
+R3_0159,DynaSent,positive,train
+R3_0576,Amazon Reviews 2023,negative,train
+R3_0744,Amazon Reviews 2023,positive,test
+R3_0749,DynaSent,neutral,train
+R3_0697,Amazon Reviews 2023,positive,test
+R3_1272,DynaSent,neutral,train
+R3_0100,DynaSent,negative,train
+R3_0329,Amazon Reviews 2023,neutral,train
+R3_0916,Amazon Reviews 2023,negative,test
+R3_0872,Amazon Reviews 2023,positive,train
+R3_0594,DynaSent,neutral,test
+R3_0375,DynaSent,positive,train
+R3_1181,DynaSent,negative,train
+R3_1203,Amazon Reviews 2023,neutral,test
+R3_1324,Amazon Reviews 2023,positive,train
+R3_0725,Amazon Reviews 2023,negative,train
+R3_0822,Amazon Reviews 2023,negative,train
+R3_0331,Amazon Reviews 2023,neutral,test
+R3_0838,DynaSent,positive,train
+R3_1363,Amazon Reviews 2023,neutral,train
+R3_1008,Amazon Reviews 2023,positive,train
+R3_1330,DynaSent,neutral,train
+R3_1606,DynaSent,neutral,train
+R3_1487,Amazon Reviews 2023,positive,train
+R3_1578,Amazon Reviews 2023,negative,train
+R3_1085,DynaSent,negative,train
+R3_1462,Amazon Reviews 2023,positive,train
+R3_0461,Amazon Reviews 2023,negative,train
+R3_1026,DynaSent,neutral,train
+R3_1576,DynaSent,negative,test
+R3_0061,Amazon Reviews 2023,negative,test
+R3_0400,Amazon Reviews 2023,positive,train
+R3_0029,Amazon Reviews 2023,positive,train
+R3_1399,DynaSent,positive,train
+R3_1360,Amazon Reviews 2023,neutral,train
+R3_0037,Amazon Reviews 2023,neutral,train
+R3_1121,Amazon Reviews 2023,positive,train
+R3_0452,DynaSent,neutral,train
+R3_1331,DynaSent,positive,train
+R3_0127,DynaSent,neutral,train
+R3_1091,Amazon Reviews 2023,negative,test
+R3_1241,Amazon Reviews 2023,positive,train
+R3_1439,DynaSent,positive,train
+R3_0117,DynaSent,negative,test
+R3_0105,Amazon Reviews 2023,positive,train
+R3_0380,Amazon Reviews 2023,positive,train
+R3_0536,Amazon Reviews 2023,positive,test
+R3_0352,DynaSent,positive,test
+R3_0294,Amazon Reviews 2023,neutral,train
+R3_0716,Amazon Reviews 2023,positive,test
+R3_1527,DynaSent,neutral,train
+R3_0092,Amazon Reviews 2023,positive,train
+R3_0591,DynaSent,negative,train
+R3_0915,Amazon Reviews 2023,positive,test
+R3_0777,Amazon Reviews 2023,neutral,train
+R3_0524,DynaSent,positive,test
+R3_1404,Amazon Reviews 2023,negative,train
+R3_1043,DynaSent,positive,train
+R3_1596,Amazon Reviews 2023,positive,train
+R3_1265,DynaSent,negative,train
+R3_1069,DynaSent,neutral,train
+R3_1132,Amazon Reviews 2023,positive,train
+R3_0738,DynaSent,positive,train
+R3_1054,DynaSent,negative,train
+R3_0598,Amazon Reviews 2023,neutral,test
+R3_0783,Amazon Reviews 2023,negative,train
+R3_0224,Amazon Reviews 2023,negative,train
+R3_1207,Amazon Reviews 2023,neutral,test
+R3_1092,Amazon Reviews 2023,neutral,train
+R3_0203,DynaSent,positive,train
+R3_0078,DynaSent,neutral,train
+R3_0802,Amazon Reviews 2023,neutral,test
+R3_0001,DynaSent,positive,train
+R3_0440,Amazon Reviews 2023,positive,train
+R3_0799,Amazon Reviews 2023,negative,train
+R3_0843,Amazon Reviews 2023,negative,test
+R3_0791,Amazon Reviews 2023,negative,train
+R3_0995,Amazon Reviews 2023,positive,train
+R3_1619,DynaSent,positive,train
+R3_1146,Amazon Reviews 2023,positive,train
+R3_0298,Amazon Reviews 2023,neutral,test
+R3_0278,Amazon Reviews 2023,neutral,test
+R3_1210,DynaSent,neutral,train
+R3_0323,DynaSent,positive,train
+R3_0491,Amazon Reviews 2023,negative,train
+R3_1496,DynaSent,negative,train
+R3_0609,DynaSent,positive,train
+R3_1282,DynaSent,positive,train
+R3_1145,Amazon Reviews 2023,positive,train
+R3_1539,Amazon Reviews 2023,positive,test
+R3_1257,Amazon Reviews 2023,neutral,train
+R3_1456,DynaSent,negative,test
+R3_1087,DynaSent,negative,train
+R3_1317,Amazon Reviews 2023,negative,test
+R3_0924,DynaSent,positive,test
+R3_1469,DynaSent,positive,train
+R3_1406,DynaSent,negative,train
+R3_0702,DynaSent,positive,train
+R3_0660,DynaSent,negative,test
+R3_1513,DynaSent,positive,train
+R3_0641,DynaSent,negative,train
+R3_0310,Amazon Reviews 2023,negative,test
+R3_1219,DynaSent,negative,test
+R3_1495,Amazon Reviews 2023,negative,test
+R3_0282,Amazon Reviews 2023,negative,train
+R3_1528,Amazon Reviews 2023,positive,train
+R3_1049,Amazon Reviews 2023,neutral,train
+R3_0619,Amazon Reviews 2023,positive,train
+R3_0149,DynaSent,positive,train
+R3_0398,DynaSent,neutral,train
+R3_1037,Amazon Reviews 2023,neutral,train
+R3_0720,Amazon Reviews 2023,positive,train
+R3_0487,DynaSent,neutral,train
+R3_1300,DynaSent,neutral,train
+R3_0878,DynaSent,positive,train
+R3_0272,DynaSent,positive,train
+R3_1468,Amazon Reviews 2023,negative,train
+R3_1572,DynaSent,neutral,train
+R3_1290,Amazon Reviews 2023,negative,test
+R3_1228,DynaSent,negative,train
+R3_0953,DynaSent,positive,test
+R3_0087,Amazon Reviews 2023,neutral,train
+R3_0814,Amazon Reviews 2023,neutral,test
+R3_1447,DynaSent,positive,train
+R3_1438,Amazon Reviews 2023,positive,train
+R3_0327,DynaSent,negative,train
+R3_0109,Amazon Reviews 2023,positive,train
+R3_0156,Amazon Reviews 2023,negative,train
+R3_0531,Amazon Reviews 2023,positive,train
+R3_1337,Amazon Reviews 2023,positive,test
+R3_0668,DynaSent,negative,train
+R3_0835,Amazon Reviews 2023,negative,train
+R3_1533,Amazon Reviews 2023,neutral,test
+R3_1250,DynaSent,neutral,train
+R3_0862,DynaSent,positive,test
+R3_1525,DynaSent,neutral,test
+R3_0721,DynaSent,neutral,test
+R3_0472,Amazon Reviews 2023,positive,train
+R3_0849,DynaSent,positive,test
+R3_0076,Amazon Reviews 2023,negative,test
+R3_0135,Amazon Reviews 2023,negative,train
+R3_0002,DynaSent,neutral,test
+R3_1561,Amazon Reviews 2023,positive,test
+R3_1549,DynaSent,positive,train
+R3_1480,Amazon Reviews 2023,positive,test
+R3_0320,DynaSent,positive,train
+R3_1436,DynaSent,positive,train
+R3_1584,Amazon Reviews 2023,neutral,test
+R3_1644,Amazon Reviews 2023,positive,train
+R3_1063,Amazon Reviews 2023,positive,train
+R3_0519,Amazon Reviews 2023,negative,train
+R3_1613,Amazon Reviews 2023,positive,train
+R3_0797,Amazon Reviews 2023,neutral,train
+R3_0700,Amazon Reviews 2023,negative,train
+R3_0568,Amazon Reviews 2023,positive,train
+R3_1052,Amazon Reviews 2023,negative,test
+R3_0252,Amazon Reviews 2023,negative,train
+R3_0379,Amazon Reviews 2023,negative,test
+R3_1483,Amazon Reviews 2023,negative,train
+R3_1498,DynaSent,negative,train
+R3_0063,Amazon Reviews 2023,neutral,train
+R3_1334,Amazon Reviews 2023,positive,train
+R3_0090,DynaSent,negative,train
+R3_0956,Amazon Reviews 2023,negative,train
+R3_1073,DynaSent,negative,test
+R3_0157,DynaSent,positive,train
+R3_0442,Amazon Reviews 2023,positive,train
+R3_1136,DynaSent,neutral,train
+R3_0415,Amazon Reviews 2023,positive,train
+R3_1400,DynaSent,neutral,train
+R3_0836,Amazon Reviews 2023,positive,train
+R3_0553,DynaSent,positive,train
+R3_0512,Amazon Reviews 2023,negative,train
+R3_1547,Amazon Reviews 2023,negative,train
+R3_1172,Amazon Reviews 2023,negative,train
+R3_0764,DynaSent,positive,train
+R3_0691,DynaSent,positive,train
+R3_1041,DynaSent,negative,train
+R3_0474,DynaSent,neutral,train
+R3_1427,Amazon Reviews 2023,negative,test
+R3_1560,Amazon Reviews 2023,positive,test
+R3_0929,Amazon Reviews 2023,positive,test
+R3_0181,DynaSent,neutral,train
+R3_1154,DynaSent,positive,train
+R3_1520,Amazon Reviews 2023,neutral,train
+R3_1201,Amazon Reviews 2023,positive,test
+R3_1515,Amazon Reviews 2023,negative,train
+R3_0402,DynaSent,positive,test
+R3_0346,DynaSent,neutral,test
+R3_0845,DynaSent,negative,train
+R3_0251,Amazon Reviews 2023,negative,train
+R3_1062,DynaSent,neutral,train
+R3_0051,Amazon Reviews 2023,neutral,train
+R3_0986,DynaSent,negative,train
+R3_0121,DynaSent,positive,test
+R3_1231,DynaSent,negative,test
+R3_1095,DynaSent,negative,train
+R3_0220,Amazon Reviews 2023,negative,test
+R3_0268,Amazon Reviews 2023,negative,train
+R3_0369,Amazon Reviews 2023,negative,test
+R3_0193,Amazon Reviews 2023,negative,test
+R3_0844,DynaSent,neutral,test
+R3_0291,Amazon Reviews 2023,positive,train
+R3_0693,DynaSent,positive,test
+R3_0898,Amazon Reviews 2023,positive,test
+R3_0698,DynaSent,negative,test
+R3_0889,Amazon Reviews 2023,positive,test
+R3_1534,Amazon Reviews 2023,neutral,train
+R3_1190,DynaSent,neutral,train
+R3_1214,DynaSent,neutral,train
+R3_1307,Amazon Reviews 2023,negative,test
+R3_0547,DynaSent,negative,train
+R3_0075,Amazon Reviews 2023,negative,train
+R3_1355,Amazon Reviews 2023,positive,train
+R3_0955,DynaSent,positive,train
+R3_0253,DynaSent,positive,test
+R3_0433,Amazon Reviews 2023,positive,train
+R3_1382,Amazon Reviews 2023,neutral,train
+R3_0780,Amazon Reviews 2023,neutral,test
+R3_0597,Amazon Reviews 2023,negative,train
+R3_0774,DynaSent,negative,train
+R3_0012,DynaSent,positive,test
+R3_0766,Amazon Reviews 2023,positive,test
+R3_1490,Amazon Reviews 2023,negative,train
+R3_0655,Amazon Reviews 2023,neutral,train
+R3_1106,DynaSent,positive,test
+R3_0735,DynaSent,positive,train
+R3_0958,Amazon Reviews 2023,neutral,train
+R3_1536,DynaSent,negative,train
+R3_1135,Amazon Reviews 2023,positive,train
+R3_1472,DynaSent,neutral,train
+R3_0180,Amazon Reviews 2023,neutral,train
+R3_1155,Amazon Reviews 2023,positive,train
+R3_0514,DynaSent,positive,test
+R3_0313,Amazon Reviews 2023,positive,train
+R3_0441,DynaSent,negative,train
+R3_0984,DynaSent,neutral,train
+R3_0857,DynaSent,negative,test
+R3_0377,Amazon Reviews 2023,positive,train
+R3_0206,Amazon Reviews 2023,positive,train
+R3_0289,DynaSent,neutral,train
+R3_0057,Amazon Reviews 2023,negative,train
+R3_0501,Amazon Reviews 2023,negative,train
+R3_1128,Amazon Reviews 2023,neutral,train
+R3_1258,DynaSent,negative,test
+R3_0232,DynaSent,positive,train
+R3_1339,Amazon Reviews 2023,negative,train
+R3_0742,Amazon Reviews 2023,neutral,train
+R3_0779,DynaSent,negative,train
+R3_0590,Amazon Reviews 2023,positive,test
+R3_0238,Amazon Reviews 2023,positive,train
+R3_0881,Amazon Reviews 2023,neutral,train
+R3_0237,DynaSent,neutral,test
+R3_0427,Amazon Reviews 2023,negative,train
+R3_1467,DynaSent,positive,train
+R3_1493,Amazon Reviews 2023,neutral,train
+R3_0582,DynaSent,positive,train
+R3_1248,Amazon Reviews 2023,neutral,train
+R3_0176,DynaSent,positive,train
+R3_1254,Amazon Reviews 2023,positive,test
+R3_1626,Amazon Reviews 2023,positive,train
+R3_1444,DynaSent,neutral,train
+R3_0998,Amazon Reviews 2023,positive,test
+R3_1620,Amazon Reviews 2023,positive,train
+R3_0318,DynaSent,positive,train
+R3_1475,DynaSent,neutral,train
+R3_1482,DynaSent,positive,train
+R3_1524,DynaSent,neutral,test
+R3_1345,DynaSent,positive,train
+R3_1414,DynaSent,negative,train
+R3_1522,DynaSent,positive,train
+R3_0753,DynaSent,negative,test
+R3_1161,DynaSent,neutral,train
+R3_0575,DynaSent,negative,train
+R3_1453,DynaSent,neutral,test
+R3_0265,DynaSent,neutral,train
+R3_0292,DynaSent,neutral,train
+R3_1435,Amazon Reviews 2023,neutral,train
+R3_0885,Amazon Reviews 2023,negative,train
+R3_0600,Amazon Reviews 2023,negative,test
+R3_1099,Amazon Reviews 2023,positive,train
+R3_0155,DynaSent,positive,train
+R3_1540,DynaSent,negative,test
+R3_0539,Amazon Reviews 2023,neutral,train
+R3_1239,DynaSent,neutral,test
+R3_0882,Amazon Reviews 2023,positive,train
+R3_1167,Amazon Reviews 2023,positive,train
+R3_1565,Amazon Reviews 2023,positive,test
+R3_0982,Amazon Reviews 2023,positive,train
+R3_0259,Amazon Reviews 2023,neutral,train
+R3_0317,Amazon Reviews 2023,neutral,train
+R3_1601,DynaSent,neutral,train
+R3_0108,DynaSent,neutral,test
+R3_1538,DynaSent,positive,train
+R3_1280,Amazon Reviews 2023,negative,train
+R3_0428,Amazon Reviews 2023,negative,train
+R3_0086,DynaSent,negative,test
+R3_1415,DynaSent,positive,train
+R3_1159,DynaSent,negative,test
+R3_0858,Amazon Reviews 2023,positive,test
+R3_0593,DynaSent,neutral,train
+R3_0611,Amazon Reviews 2023,neutral,train
+R3_0525,Amazon Reviews 2023,negative,train
+R3_0011,Amazon Reviews 2023,negative,test
+R3_1090,Amazon Reviews 2023,positive,test
+R3_0439,DynaSent,negative,train
+R3_0343,DynaSent,negative,train
+R3_0972,Amazon Reviews 2023,neutral,train
+R3_0711,DynaSent,neutral,train
+R3_1029,Amazon Reviews 2023,positive,train
+R3_1032,DynaSent,negative,train
+R3_0670,Amazon Reviews 2023,negative,train
+R3_1245,DynaSent,neutral,train
+R3_0846,DynaSent,positive,train
+R3_0126,Amazon Reviews 2023,positive,train
+R3_0258,DynaSent,positive,train
+R3_0944,Amazon Reviews 2023,negative,train
+R3_0516,DynaSent,negative,test
+R3_1567,DynaSent,negative,test
+R3_1229,Amazon Reviews 2023,neutral,train
+R3_0005,Amazon Reviews 2023,neutral,train
+R3_1177,Amazon Reviews 2023,negative,train
+R3_0717,Amazon Reviews 2023,negative,train
+R3_1027,Amazon Reviews 2023,negative,train
+R3_1599,Amazon Reviews 2023,positive,train
+R3_1196,Amazon Reviews 2023,neutral,train
+R3_0640,DynaSent,neutral,train
+R3_0632,Amazon Reviews 2023,negative,train
+R3_0413,DynaSent,negative,train
+R3_0014,Amazon Reviews 2023,neutral,train
+R3_0484,Amazon Reviews 2023,neutral,train
+R3_1623,Amazon Reviews 2023,positive,train
+R3_0476,DynaSent,negative,train
+R3_0657,Amazon Reviews 2023,neutral,test
+R3_0537,Amazon Reviews 2023,negative,train
+R3_0968,Amazon Reviews 2023,negative,train
+R3_0164,DynaSent,positive,test
+R3_0483,Amazon Reviews 2023,negative,test
+R3_0131,Amazon Reviews 2023,positive,train
+R3_1082,Amazon Reviews 2023,neutral,test
+R3_1441,Amazon Reviews 2023,neutral,train
+R3_1408,DynaSent,positive,test
+R3_0073,Amazon Reviews 2023,negative,test
+R3_0515,Amazon Reviews 2023,neutral,train
+R3_1320,DynaSent,negative,train
+R3_0304,Amazon Reviews 2023,positive,train
+R3_1384,Amazon Reviews 2023,positive,train
+R3_1016,DynaSent,neutral,train
+R3_0341,DynaSent,positive,train
+R3_1457,DynaSent,negative,train
+R3_1486,DynaSent,neutral,test
+R3_0812,Amazon Reviews 2023,positive,train
+R3_0879,Amazon Reviews 2023,neutral,train
+R3_0734,Amazon Reviews 2023,positive,test
+R3_0424,Amazon Reviews 2023,neutral,train
+R3_1080,DynaSent,negative,train
+R3_0586,Amazon Reviews 2023,negative,test
+R3_0681,DynaSent,negative,train
+R3_1227,DynaSent,positive,test
+R3_0464,Amazon Reviews 2023,positive,test
+R3_1489,DynaSent,negative,train
+R3_1065,Amazon Reviews 2023,negative,train
+R3_0397,Amazon Reviews 2023,positive,test
+R3_1375,Amazon Reviews 2023,negative,train
+R3_1459,DynaSent,positive,test
+R3_1112,DynaSent,neutral,train
+R3_1554,DynaSent,neutral,train
+R3_0179,DynaSent,negative,train
+R3_0741,Amazon Reviews 2023,neutral,train
+R3_0508,DynaSent,positive,test
+R3_0301,DynaSent,positive,train
+R3_1002,DynaSent,positive,train
+R3_0079,DynaSent,neutral,test
+R3_0229,Amazon Reviews 2023,positive,train
+R3_0819,Amazon Reviews 2023,negative,train
+R3_0989,Amazon Reviews 2023,negative,train
+R3_0030,Amazon Reviews 2023,neutral,train
+R3_0226,Amazon Reviews 2023,neutral,train
+R3_1256,DynaSent,negative,train
+R3_0033,DynaSent,neutral,test
+R3_1242,Amazon Reviews 2023,neutral,train
+R3_0894,DynaSent,neutral,train
+R3_1362,DynaSent,neutral,train
+R3_0959,Amazon Reviews 2023,positive,train
+R3_1204,Amazon Reviews 2023,negative,test
+R3_0152,Amazon Reviews 2023,positive,train
+R3_0223,Amazon Reviews 2023,negative,train
+R3_0703,Amazon Reviews 2023,positive,train
+R3_1314,Amazon Reviews 2023,positive,train
+R3_1434,Amazon Reviews 2023,positive,test
+R3_1066,DynaSent,neutral,train
+R3_0834,Amazon Reviews 2023,negative,test
+R3_0114,DynaSent,positive,train
+R3_0290,DynaSent,neutral,test
+R3_1101,Amazon Reviews 2023,negative,train
+R3_1022,DynaSent,positive,train
+R3_0974,DynaSent,positive,train
+R3_1089,Amazon Reviews 2023,negative,train
+R3_0633,DynaSent,negative,train
+R3_0776,Amazon Reviews 2023,negative,train
+R3_0890,Amazon Reviews 2023,positive,train
+R3_0900,DynaSent,positive,train
+R3_1521,DynaSent,neutral,train
+R3_0618,Amazon Reviews 2023,positive,train
+R3_0674,Amazon Reviews 2023,positive,train
+R3_1003,Amazon Reviews 2023,positive,train
+R3_1189,Amazon Reviews 2023,negative,train
+R3_1367,Amazon Reviews 2023,positive,train
+R3_1252,Amazon Reviews 2023,positive,train
+R3_0140,Amazon Reviews 2023,positive,train
+R3_1238,Amazon Reviews 2023,neutral,train
+R3_0914,Amazon Reviews 2023,positive,train
+R3_0166,DynaSent,neutral,test
+R3_1211,DynaSent,positive,train
+R3_0813,DynaSent,positive,train
+R3_0215,Amazon Reviews 2023,positive,test
+R3_1202,DynaSent,positive,train
+R3_0132,DynaSent,positive,test
+R3_0315,DynaSent,negative,train
+R3_0139,Amazon Reviews 2023,negative,train
+R3_1319,Amazon Reviews 2023,positive,train
+R3_0417,DynaSent,negative,train
+R3_1030,DynaSent,negative,test
+R3_0039,DynaSent,neutral,train
+R3_0707,DynaSent,negative,train
+R3_0137,DynaSent,positive,train
+R3_1526,DynaSent,positive,test
+R3_1123,DynaSent,neutral,test
+R3_0026,DynaSent,negative,train
+R3_0658,Amazon Reviews 2023,positive,train
+R3_0450,DynaSent,negative,train
+R3_0579,Amazon Reviews 2023,neutral,test
+R3_1077,DynaSent,positive,train
+R3_0303,DynaSent,negative,test
+R3_1568,DynaSent,positive,train
+R3_1632,DynaSent,positive,train
+R3_1053,Amazon Reviews 2023,neutral,test
+R3_1311,DynaSent,neutral,test
+R3_0778,Amazon Reviews 2023,neutral,test
+R3_0245,Amazon Reviews 2023,neutral,test
+R3_0104,DynaSent,positive,test
+R3_0277,Amazon Reviews 2023,positive,test
+R3_0394,DynaSent,positive,train
+R3_0111,DynaSent,negative,train
+R3_0160,DynaSent,positive,train
+R3_0748,DynaSent,neutral,train
+R3_1294,Amazon Reviews 2023,positive,test
+R3_1137,Amazon Reviews 2023,neutral,train
+R3_0661,DynaSent,negative,train
+R3_1275,Amazon Reviews 2023,positive,train
+R3_0330,DynaSent,negative,test
+R3_0134,DynaSent,positive,train
+R3_0638,DynaSent,negative,train
+R3_0168,Amazon Reviews 2023,negative,test
+R3_1542,DynaSent,negative,train
+R3_0928,Amazon Reviews 2023,negative,train
+R3_1179,Amazon Reviews 2023,neutral,test
+R3_1021,DynaSent,positive,train
+R3_0025,Amazon Reviews 2023,negative,train
+R3_0807,DynaSent,negative,train
+R3_0444,Amazon Reviews 2023,positive,train
+R3_0151,Amazon Reviews 2023,positive,train
+R3_0095,Amazon Reviews 2023,positive,train
+R3_1600,Amazon Reviews 2023,neutral,test
+R3_0218,Amazon Reviews 2023,neutral,train
+R3_1048,Amazon Reviews 2023,positive,train
+R3_0781,DynaSent,negative,train
+R3_0901,Amazon Reviews 2023,positive,test
+R3_1583,Amazon Reviews 2023,positive,test
+R3_0865,Amazon Reviews 2023,negative,train
+R3_0293,Amazon Reviews 2023,positive,train
+R3_0713,Amazon Reviews 2023,positive,test
+R3_1198,DynaSent,positive,train
+R3_0101,Amazon Reviews 2023,neutral,train
+R3_1050,Amazon Reviews 2023,neutral,test
+R3_0784,DynaSent,positive,test
+R3_1418,Amazon Reviews 2023,positive,train
+R3_0490,Amazon Reviews 2023,negative,test
+R3_0701,DynaSent,negative,test
+R3_1269,DynaSent,negative,test
+R3_0751,DynaSent,positive,train
+R3_0963,DynaSent,positive,test
+R3_1013,Amazon Reviews 2023,neutral,train
+R3_0243,Amazon Reviews 2023,neutral,test
+R3_0074,Amazon Reviews 2023,neutral,test
+R3_0560,Amazon Reviews 2023,negative,train
+R3_1452,DynaSent,positive,train
+R3_1398,Amazon Reviews 2023,positive,train
+R3_0119,Amazon Reviews 2023,neutral,train
+R3_1139,DynaSent,negative,test
+R3_0521,Amazon Reviews 2023,negative,test
+R3_0714,DynaSent,negative,train
+R3_0993,Amazon Reviews 2023,neutral,train
+R3_0006,Amazon Reviews 2023,positive,train
+R3_0255,Amazon Reviews 2023,neutral,train
+R3_1169,DynaSent,negative,train
+R3_1094,DynaSent,positive,train
+R3_1039,Amazon Reviews 2023,neutral,train
+R3_0384,Amazon Reviews 2023,negative,train
+R3_1103,Amazon Reviews 2023,negative,test
+R3_0517,DynaSent,negative,train
+R3_0267,Amazon Reviews 2023,positive,train
+R3_0584,Amazon Reviews 2023,positive,test
+R3_0767,Amazon Reviews 2023,positive,test
+R3_0060,Amazon Reviews 2023,negative,test
+R3_0167,DynaSent,positive,train
+R3_0816,Amazon Reviews 2023,positive,test
+R3_0332,DynaSent,neutral,test
+R3_0248,Amazon Reviews 2023,positive,train
+R3_1323,DynaSent,neutral,train
+R3_0500,Amazon Reviews 2023,neutral,test
+R3_1390,DynaSent,positive,test
+R3_1451,DynaSent,negative,test
+R3_0637,DynaSent,negative,train
+R3_1511,Amazon Reviews 2023,positive,train
+R3_0235,Amazon Reviews 2023,negative,train
+R3_0627,DynaSent,neutral,test
+R3_1215,Amazon Reviews 2023,negative,train
+R3_0431,DynaSent,neutral,train
+R3_1011,DynaSent,neutral,test
+R3_1501,Amazon Reviews 2023,negative,train
+R3_0192,Amazon Reviews 2023,neutral,train
+R3_1305,Amazon Reviews 2023,negative,train
+R3_1176,DynaSent,negative,test
+R3_1380,Amazon Reviews 2023,positive,train
+R3_1281,Amazon Reviews 2023,positive,train
+R3_1017,DynaSent,neutral,train
+R3_0185,DynaSent,neutral,train
+R3_0688,Amazon Reviews 2023,negative,test
+R3_0639,DynaSent,negative,train
+R3_0570,Amazon Reviews 2023,negative,train
+R3_0934,Amazon Reviews 2023,positive,test
+R3_1243,Amazon Reviews 2023,negative,test
+R3_1240,DynaSent,positive,train
+R3_1358,DynaSent,positive,test
+R3_0743,DynaSent,neutral,test
+R3_0496,DynaSent,neutral,train
+R3_0592,DynaSent,negative,test
+R3_0937,DynaSent,negative,test
+R3_1042,DynaSent,positive,train
+R3_0980,Amazon Reviews 2023,negative,train
+R3_0381,Amazon Reviews 2023,positive,train
+R3_0028,Amazon Reviews 2023,negative,train
+R3_0396,DynaSent,neutral,test
+R3_1253,DynaSent,neutral,train
+R3_0148,DynaSent,negative,test
+R3_0798,Amazon Reviews 2023,positive,test
+R3_0624,DynaSent,positive,train
+R3_0239,Amazon Reviews 2023,positive,train
+R3_0911,Amazon Reviews 2023,neutral,test
+R3_0896,DynaSent,positive,train
+R3_1470,Amazon Reviews 2023,positive,test
+R3_0107,Amazon Reviews 2023,positive,train
+R3_0351,Amazon Reviews 2023,negative,train
+R3_0390,DynaSent,positive,train
+R3_1118,Amazon Reviews 2023,negative,test
+R3_1284,DynaSent,positive,test
+R3_1587,DynaSent,negative,test
+R3_0171,DynaSent,negative,train
+R3_1279,Amazon Reviews 2023,neutral,train
+R3_1378,Amazon Reviews 2023,negative,train
+R3_1277,DynaSent,neutral,train
+R3_0307,DynaSent,positive,test
+R3_0416,Amazon Reviews 2023,positive,test
+R3_1645,Amazon Reviews 2023,neutral,train
+R3_1425,Amazon Reviews 2023,neutral,test
+R3_1006,DynaSent,neutral,train
+R3_0270,DynaSent,negative,test
+R3_0631,DynaSent,negative,test
+R3_0951,DynaSent,positive,test
+R3_0163,DynaSent,positive,test
+R3_0414,DynaSent,neutral,test
+R3_0096,Amazon Reviews 2023,negative,test
+R3_0099,Amazon Reviews 2023,neutral,test
+R3_0877,Amazon Reviews 2023,positive,train
+R3_0823,Amazon Reviews 2023,negative,train
+R3_0975,Amazon Reviews 2023,neutral,train
+R3_0687,DynaSent,positive,test
+R3_0873,Amazon Reviews 2023,positive,train
+R3_0230,Amazon Reviews 2023,positive,train
+R3_1289,Amazon Reviews 2023,positive,train
+R3_0009,DynaSent,neutral,test
+R3_0897,DynaSent,negative,test
+R3_1564,Amazon Reviews 2023,negative,test
+R3_1597,DynaSent,positive,train
+R3_0866,DynaSent,positive,test
+R3_1431,Amazon Reviews 2023,neutral,test
+R3_0792,Amazon Reviews 2023,positive,train
+R3_1023,Amazon Reviews 2023,positive,test
+R3_0190,Amazon Reviews 2023,negative,train
+R3_1357,Amazon Reviews 2023,negative,test
+R3_1328,Amazon Reviews 2023,negative,train
+R3_0145,DynaSent,positive,train
+R3_0699,DynaSent,positive,train
+R3_1308,Amazon Reviews 2023,negative,train
+R3_0920,DynaSent,neutral,test
+R3_1036,DynaSent,negative,train
+R3_1519,Amazon Reviews 2023,positive,train
+R3_0891,DynaSent,positive,test
+R3_0595,DynaSent,neutral,train
+R3_0532,Amazon Reviews 2023,negative,train
+R3_0895,DynaSent,positive,train
+R3_1641,Amazon Reviews 2023,negative,test
+R3_1152,Amazon Reviews 2023,negative,test
+R3_0058,DynaSent,positive,train
+R3_1058,DynaSent,positive,test
+R3_0935,DynaSent,negative,train
+R3_0363,DynaSent,positive,train
+R3_0244,Amazon Reviews 2023,negative,train
+R3_0093,Amazon Reviews 2023,negative,train
+R3_0338,Amazon Reviews 2023,neutral,train
+R3_1014,DynaSent,negative,train
+R3_1326,Amazon Reviews 2023,negative,train
+R3_0948,DynaSent,positive,train
+R3_1110,Amazon Reviews 2023,negative,test
+R3_0191,DynaSent,negative,test
+R3_0040,DynaSent,neutral,test
+R3_0976,Amazon Reviews 2023,positive,train
+R3_0635,DynaSent,neutral,train
+R3_0765,Amazon Reviews 2023,positive,train
+R3_0724,DynaSent,positive,train
+R3_1129,Amazon Reviews 2023,neutral,test
+R3_0064,Amazon Reviews 2023,negative,train
+R3_0234,Amazon Reviews 2023,negative,test
+R3_0677,DynaSent,positive,test
+R3_1366,Amazon Reviews 2023,positive,test
+R3_0903,Amazon Reviews 2023,positive,train
+R3_0254,DynaSent,neutral,train
+R3_1433,DynaSent,neutral,train
+R3_0423,Amazon Reviews 2023,neutral,train
+R3_0775,Amazon Reviews 2023,positive,test
+R3_1233,Amazon Reviews 2023,positive,test
+R3_0859,DynaSent,positive,train
+R3_1429,Amazon Reviews 2023,positive,test
+R3_0925,Amazon Reviews 2023,negative,test
+R3_0080,DynaSent,negative,train
+R3_0990,Amazon Reviews 2023,positive,train
+R3_1107,Amazon Reviews 2023,positive,train
+R3_0498,Amazon Reviews 2023,negative,test
+R3_1616,Amazon Reviews 2023,positive,test
+R3_1383,DynaSent,positive,test
+R3_0088,Amazon Reviews 2023,neutral,train
+R3_0065,DynaSent,positive,test
+R3_1295,Amazon Reviews 2023,positive,train
+R3_0154,DynaSent,positive,test
+R3_0614,DynaSent,positive,train
+R3_1488,Amazon Reviews 2023,neutral,train
+R3_0831,DynaSent,positive,train
+R3_0913,Amazon Reviews 2023,negative,train
+R3_0045,DynaSent,positive,test
+R3_0391,DynaSent,neutral,train
+R3_0221,Amazon Reviews 2023,positive,train
+R3_0141,Amazon Reviews 2023,negative,test
+R3_1374,DynaSent,positive,train
+R3_1158,Amazon Reviews 2023,neutral,train
+R3_0262,DynaSent,neutral,train
+R3_0899,Amazon Reviews 2023,negative,train
+R3_1104,Amazon Reviews 2023,negative,train
+R3_0196,DynaSent,negative,train
+R3_1074,Amazon Reviews 2023,negative,train
+R3_0719,Amazon Reviews 2023,neutral,train
+R3_1405,Amazon Reviews 2023,positive,train
+R3_1627,DynaSent,positive,train
+R3_1209,DynaSent,positive,train
+R3_1497,DynaSent,negative,test
+R3_0359,Amazon Reviews 2023,neutral,train
+R3_1061,DynaSent,negative,test
+R3_1020,DynaSent,positive,train
+R3_1364,Amazon Reviews 2023,neutral,test
+R3_1001,Amazon Reviews 2023,positive,train
+R3_0936,DynaSent,positive,train
+R3_0755,DynaSent,neutral,train
+R3_0421,Amazon Reviews 2023,neutral,test
+R3_0010,DynaSent,negative,train
+R3_1120,DynaSent,neutral,train
+R3_1602,DynaSent,neutral,train
+R3_0535,Amazon Reviews 2023,negative,train
+R3_0549,DynaSent,neutral,test
+R3_0299,Amazon Reviews 2023,negative,test
+R3_1440,DynaSent,positive,train
+R3_0123,DynaSent,negative,test
+R3_1544,Amazon Reviews 2023,negative,train
+R3_1373,DynaSent,negative,train
+R3_1361,Amazon Reviews 2023,positive,train
+R3_1160,Amazon Reviews 2023,positive,train
+R3_1552,DynaSent,negative,train
+R3_1529,DynaSent,positive,train
+R3_0770,DynaSent,neutral,train
+R3_1392,Amazon Reviews 2023,neutral,train
+R3_0089,Amazon Reviews 2023,neutral,train
+R3_1604,DynaSent,positive,train
+R3_1033,Amazon Reviews 2023,positive,train
+R3_0098,Amazon Reviews 2023,negative,train
+R3_0349,Amazon Reviews 2023,positive,train
+R3_0212,DynaSent,positive,train
+R3_0747,DynaSent,neutral,test
+R3_1507,Amazon Reviews 2023,negative,train
+R3_1430,Amazon Reviews 2023,neutral,test
+R3_1614,Amazon Reviews 2023,negative,train
+R3_1550,Amazon Reviews 2023,negative,test
+R3_0479,Amazon Reviews 2023,positive,train
+R3_0492,DynaSent,neutral,test
+R3_1071,DynaSent,negative,train
+R3_0365,Amazon Reviews 2023,neutral,train
+R3_0297,Amazon Reviews 2023,negative,train
+R3_1512,Amazon Reviews 2023,negative,test
+R3_1244,Amazon Reviews 2023,positive,test
+R3_1636,DynaSent,neutral,train
+R3_0648,Amazon Reviews 2023,positive,train
+R3_0563,DynaSent,negative,train
+R3_1088,DynaSent,negative,train
+R3_1270,DynaSent,negative,train
+R3_0443,DynaSent,positive,test
+R3_1577,Amazon Reviews 2023,positive,train
+R3_0540,Amazon Reviews 2023,neutral,test
+R3_0768,DynaSent,neutral,train
+R3_0869,DynaSent,neutral,train
+R3_0690,Amazon Reviews 2023,positive,test
+R3_0188,Amazon Reviews 2023,positive,train
+R3_0407,Amazon Reviews 2023,positive,test
+R3_1012,DynaSent,positive,train
+R3_1173,DynaSent,positive,train
+R3_0752,Amazon Reviews 2023,negative,train
+R3_1051,DynaSent,negative,train
+R3_0462,DynaSent,positive,test
+R3_0671,Amazon Reviews 2023,positive,test
+R3_0656,DynaSent,negative,train
+R3_0786,Amazon Reviews 2023,positive,train
+R3_1084,DynaSent,negative,train
+R3_0715,DynaSent,negative,test
+R3_0425,DynaSent,neutral,train
+R3_0044,Amazon Reviews 2023,neutral,train
+R3_0662,Amazon Reviews 2023,positive,train
+R3_0636,DynaSent,negative,train
+R3_0988,Amazon Reviews 2023,negative,test
+R3_0821,DynaSent,positive,train
+R3_1624,Amazon Reviews 2023,positive,train
+R3_0856,DynaSent,neutral,train
+R3_1499,Amazon Reviews 2023,negative,test
+R3_0610,DynaSent,negative,test
+R3_0486,DynaSent,positive,test
+R3_1150,Amazon Reviews 2023,neutral,train
+R3_1018,DynaSent,positive,test
+R3_1650,DynaSent,neutral,test
+R3_0082,Amazon Reviews 2023,positive,train
+R3_0325,Amazon Reviews 2023,neutral,train
+R3_1491,Amazon Reviews 2023,negative,train
+R3_0020,DynaSent,positive,train
+R3_0455,DynaSent,positive,train
+R3_1111,Amazon Reviews 2023,negative,train
+R3_0759,DynaSent,positive,train
+R3_1341,Amazon Reviews 2023,negative,train
+R3_0035,Amazon Reviews 2023,negative,train
+R3_0905,Amazon Reviews 2023,negative,train
+R3_1523,Amazon Reviews 2023,negative,train
+R3_0801,Amazon Reviews 2023,positive,train
+R3_1580,DynaSent,positive,train
+R3_0097,DynaSent,neutral,train
+R3_1108,DynaSent,negative,train
+R3_0367,Amazon Reviews 2023,negative,train
+R3_1610,Amazon Reviews 2023,negative,train
+R3_1630,Amazon Reviews 2023,positive,train
+R3_0761,Amazon Reviews 2023,positive,train
+R3_0919,Amazon Reviews 2023,positive,train
+R3_0760,DynaSent,negative,test
+R3_1631,Amazon Reviews 2023,neutral,train
+R3_1296,Amazon Reviews 2023,neutral,train
+R3_0507,DynaSent,neutral,test
+R3_1518,Amazon Reviews 2023,negative,train
+R3_0649,DynaSent,neutral,test
+R3_1586,Amazon Reviews 2023,negative,train
+R3_1232,DynaSent,positive,train
+R3_1075,Amazon Reviews 2023,neutral,train
+R3_0973,Amazon Reviews 2023,positive,train
+R3_1589,DynaSent,negative,train
+R3_0032,DynaSent,negative,train
+R3_0122,DynaSent,neutral,test
+R3_1236,DynaSent,positive,train
+R3_1376,DynaSent,positive,train
+R3_1350,DynaSent,negative,train
+R3_1348,Amazon Reviews 2023,neutral,train
+R3_0893,DynaSent,positive,train
+R3_1595,DynaSent,positive,train
+R3_1570,DynaSent,neutral,train
+R3_0360,DynaSent,negative,train
+R3_0052,DynaSent,negative,train
+R3_0876,DynaSent,negative,test
+R3_0773,DynaSent,negative,train
+R3_1127,DynaSent,negative,train
+R3_1220,DynaSent,negative,train
+R3_0806,Amazon Reviews 2023,negative,test
+R3_0405,DynaSent,positive,train
+R3_0731,Amazon Reviews 2023,neutral,train
+R3_0832,Amazon Reviews 2023,neutral,test
+R3_0726,DynaSent,negative,train
+R3_0588,Amazon Reviews 2023,neutral,train
+R3_0434,DynaSent,negative,train
+R3_0675,DynaSent,negative,test
+R3_1288,DynaSent,negative,train
+R3_0361,Amazon Reviews 2023,positive,train
+R3_1100,Amazon Reviews 2023,positive,test
+R3_0467,DynaSent,positive,test
+R3_0300,DynaSent,positive,train
+R3_1559,Amazon Reviews 2023,negative,train
+R3_1193,Amazon Reviews 2023,positive,train

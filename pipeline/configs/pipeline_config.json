@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "random_seed": 20261106,
+  "paths": {
+    "dynasent_zip": "dynasent-v1.1.zip",
+    "dynasent_raw_dir": "data/raw/dynasent/dynasent-v1.1",
+    "dynasent_round1_files": {
+      "train": "dynasent-v1.1-round01-yelp-train.jsonl",
+      "dev": "dynasent-v1.1-round01-yelp-dev.jsonl",
+      "test": "dynasent-v1.1-round01-yelp-test.jsonl"
+    },
+    "amazon_raw_dir": "data/raw/amazon",
+    "intermediate_dir": "data/intermediate",
+    "processed_dir": "data/processed",
+    "reports_dir": "data/reports",
+    "logs_dir": "data/logs"
+  },
+  "targets": {
+    "per_dataset_total": 2500,
+    "class_counts": {"positive": 834, "negative": 833, "neutral": 833}
+  },
+  "dynasent": {
+    "round": 1,
+    "source_splits_used": ["train"],
+    "source_splits_excluded_reason": "Round-1 dev/test are kept out so the sample never mixes source evaluation data into a training-derived pool.",
+    "label_field": "gold_label",
+    "allowed_labels": ["positive", "negative", "neutral"],
+    "min_annotator_agreement": 4,
+    "annotator_agreement_note": "Number of the 5 crowdworkers (label_distribution) who chose gold_label. Human agreement, not model ease.",
+    "max_sentences_per_review": 1
+  },
+  "amazon": {
+    "hf_repo": "McAuley-Lab/Amazon-Reviews-2023",
+    "hf_file_template": "raw/review_categories/{category}.jsonl",
+    "categories": ["Books", "Electronics", "Beauty_and_Personal_Care", "Home_and_Kitchen", "Musical_Instruments", "Pet_Supplies", "Sports_and_Outdoors", "Software"],
+    "download_method": "HTTP byte-range slices of the raw review JSONL (no metadata, images or videos downloaded; 'images' field dropped at parse time)",
+    "slices_per_category": 5,
+    "slice_bytes": 4000000,
+    "slice_offset_fractions": [0.0, 0.2, 0.4, 0.6, 0.8],
+    "fields_kept": ["rating", "title", "text", "asin", "parent_asin", "user_id", "timestamp", "helpful_vote", "verified_purchase"],
+    "rating_to_weak_label": {"1": "negative", "2": "negative", "3": "neutral", "4": "positive", "5": "positive"},
+    "candidate_sentences_per_class_per_category": 700,
+    "max_sentences_per_review": 1,
+    "category_quota_rule": "round-robin across categories within each class, so no category exceeds ceil(class_target/n_categories) unless another category runs out"
+  },
+  "annotation": {
+    "model_a": {"id": "j-hartmann/sentiment-roberta-large-english-3-classes", "role": "primary annotator"},
+    "model_b": {"id": "cardiffnlp/twitter-roberta-base-sentiment-latest", "role": "independent second annotator"},
+    "batch_size": 32,
+    "max_length": 128,
+    "accept_rule": "model_a_label == model_b_label == weak review-level class AND p_a >= min_conf_a AND p_b >= min_conf_b",
+    "min_conf_a": 0.80,
+    "min_conf_b": 0.70,
+    "note": "Neither model is the Gen Z transformation model or target model. Labels are model-assisted, NOT human-validated."
+  },
+  "filters": {
+    "min_words": 5,
+    "max_words": 40,
+    "min_chars": 20,
+    "max_chars": 300,
+    "require_terminal_punctuation": true,
+    "require_initial_capital_or_digit": true,
+    "reject_emoji": true,
+    "reject_hashtags_mentions_urls": true,
+    "reject_html_markup": true,
+    "max_repeated_char_run": 2,
+    "reject_repeated_punctuation": "!!, ??, ?!, !?, or 4+ dots",
+    "max_allcaps_word_fraction": 0.25,
+    "reject_contrastive_markers": ["but", "however", "although", "though", "yet", "except", "nevertheless", "whereas"],
+    "contrastive_note": "Proxy filter for mixed sentiment; applied to both datasets.",
+    "slang_lexicon": "see scripts/qc_rules.py SLANG/ABBREV/PROFANITY lists",
+    "contractions_allowed": true,
+    "near_duplicate_threshold_token_set_ratio": 90
+  },
+  "splits": {"train": 0.70, "validation": 0.15, "test": 0.15, "group_key": "original_review_id", "stratify_by": "sentiment_label"}
+}

@@ -1,0 +1,30 @@
+{
+  "version": "final",
+  "random_seed": 20261106,
+  "start_point": "data/processed/v2/dataset_1_dynasent_v2.csv, data/processed/v2/dataset_2_amazon_v2.csv",
+  "targets": {
+    "positive": 834,
+    "negative": 833,
+    "neutral": 833,
+    "total": 2500
+  },
+  "review_files": {
+    "removal_review": "data/configs/final/ai_review_decisions.csv",
+    "replacement_review": "data/configs/final/replacement_review.csv"
+  },
+  "review_scope": "AI (Claude) read-through of: every Amazon neutral row; every row of <=3 words; every row starting with a lowercase letter; every replacement candidate. A lowercase start alone is treated as a minor spelling variation and kept; a lowercase 'i' pronoun is also treated as a minor spelling variation and kept; SOC is used only for genuinely chat-style or crude wording (e.g. 'tho', 'ppl', 'chowin', 'def', profanity). Rows outside this scope were kept as V2 accepted them. Not human review.",
+  "removal_codes": {
+    "NE": "not English",
+    "MAL": "malformed / unreadable (garbled words, broken grammar, lowercase run-on, stray punctuation)",
+    "FRAG": "incomplete fragment, not interpretable on its own",
+    "CTX": "depends on preceding context",
+    "POL": "labelled neutral but an obvious product complaint or praise",
+    "AMB": "sentiment genuinely ambiguous or mixed",
+    "SOC": "deliberately informal / chat style (e.g. 'def', '??', 'yikes')"
+  },
+  "replacement_rule": "Same dataset, same sentiment, taken in V2 seeded order (DynaSent: V2 shuffle_rank; Amazon: sha256(seed|amz_sample|review_id)); a candidate is used only if the review accepted it, its review is not already in the dataset, and it is not a near-duplicate (token_set_ratio >= 90) of any selected sentence.",
+  "neutral_extra_pool": "Amazon neutral spares were insufficient; the remaining neutral replacements come from sentences all three models labelled neutral (3/3, mean p >= 0.60, self-contained) that V2 had set aside only because of its lexical cue list. Each was read and accepted individually; the models' labels are unchanged.",
+  "labels": "DynaSent gold labels unchanged; Amazon labels are the existing three-model unanimous labels; no label was changed and no new model was used.",
+  "splits": "Retained rows keep their V2 split; each replacement takes the split slot of a removed row of the same class, so proportions and class balance are unchanged.",
+  "near_duplicate_threshold_token_set_ratio": 90
+}

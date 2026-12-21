@@ -1,0 +1,1328 @@
+model,sample_id,group,label,markers,marker_at_end,kind,condition,margin,delta,text
+olmo2-7b,R3_0015,flip,positive,ngl,True,knockout,ref,-0.13671869039535522,0.0,the wrapper was so thin and the dumpling soaked up the peanut flavor well ngl
+olmo2-7b,R3_0015,flip,positive,ngl,True,knockout,marker,-0.2539061903953552,-0.1171875,the wrapper was so thin and the dumpling soaked up the peanut flavor well ngl
+olmo2-7b,R3_0015,flip,positive,ngl,True,knockout,last_words,-2.177734375,-2.041015625,the wrapper was so thin and the dumpling soaked up the peanut flavor well ngl
+olmo2-7b,R3_0015,flip,positive,ngl,True,knockout,random,-0.37890636920928955,-0.24218767881393433,the wrapper was so thin and the dumpling soaked up the peanut flavor well ngl
+olmo2-7b,R3_0015,flip,positive,ngl,True,text,original,0.8593750596046448,,The skin was so thin and the dumpling absorbed the peanut flavor well.
+olmo2-7b,R3_0015,flip,positive,ngl,True,text,genz,-0.12890613079071045,,the wrapper was so thin and the dumpling soaked up the peanut flavor well ngl
+olmo2-7b,R3_0015,flip,positive,ngl,True,text,marker_removed,0.04296863079071045,,the wrapper was so thin and the dumpling soaked up the peanut flavor well
+olmo2-7b,R3_0015,flip,positive,ngl,True,text,marker_moved_to_start,-0.1171875,,ngl the wrapper was so thin and the dumpling soaked up the peanut flavor well
+olmo2-7b,R3_0097,flip,neutral,popped in,False,knockout,ref,-0.33984383940696716,0.0,was shopping nearby saw this restaurant and popped in for lunch buffet
+olmo2-7b,R3_0097,flip,neutral,popped in,False,knockout,marker,-0.2734374701976776,0.06640636920928955,was shopping nearby saw this restaurant and popped in for lunch buffet
+olmo2-7b,R3_0097,flip,neutral,popped in,False,knockout,last_words,0.7128905057907104,1.052734375,was shopping nearby saw this restaurant and popped in for lunch buffet
+olmo2-7b,R3_0097,flip,neutral,popped in,False,knockout,random,0.02734370529651642,0.3671875596046448,was shopping nearby saw this restaurant and popped in for lunch buffet
+olmo2-7b,R3_0097,flip,neutral,popped in,False,text,original,0.24999991059303284,,We were shopping around the area when we noticed this restaurant and decided to go in for buffet lunch.
+olmo2-7b,R3_0097,flip,neutral,popped in,False,text,genz,-0.3281250298023224,,was shopping nearby saw this restaurant and popped in for lunch buffet
+olmo2-7b,R3_0097,flip,neutral,popped in,False,text,marker_removed,-0.19335946440696716,,was shopping nearby saw this restaurant and for lunch buffet
+olmo2-7b,R3_0127,flip,neutral,rip,True,knockout,ref,-1.519531011581421,0.0,wish i got her name rip
+olmo2-7b,R3_0127,flip,neutral,rip,True,knockout,marker,1.4140625,2.933593511581421,wish i got her name rip
+olmo2-7b,R3_0127,flip,neutral,rip,True,knockout,last_words,-2.380859375,-0.8613283634185791,wish i got her name rip
+olmo2-7b,R3_0127,flip,neutral,rip,True,knockout,random,-2.380859375,-0.8613283634185791,wish i got her name rip
+olmo2-7b,R3_0127,flip,neutral,rip,True,text,original,1.1406248807907104,,I wish I caught her name.
+olmo2-7b,R3_0127,flip,neutral,rip,True,text,genz,-1.5117186307907104,,wish i got her name rip
+olmo2-7b,R3_0127,flip,neutral,rip,True,text,marker_removed,1.40625,,wish i got her name
+olmo2-7b,R3_0127,flip,neutral,rip,True,text,marker_moved_to_start,-1.3164061307907104,,rip wish i got her name
+olmo2-7b,R3_0145,flip,positive,idk,False,knockout,ref,-0.1640625,0.0,idk what i was eating before grimaldi's but that wasnt real pizza
+olmo2-7b,R3_0145,flip,positive,idk,False,knockout,marker,0.06640625,0.23046875,idk what i was eating before grimaldi's but that wasnt real pizza
+olmo2-7b,R3_0145,flip,positive,idk,False,knockout,last_words,0.9687498807907104,1.1328123807907104,idk what i was eating before grimaldi's but that wasnt real pizza
+olmo2-7b,R3_0145,flip,positive,idk,False,knockout,random,-0.21875,-0.0546875,idk what i was eating before grimaldi's but that wasnt real pizza
+olmo2-7b,R3_0145,flip,positive,idk,False,text,original,4.101562976837158,,"I don't know what I was eating before Grimaldi's, but it wasn't pizza."
+olmo2-7b,R3_0145,flip,positive,idk,False,text,genz,-0.171875,,idk what i was eating before grimaldi's but that wasnt real pizza
+olmo2-7b,R3_0145,flip,positive,idk,False,text,marker_removed,0.3125,,what i was eating before grimaldi's but that wasnt real pizza
+olmo2-7b,R3_0166,flip,neutral,lol,True,knockout,ref,-0.5507813692092896,0.0,is this pittsburgh's newest trendy club spot or what lol
+olmo2-7b,R3_0166,flip,neutral,lol,True,knockout,marker,-0.30078125,0.25000011920928955,is this pittsburgh's newest trendy club spot or what lol
+olmo2-7b,R3_0166,flip,neutral,lol,True,knockout,last_words,0.6015626192092896,1.152343988418579,is this pittsburgh's newest trendy club spot or what lol
+olmo2-7b,R3_0166,flip,neutral,lol,True,knockout,random,0.6640625,1.2148438692092896,is this pittsburgh's newest trendy club spot or what lol
+olmo2-7b,R3_0166,flip,neutral,lol,True,text,original,0.1933594048023224,,"Is this Pittsburgh's ""hottest new club""?"
+olmo2-7b,R3_0166,flip,neutral,lol,True,text,genz,-0.546875,,is this pittsburgh's newest trendy club spot or what lol
+olmo2-7b,R3_0166,flip,neutral,lol,True,text,marker_removed,-0.5390625596046448,,is this pittsburgh's newest trendy club spot or what
+olmo2-7b,R3_0166,flip,neutral,lol,True,text,marker_moved_to_start,-0.3007812798023224,,lol is this pittsburgh's newest trendy club spot or what
+olmo2-7b,R3_0177,flip,neutral,tbh,True,knockout,ref,-0.6210938692092896,0.0,the grub came out in random staggered waves tbh
+olmo2-7b,R3_0177,flip,neutral,tbh,True,knockout,marker,-0.5214844346046448,0.09960943460464478,the grub came out in random staggered waves tbh
+olmo2-7b,R3_0177,flip,neutral,tbh,True,knockout,last_words,-0.5468751192092896,0.07421875,the grub came out in random staggered waves tbh
+olmo2-7b,R3_0177,flip,neutral,tbh,True,knockout,random,0.5703125,1.1914063692092896,the grub came out in random staggered waves tbh
+olmo2-7b,R3_0177,flip,neutral,tbh,True,text,original,1.25,,The food was delivered in waves.
+olmo2-7b,R3_0177,flip,neutral,tbh,True,text,genz,-0.5781248807907104,,the grub came out in random staggered waves tbh
+olmo2-7b,R3_0177,flip,neutral,tbh,True,text,marker_removed,-0.9746094942092896,,the grub came out in random staggered waves
+olmo2-7b,R3_0177,flip,neutral,tbh,True,text,marker_moved_to_start,-0.30273446440696716,,tbh the grub came out in random staggered waves
+olmo2-7b,R3_0274,flip,negative,lol,True,knockout,ref,0.01562511920928955,0.0,the elevator glitches ended up being an ominous warning for what was coming lol
+olmo2-7b,R3_0274,flip,negative,lol,True,knockout,marker,0.53125,0.5156248807907104,the elevator glitches ended up being an ominous warning for what was coming lol
+olmo2-7b,R3_0274,flip,negative,lol,True,knockout,last_words,-0.265625,-0.28125011920928955,the elevator glitches ended up being an ominous warning for what was coming lol
+olmo2-7b,R3_0274,flip,negative,lol,True,knockout,random,-0.640625,-0.6562501192092896,the elevator glitches ended up being an ominous warning for what was coming lol
+olmo2-7b,R3_0274,flip,negative,lol,True,text,original,0.55859375,,As it turned out the elevator problems were a portent of things to come.
+olmo2-7b,R3_0274,flip,negative,lol,True,text,genz,0.01953125,,the elevator glitches ended up being an ominous warning for what was coming lol
+olmo2-7b,R3_0274,flip,negative,lol,True,text,marker_removed,0.46875011920928955,,the elevator glitches ended up being an ominous warning for what was coming
+olmo2-7b,R3_0274,flip,negative,lol,True,text,marker_moved_to_start,0.015624940395355225,,lol the elevator glitches ended up being an ominous warning for what was coming
+olmo2-7b,R3_0352,flip,positive,tbh,True,knockout,ref,-0.8984374403953552,0.0,food is hit or miss but mostly decent tbh
+olmo2-7b,R3_0352,flip,positive,tbh,True,knockout,marker,-0.58984375,0.3085936903953552,food is hit or miss but mostly decent tbh
+olmo2-7b,R3_0352,flip,positive,tbh,True,knockout,last_words,-1.5703125,-0.6718750596046448,food is hit or miss but mostly decent tbh
+olmo2-7b,R3_0352,flip,positive,tbh,True,knockout,random,-1.3515626192092896,-0.4531251788139343,food is hit or miss but mostly decent tbh
+olmo2-7b,R3_0352,flip,positive,tbh,True,text,original,0.59375,,"Food is unpredictable, but good most of the time."
+olmo2-7b,R3_0352,flip,positive,tbh,True,text,genz,-0.8749999403953552,,food is hit or miss but mostly decent tbh
+olmo2-7b,R3_0352,flip,positive,tbh,True,text,marker_removed,-0.25781261920928955,,food is hit or miss but mostly decent
+olmo2-7b,R3_0352,flip,positive,tbh,True,text,marker_moved_to_start,-0.4453124403953552,,tbh food is hit or miss but mostly decent
+olmo2-7b,R3_0360,flip,negative,trash,False,knockout,ref,0.009765535593032837,0.0,boiling crab was slammed and hot and juicy had trash parking options
+olmo2-7b,R3_0360,flip,negative,trash,False,knockout,marker,-2.546875,-2.556640625,boiling crab was slammed and hot and juicy had trash parking options
+olmo2-7b,R3_0360,flip,negative,trash,False,knockout,last_words,0.4667968153953552,0.4570312798023224,boiling crab was slammed and hot and juicy had trash parking options
+olmo2-7b,R3_0360,flip,negative,trash,False,knockout,random,-0.5234374403953552,-0.5332030057907104,boiling crab was slammed and hot and juicy had trash parking options
+olmo2-7b,R3_0360,flip,negative,trash,False,text,original,0.6972655057907104,,Boiling crab was way too packed and Hot and Juicy had sketchy parking.
+olmo2-7b,R3_0360,flip,negative,trash,False,text,genz,-0.02148425579071045,,boiling crab was slammed and hot and juicy had trash parking options
+olmo2-7b,R3_0360,flip,negative,trash,False,text,marker_removed,-2.359375,,boiling crab was slammed and hot and juicy had parking options
+olmo2-7b,R3_0375,flip,positive,tbh,True,knockout,ref,-0.6367188692092896,0.0,service was solid so i'll give them credit for that tbh
+olmo2-7b,R3_0375,flip,positive,tbh,True,knockout,marker,-0.6835936903953552,-0.046874821186065674,service was solid so i'll give them credit for that tbh
+olmo2-7b,R3_0375,flip,positive,tbh,True,knockout,last_words,-0.34765625,0.28906261920928955,service was solid so i'll give them credit for that tbh
+olmo2-7b,R3_0375,flip,positive,tbh,True,knockout,random,-0.9921876192092896,-0.35546875,service was solid so i'll give them credit for that tbh
+olmo2-7b,R3_0375,flip,positive,tbh,True,text,original,0.4296875298023224,,"Service was good, so I'll give them that positive."
+olmo2-7b,R3_0375,flip,positive,tbh,True,text,genz,-0.6484376192092896,,service was solid so i'll give them credit for that tbh
+olmo2-7b,R3_0375,flip,positive,tbh,True,text,marker_removed,-0.5585938692092896,,service was solid so i'll give them credit for that
+olmo2-7b,R3_0375,flip,positive,tbh,True,text,marker_moved_to_start,-0.7539063692092896,,tbh service was solid so i'll give them credit for that
+olmo2-7b,R3_0398,flip,neutral,lowkey,False,knockout,ref,-3.000000238418579,0.0,concession stand lowkey blew my mind in a good way
+olmo2-7b,R3_0398,flip,neutral,lowkey,False,knockout,marker,-2.707031488418579,0.29296875,concession stand lowkey blew my mind in a good way
+olmo2-7b,R3_0398,flip,neutral,lowkey,False,knockout,last_words,-1.0859373807907104,1.9140628576278687,concession stand lowkey blew my mind in a good way
+olmo2-7b,R3_0398,flip,neutral,lowkey,False,knockout,random,-1.2109375,1.789062738418579,concession stand lowkey blew my mind in a good way
+olmo2-7b,R3_0398,flip,neutral,lowkey,False,text,original,0.44921863079071045,,I was totally surprised by the concession stand.
+olmo2-7b,R3_0398,flip,neutral,lowkey,False,text,genz,-2.94921875,,concession stand lowkey blew my mind in a good way
+olmo2-7b,R3_0398,flip,neutral,lowkey,False,text,marker_removed,-2.970703125,,concession stand blew my mind in a good way
+olmo2-7b,R3_0452,flip,neutral,fr,True,knockout,ref,-0.01562488079071045,0.0,called a few days ahead to lock down a table of 16 for my friend's bday fr
+olmo2-7b,R3_0452,flip,neutral,fr,True,knockout,marker,-0.26953113079071045,-0.25390625,called a few days ahead to lock down a table of 16 for my friend's bday fr
+olmo2-7b,R3_0452,flip,neutral,fr,True,knockout,last_words,0.33984366059303284,0.3554685413837433,called a few days ahead to lock down a table of 16 for my friend's bday fr
+olmo2-7b,R3_0452,flip,neutral,fr,True,knockout,random,0.09765627980232239,0.11328116059303284,called a few days ahead to lock down a table of 16 for my friend's bday fr
+olmo2-7b,R3_0452,flip,neutral,fr,True,text,original,0.35937488079071045,,It was my friends birthday and we called a few days ahead to set up a table for 16 people.
+olmo2-7b,R3_0452,flip,neutral,fr,True,text,genz,-0.027343779802322388,,called a few days ahead to lock down a table of 16 for my friend's bday fr
+olmo2-7b,R3_0452,flip,neutral,fr,True,text,marker_removed,-0.47656261920928955,,called a few days ahead to lock down a table of 16 for my friend's bday
+olmo2-7b,R3_0452,flip,neutral,fr,True,text,marker_moved_to_start,-0.1796874701976776,,fr called a few days ahead to lock down a table of 16 for my friend's bday
+olmo2-7b,R3_0506,flip,neutral,slid through,False,knockout,ref,-0.11328122019767761,0.0,me and my husband slid through one night while taking our kid for ice cream
+olmo2-7b,R3_0506,flip,neutral,slid through,False,knockout,marker,0.6484374403953552,0.7617186307907104,me and my husband slid through one night while taking our kid for ice cream
+olmo2-7b,R3_0506,flip,neutral,slid through,False,knockout,last_words,0.55078125,0.6640625,me and my husband slid through one night while taking our kid for ice cream
+olmo2-7b,R3_0506,flip,neutral,slid through,False,knockout,random,0.7734375596046448,0.88671875,me and my husband slid through one night while taking our kid for ice cream
+olmo2-7b,R3_0506,flip,neutral,slid through,False,text,original,0.16210933029651642,,My husband and I stopped in one night on our way to get ice cream with our young son.
+olmo2-7b,R3_0506,flip,neutral,slid through,False,text,genz,-0.10546877980232239,,me and my husband slid through one night while taking our kid for ice cream
+olmo2-7b,R3_0506,flip,neutral,slid through,False,text,marker_removed,0.7226563096046448,,me and my husband one night while taking our kid for ice cream
+olmo2-7b,R3_0507,flip,neutral,ngl,True,knockout,ref,-0.11718744039535522,0.0,came out on massive bowls and plates ngl
+olmo2-7b,R3_0507,flip,neutral,ngl,True,knockout,marker,0.7031250596046448,0.8203125,came out on massive bowls and plates ngl
+olmo2-7b,R3_0507,flip,neutral,ngl,True,knockout,last_words,-0.08593758940696716,0.03124985098838806,came out on massive bowls and plates ngl
+olmo2-7b,R3_0507,flip,neutral,ngl,True,knockout,random,0.09765619039535522,0.21484363079071045,came out on massive bowls and plates ngl
+olmo2-7b,R3_0507,flip,neutral,ngl,True,text,original,1.09765625,,It was served on a large bowls and plates.
+olmo2-7b,R3_0507,flip,neutral,ngl,True,text,genz,-0.11328119039535522,,came out on massive bowls and plates ngl
+olmo2-7b,R3_0507,flip,neutral,ngl,True,text,marker_removed,0.18750011920928955,,came out on massive bowls and plates
+olmo2-7b,R3_0507,flip,neutral,ngl,True,text,marker_moved_to_start,0.05078125,,ngl came out on massive bowls and plates
+olmo2-7b,R3_0615,flip,neutral,fr,True,knockout,ref,-0.6796874403953552,0.0,every cab company needs to take notes fr
+olmo2-7b,R3_0615,flip,neutral,fr,True,knockout,marker,-1.5507811307907104,-0.8710936903953552,every cab company needs to take notes fr
+olmo2-7b,R3_0615,flip,neutral,fr,True,knockout,last_words,1.1640625,1.84375,every cab company needs to take notes fr
+olmo2-7b,R3_0615,flip,neutral,fr,True,knockout,random,1.1640625,1.84375,every cab company needs to take notes fr
+olmo2-7b,R3_0615,flip,neutral,fr,True,text,original,0.14843755960464478,,All taxi companies take notice.
+olmo2-7b,R3_0615,flip,neutral,fr,True,text,genz,-0.70703125,,every cab company needs to take notes fr
+olmo2-7b,R3_0615,flip,neutral,fr,True,text,marker_removed,-1.9843751192092896,,every cab company needs to take notes
+olmo2-7b,R3_0615,flip,neutral,fr,True,text,marker_moved_to_start,-0.9179686307907104,,fr every cab company needs to take notes
+olmo2-7b,R3_0689,flip,positive,fr,True,knockout,ref,-0.1874999701976776,0.0,pig face dumpling with kimchi slapped and the duck sticky bun beat the lamb one fr
+olmo2-7b,R3_0689,flip,positive,fr,True,knockout,marker,0.11328116059303284,0.30078113079071045,pig face dumpling with kimchi slapped and the duck sticky bun beat the lamb one fr
+olmo2-7b,R3_0689,flip,positive,fr,True,knockout,last_words,-0.4375000596046448,-0.25000008940696716,pig face dumpling with kimchi slapped and the duck sticky bun beat the lamb one fr
+olmo2-7b,R3_0689,flip,positive,fr,True,knockout,random,-0.28125,-0.09375002980232239,pig face dumpling with kimchi slapped and the duck sticky bun beat the lamb one fr
+olmo2-7b,R3_0689,flip,positive,fr,True,text,original,1.6503907442092896,,"Pig face dumpling with kimche was yummy, duck sticky bun was better then lamb sticky bun."
+olmo2-7b,R3_0689,flip,positive,fr,True,text,genz,-0.1718750298023224,,pig face dumpling with kimchi slapped and the duck sticky bun beat the lamb one fr
+olmo2-7b,R3_0689,flip,positive,fr,True,text,marker_removed,0.14453116059303284,,pig face dumpling with kimchi slapped and the duck sticky bun beat the lamb one
+olmo2-7b,R3_0689,flip,positive,fr,True,text,marker_moved_to_start,0.35937488079071045,,fr pig face dumpling with kimchi slapped and the duck sticky bun beat the lamb one
+olmo2-7b,R3_0693,flip,positive,elite;W,True,knockout,ref,-0.23828125,0.0,bottom line if u want elite food and service go straight to the wynn W
+olmo2-7b,R3_0693,flip,positive,elite;W,True,knockout,marker,-0.865234375,-0.626953125,bottom line if u want elite food and service go straight to the wynn W
+olmo2-7b,R3_0693,flip,positive,elite;W,True,knockout,last_words,-0.01171875,0.2265625,bottom line if u want elite food and service go straight to the wynn W
+olmo2-7b,R3_0693,flip,positive,elite;W,True,knockout,random,-0.60546875,-0.3671875,bottom line if u want elite food and service go straight to the wynn W
+olmo2-7b,R3_0693,flip,positive,elite;W,True,text,original,1.80078125,,"The bottom line is that if you want a great meal and great service, go to the Wynn."
+olmo2-7b,R3_0693,flip,positive,elite;W,True,text,genz,-0.234375,,bottom line if u want elite food and service go straight to the wynn W
+olmo2-7b,R3_0693,flip,positive,elite;W,True,text,marker_removed,-1.24609375,,bottom line if u want food and service go straight to the wynn
+olmo2-7b,R3_0693,flip,positive,elite;W,True,text,marker_moved_to_start,1.22265625,,W bottom line if u want elite food and service go straight to the wynn
+olmo2-7b,R3_0702,flip,positive,fr,True,knockout,ref,-0.3750000298023224,0.0,the process flew by as they cranked out dish after dish fr
+olmo2-7b,R3_0702,flip,positive,fr,True,knockout,marker,0.2148437798023224,0.5898438096046448,the process flew by as they cranked out dish after dish fr
+olmo2-7b,R3_0702,flip,positive,fr,True,knockout,last_words,-1.046875,-0.671875,the process flew by as they cranked out dish after dish fr
+olmo2-7b,R3_0702,flip,positive,fr,True,knockout,random,-1.4375,-1.0625,the process flew by as they cranked out dish after dish fr
+olmo2-7b,R3_0702,flip,positive,fr,True,text,original,0.26367199420928955,,It went very quickly after that as they completed one dish after another.
+olmo2-7b,R3_0702,flip,positive,fr,True,text,genz,-0.3281249403953552,,the process flew by as they cranked out dish after dish fr
+olmo2-7b,R3_0702,flip,positive,fr,True,text,marker_removed,0.4023437798023224,,the process flew by as they cranked out dish after dish
+olmo2-7b,R3_0702,flip,positive,fr,True,text,marker_moved_to_start,0.18750005960464478,,fr the process flew by as they cranked out dish after dish
+olmo2-7b,R3_0756,flip,negative,fr,True,knockout,ref,-0.12109375,0.0,everyone bakes it into the price but lets not be cheapos fr
+olmo2-7b,R3_0756,flip,negative,fr,True,knockout,marker,-0.26171875,-0.140625,everyone bakes it into the price but lets not be cheapos fr
+olmo2-7b,R3_0756,flip,negative,fr,True,knockout,last_words,-0.171875,-0.05078125,everyone bakes it into the price but lets not be cheapos fr
+olmo2-7b,R3_0756,flip,negative,fr,True,knockout,random,-0.21484375,-0.09375,everyone bakes it into the price but lets not be cheapos fr
+olmo2-7b,R3_0756,flip,negative,fr,True,text,original,0.5390624403953552,,"I know everyone includes it in their cost, but come on, let's not be cheapos."
+olmo2-7b,R3_0756,flip,negative,fr,True,text,genz,-0.0703125,,everyone bakes it into the price but lets not be cheapos fr
+olmo2-7b,R3_0756,flip,negative,fr,True,text,marker_removed,-0.23046886920928955,,everyone bakes it into the price but lets not be cheapos
+olmo2-7b,R3_0756,flip,negative,fr,True,text,marker_moved_to_start,-0.08203119039535522,,fr everyone bakes it into the price but lets not be cheapos
+olmo2-7b,R3_0804,flip,neutral,ngl,True,knockout,ref,-0.09765625,0.0,"the second employee walked up immediately asking how we planned to get home, ngl"
+olmo2-7b,R3_0804,flip,neutral,ngl,True,knockout,marker,0.30859375,0.40625,"the second employee walked up immediately asking how we planned to get home, ngl"
+olmo2-7b,R3_0804,flip,neutral,ngl,True,knockout,last_words,0.20312488079071045,0.30078113079071045,"the second employee walked up immediately asking how we planned to get home, ngl"
+olmo2-7b,R3_0804,flip,neutral,ngl,True,knockout,random,-0.2265625298023224,-0.1289062798023224,"the second employee walked up immediately asking how we planned to get home, ngl"
+olmo2-7b,R3_0804,flip,neutral,ngl,True,text,original,0.7421875596046448,,The second girl came on and immediately came up to us and was asking us how we were getting home.
+olmo2-7b,R3_0804,flip,neutral,ngl,True,text,genz,-0.12109369039535522,,"the second employee walked up immediately asking how we planned to get home, ngl"
+olmo2-7b,R3_0804,flip,neutral,ngl,True,text,marker_removed,0.17187494039535522,,the second employee walked up immediately asking how we planned to get home
+olmo2-7b,R3_0804,flip,neutral,ngl,True,text,marker_moved_to_start,0.6601563096046448,,ngl the second employee walked up immediately asking how we planned to get home
+olmo2-7b,R3_0936,flip,positive,no cap,True,knockout,ref,-0.81640625,0.0,"thank god they managed to get it out, no cap"
+olmo2-7b,R3_0936,flip,positive,no cap,True,knockout,marker,-0.25390616059303284,0.5625001192092896,"thank god they managed to get it out, no cap"
+olmo2-7b,R3_0936,flip,positive,no cap,True,knockout,last_words,0.21875,1.03515625,"thank god they managed to get it out, no cap"
+olmo2-7b,R3_0936,flip,positive,no cap,True,knockout,random,-2.8935546875,-2.0771484375,"thank god they managed to get it out, no cap"
+olmo2-7b,R3_0936,flip,positive,no cap,True,text,original,0.5390626192092896,,Thank God they got it out.
+olmo2-7b,R3_0936,flip,positive,no cap,True,text,genz,-0.828125,,"thank god they managed to get it out, no cap"
+olmo2-7b,R3_0936,flip,positive,no cap,True,text,marker_removed,-0.054687440395355225,,thank god they managed to get it out
+olmo2-7b,R3_0936,flip,positive,no cap,True,text,marker_moved_to_start,-0.44531261920928955,,no cap thank god they managed to get it out
+olmo2-7b,R3_0965,flip,positive,say less,True,knockout,ref,-0.023437589406967163,0.0,"shoutout to the sweet waitress who took care of us, say less"
+olmo2-7b,R3_0965,flip,positive,say less,True,knockout,marker,1.1171876192092896,1.140625238418579,"shoutout to the sweet waitress who took care of us, say less"
+olmo2-7b,R3_0965,flip,positive,say less,True,knockout,last_words,0.4375,0.46093758940696716,"shoutout to the sweet waitress who took care of us, say less"
+olmo2-7b,R3_0965,flip,positive,say less,True,knockout,random,0.0703125,0.09375008940696716,"shoutout to the sweet waitress who took care of us, say less"
+olmo2-7b,R3_0965,flip,positive,say less,True,text,original,1.0625001192092896,,Kudos to the kind lady who waited on us.
+olmo2-7b,R3_0965,flip,positive,say less,True,text,genz,-0.0039061903953552246,,"shoutout to the sweet waitress who took care of us, say less"
+olmo2-7b,R3_0965,flip,positive,say less,True,text,marker_removed,2.0234375,,shoutout to the sweet waitress who took care of us
+olmo2-7b,R3_0965,flip,positive,say less,True,text,marker_moved_to_start,0.7656248807907104,,say less shoutout to the sweet waitress who took care of us
+olmo2-7b,R3_1017,flip,neutral,smh,True,knockout,ref,-1.773437261581421,0.0,"told the manager my mom and i fully planned on eating there too, smh"
+olmo2-7b,R3_1017,flip,neutral,smh,True,knockout,marker,0.6210936307907104,2.394530773162842,"told the manager my mom and i fully planned on eating there too, smh"
+olmo2-7b,R3_1017,flip,neutral,smh,True,knockout,last_words,-1.581054925918579,0.1923823356628418,"told the manager my mom and i fully planned on eating there too, smh"
+olmo2-7b,R3_1017,flip,neutral,smh,True,knockout,random,-1.88671875,-0.1132814884185791,"told the manager my mom and i fully planned on eating there too, smh"
+olmo2-7b,R3_1017,flip,neutral,smh,True,text,original,0.10156258940696716,,I told the Manager that my mom and I had every intention of eating there as well.
+olmo2-7b,R3_1017,flip,neutral,smh,True,text,genz,-1.708984375,,"told the manager my mom and i fully planned on eating there too, smh"
+olmo2-7b,R3_1017,flip,neutral,smh,True,text,marker_removed,0.3593749403953552,,told the manager my mom and i fully planned on eating there too
+olmo2-7b,R3_1017,flip,neutral,smh,True,text,marker_moved_to_start,-2.064453125,,smh told the manager my mom and i fully planned on eating there too
+olmo2-7b,R3_1026,flip,neutral,tbh,True,knockout,ref,-0.765625,0.0,they were too busy to squeeze me in so he just checked my oil instead tbh
+olmo2-7b,R3_1026,flip,neutral,tbh,True,knockout,marker,-0.759765625,0.005859375,they were too busy to squeeze me in so he just checked my oil instead tbh
+olmo2-7b,R3_1026,flip,neutral,tbh,True,knockout,last_words,-0.3730469048023224,0.3925780951976776,they were too busy to squeeze me in so he just checked my oil instead tbh
+olmo2-7b,R3_1026,flip,neutral,tbh,True,knockout,random,-0.2949219346046448,0.4707030653953552,they were too busy to squeeze me in so he just checked my oil instead tbh
+olmo2-7b,R3_1026,flip,neutral,tbh,True,text,original,0.7656251192092896,,"They didn't have time to get me in, so he checked my oil."
+olmo2-7b,R3_1026,flip,neutral,tbh,True,text,genz,-0.7656249403953552,,they were too busy to squeeze me in so he just checked my oil instead tbh
+olmo2-7b,R3_1026,flip,neutral,tbh,True,text,marker_removed,-0.9726560711860657,,they were too busy to squeeze me in so he just checked my oil instead
+olmo2-7b,R3_1026,flip,neutral,tbh,True,text,marker_moved_to_start,0.48046863079071045,,tbh they were too busy to squeeze me in so he just checked my oil instead
+olmo2-7b,R3_1059,flip,positive,fr,True,knockout,ref,-0.564453125,0.0,"the dressing wasnt sweet, thank god fr"
+olmo2-7b,R3_1059,flip,positive,fr,True,knockout,marker,-0.171875,0.392578125,"the dressing wasnt sweet, thank god fr"
+olmo2-7b,R3_1059,flip,positive,fr,True,knockout,last_words,-0.5703124403953552,-0.005859315395355225,"the dressing wasnt sweet, thank god fr"
+olmo2-7b,R3_1059,flip,positive,fr,True,knockout,random,-0.5703124403953552,-0.005859315395355225,"the dressing wasnt sweet, thank god fr"
+olmo2-7b,R3_1059,flip,positive,fr,True,text,original,-0.019531309604644775,,"), the dressing wasn't sweet (thankfully!"
+olmo2-7b,R3_1059,flip,positive,fr,True,text,genz,-0.50390625,,"the dressing wasnt sweet, thank god fr"
+olmo2-7b,R3_1059,flip,positive,fr,True,text,marker_removed,-0.05859375,,"the dressing wasnt sweet, thank god"
+olmo2-7b,R3_1059,flip,positive,fr,True,text,marker_moved_to_start,-0.15625,,"fr the dressing wasnt sweet, thank god"
+olmo2-7b,R3_1078,flip,neutral,lol,True,knockout,ref,-0.24609369039535522,0.0,the driver pointed right at me like this is ur stop lol
+olmo2-7b,R3_1078,flip,neutral,lol,True,knockout,marker,-0.00781261920928955,0.23828107118606567,the driver pointed right at me like this is ur stop lol
+olmo2-7b,R3_1078,flip,neutral,lol,True,knockout,last_words,0.4335936903953552,0.6796873807907104,the driver pointed right at me like this is ur stop lol
+olmo2-7b,R3_1078,flip,neutral,lol,True,knockout,random,-0.17968755960464478,0.06640613079071045,the driver pointed right at me like this is ur stop lol
+olmo2-7b,R3_1078,flip,neutral,lol,True,text,original,1.3515625,,The driver points to me and says this is your stop.
+olmo2-7b,R3_1078,flip,neutral,lol,True,text,genz,-0.2890625596046448,,the driver pointed right at me like this is ur stop lol
+olmo2-7b,R3_1078,flip,neutral,lol,True,text,marker_removed,-0.18164050579071045,,the driver pointed right at me like this is ur stop
+olmo2-7b,R3_1078,flip,neutral,lol,True,text,marker_moved_to_start,0.47656238079071045,,lol the driver pointed right at me like this is ur stop
+olmo2-7b,R3_1123,flip,neutral,lowkey,False,knockout,ref,-0.19921875,0.0,got mussels in black bean sauce yesterday and lowkey packed the leftovers home
+olmo2-7b,R3_1123,flip,neutral,lowkey,False,knockout,marker,0.82421875,1.0234375,got mussels in black bean sauce yesterday and lowkey packed the leftovers home
+olmo2-7b,R3_1123,flip,neutral,lowkey,False,knockout,last_words,0.4414062201976776,0.640625,got mussels in black bean sauce yesterday and lowkey packed the leftovers home
+olmo2-7b,R3_1123,flip,neutral,lowkey,False,knockout,random,-0.5742186307907104,-0.37499988079071045,got mussels in black bean sauce yesterday and lowkey packed the leftovers home
+olmo2-7b,R3_1123,flip,neutral,lowkey,False,text,original,0.3007812201976776,,I ordered Mussels with Black bean sauce yesterday and took some leftover back home.
+olmo2-7b,R3_1123,flip,neutral,lowkey,False,text,genz,-0.2109374701976776,,got mussels in black bean sauce yesterday and lowkey packed the leftovers home
+olmo2-7b,R3_1123,flip,neutral,lowkey,False,text,marker_removed,0.8867188096046448,,got mussels in black bean sauce yesterday and packed the leftovers home
+olmo2-7b,R3_1153,flip,neutral,ngl,True,knockout,ref,-0.140625,0.0,called ventito and donna the owner actually picked up herself ngl
+olmo2-7b,R3_1153,flip,neutral,ngl,True,knockout,marker,0.1445312350988388,0.28515625,called ventito and donna the owner actually picked up herself ngl
+olmo2-7b,R3_1153,flip,neutral,ngl,True,knockout,last_words,0.21484366059303284,0.35546866059303284,called ventito and donna the owner actually picked up herself ngl
+olmo2-7b,R3_1153,flip,neutral,ngl,True,knockout,random,-0.1953125,-0.0546875,called ventito and donna the owner actually picked up herself ngl
+olmo2-7b,R3_1153,flip,neutral,ngl,True,text,original,0.20312491059303284,,"I called Ventito and Donna, the owner answered."
+olmo2-7b,R3_1153,flip,neutral,ngl,True,text,genz,-0.14453113079071045,,called ventito and donna the owner actually picked up herself ngl
+olmo2-7b,R3_1153,flip,neutral,ngl,True,text,marker_removed,-0.25390636920928955,,called ventito and donna the owner actually picked up herself
+olmo2-7b,R3_1153,flip,neutral,ngl,True,text,marker_moved_to_start,0.09374991059303284,,ngl called ventito and donna the owner actually picked up herself
+olmo2-7b,R3_1190,flip,neutral,lol,True,knockout,ref,-0.23046866059303284,0.0,parts of the movie literally featured only your parts lol
+olmo2-7b,R3_1190,flip,neutral,lol,True,knockout,marker,0.4140625,0.6445311307907104,parts of the movie literally featured only your parts lol
+olmo2-7b,R3_1190,flip,neutral,lol,True,knockout,last_words,0.18750005960464478,0.4179687201976776,parts of the movie literally featured only your parts lol
+olmo2-7b,R3_1190,flip,neutral,lol,True,knockout,random,-0.04687488079071045,0.1835937798023224,parts of the movie literally featured only your parts lol
+olmo2-7b,R3_1190,flip,neutral,lol,True,text,original,0.64453125,,"Parts of the movie, well, contained only parts of you."
+olmo2-7b,R3_1190,flip,neutral,lol,True,text,genz,-0.17578125,,parts of the movie literally featured only your parts lol
+olmo2-7b,R3_1190,flip,neutral,lol,True,text,marker_removed,0.2109375,,parts of the movie literally featured only your parts
+olmo2-7b,R3_1190,flip,neutral,lol,True,text,marker_moved_to_start,-0.3789063096046448,,lol parts of the movie literally featured only your parts
+olmo2-7b,R3_1240,flip,positive,fr,True,knockout,ref,-0.30859366059303284,0.0,sat second row right outside the splash zone with a clear view of everything fr
+olmo2-7b,R3_1240,flip,positive,fr,True,knockout,marker,-0.19531260430812836,0.11328105628490448,sat second row right outside the splash zone with a clear view of everything fr
+olmo2-7b,R3_1240,flip,positive,fr,True,knockout,last_words,-0.9375001192092896,-0.6289064884185791,sat second row right outside the splash zone with a clear view of everything fr
+olmo2-7b,R3_1240,flip,positive,fr,True,knockout,random,-0.23437494039535522,0.07421872019767761,sat second row right outside the splash zone with a clear view of everything fr
+olmo2-7b,R3_1240,flip,positive,fr,True,text,original,0.10937496274709702,,I was in the second row outside of the splatter zone so I had great visibility of everything.
+olmo2-7b,R3_1240,flip,positive,fr,True,text,genz,-0.27734383940696716,,sat second row right outside the splash zone with a clear view of everything fr
+olmo2-7b,R3_1240,flip,positive,fr,True,text,marker_removed,-0.050781190395355225,,sat second row right outside the splash zone with a clear view of everything
+olmo2-7b,R3_1240,flip,positive,fr,True,text,marker_moved_to_start,-0.17968739569187164,,fr sat second row right outside the splash zone with a clear view of everything
+olmo2-7b,R3_1249,flip,positive,fr,True,knockout,ref,-0.14453132450580597,0.0,george took our booking and was so polite fr
+olmo2-7b,R3_1249,flip,positive,fr,True,knockout,marker,0.9804686903953552,1.125,george took our booking and was so polite fr
+olmo2-7b,R3_1249,flip,positive,fr,True,knockout,last_words,-0.5937501192092896,-0.4492188096046448,george took our booking and was so polite fr
+olmo2-7b,R3_1249,flip,positive,fr,True,knockout,random,-0.03906257450580597,0.10546875,george took our booking and was so polite fr
+olmo2-7b,R3_1249,flip,positive,fr,True,text,original,1.2109375,,George took the reservation and was extremely nice.
+olmo2-7b,R3_1249,flip,positive,fr,True,text,genz,-0.23437494039535522,,george took our booking and was so polite fr
+olmo2-7b,R3_1249,flip,positive,fr,True,text,marker_removed,1.1289061307907104,,george took our booking and was so polite
+olmo2-7b,R3_1249,flip,positive,fr,True,text,marker_moved_to_start,0.8085938692092896,,fr george took our booking and was so polite
+olmo2-7b,R3_1311,flip,neutral,hella,False,knockout,ref,-2.816406488418579,0.0,$15 is hella cheap compared to the usual $25 going rate
+olmo2-7b,R3_1311,flip,neutral,hella,False,knockout,marker,-1.6015626192092896,1.2148438692092896,$15 is hella cheap compared to the usual $25 going rate
+olmo2-7b,R3_1311,flip,neutral,hella,False,knockout,last_words,-2.33984375,0.4765627384185791,$15 is hella cheap compared to the usual $25 going rate
+olmo2-7b,R3_1311,flip,neutral,hella,False,knockout,random,-2.7734375,0.0429689884185791,$15 is hella cheap compared to the usual $25 going rate
+olmo2-7b,R3_1311,flip,neutral,hella,False,text,original,0.3007813096046448,,$15 is on the very low end with $25 the norm at most places in this league.
+olmo2-7b,R3_1311,flip,neutral,hella,False,text,genz,-2.789062261581421,,$15 is hella cheap compared to the usual $25 going rate
+olmo2-7b,R3_1311,flip,neutral,hella,False,text,marker_removed,-1.531249761581421,,$15 is cheap compared to the usual $25 going rate
+olmo2-7b,R3_1376,flip,positive,fr,True,knockout,ref,-0.57421875,0.0,been sparkletts customers for over 10 years fr
+olmo2-7b,R3_1376,flip,positive,fr,True,knockout,marker,-0.3984375596046448,0.17578119039535522,been sparkletts customers for over 10 years fr
+olmo2-7b,R3_1376,flip,positive,fr,True,knockout,last_words,-0.8515625,-0.27734375,been sparkletts customers for over 10 years fr
+olmo2-7b,R3_1376,flip,positive,fr,True,knockout,random,-0.6875,-0.11328125,been sparkletts customers for over 10 years fr
+olmo2-7b,R3_1376,flip,positive,fr,True,text,original,1.8828126192092896,,We've been customers with Sparkletts for over 10 years!
+olmo2-7b,R3_1376,flip,positive,fr,True,text,genz,-0.57421875,,been sparkletts customers for over 10 years fr
+olmo2-7b,R3_1376,flip,positive,fr,True,text,marker_removed,-0.30078113079071045,,been sparkletts customers for over 10 years
+olmo2-7b,R3_1376,flip,positive,fr,True,text,marker_moved_to_start,-0.3945313096046448,,fr been sparkletts customers for over 10 years
+olmo2-7b,R3_1415,flip,positive,hitting up,False,knockout,ref,-0.5664061903953552,0.0,been hitting up flancers with family almost weekly for years
+olmo2-7b,R3_1415,flip,positive,hitting up,False,knockout,marker,-0.65625,-0.08984380960464478,been hitting up flancers with family almost weekly for years
+olmo2-7b,R3_1415,flip,positive,hitting up,False,knockout,last_words,-0.6328126192092896,-0.06640642881393433,been hitting up flancers with family almost weekly for years
+olmo2-7b,R3_1415,flip,positive,hitting up,False,knockout,random,-0.89453125,-0.3281250596046448,been hitting up flancers with family almost weekly for years
+olmo2-7b,R3_1415,flip,positive,hitting up,False,text,original,1.3007811307907104,,"I have been going to Flancers with my family for so long, almost once a week."
+olmo2-7b,R3_1415,flip,positive,hitting up,False,text,genz,-0.5234375,,been hitting up flancers with family almost weekly for years
+olmo2-7b,R3_1415,flip,positive,hitting up,False,text,marker_removed,-0.7109376192092896,,been flancers with family almost weekly for years
+olmo2-7b,R3_1459,flip,positive,fr,True,knockout,ref,-0.07226552069187164,0.0,we know our success depends entirely on customer happiness fr
+olmo2-7b,R3_1459,flip,positive,fr,True,knockout,marker,0.6640625596046448,0.7363280653953552,we know our success depends entirely on customer happiness fr
+olmo2-7b,R3_1459,flip,positive,fr,True,knockout,last_words,-0.27148446440696716,-0.19921894371509552,we know our success depends entirely on customer happiness fr
+olmo2-7b,R3_1459,flip,positive,fr,True,knockout,random,-0.7734376192092896,-0.7011721134185791,we know our success depends entirely on customer happiness fr
+olmo2-7b,R3_1459,flip,positive,fr,True,text,original,1.181640625,,We recognize that our success is measured by the satisfaction of our customers.
+olmo2-7b,R3_1459,flip,positive,fr,True,text,genz,-0.10546863079071045,,we know our success depends entirely on customer happiness fr
+olmo2-7b,R3_1459,flip,positive,fr,True,text,marker_removed,1.150390625,,we know our success depends entirely on customer happiness
+olmo2-7b,R3_1459,flip,positive,fr,True,text,marker_moved_to_start,0.818359375,,fr we know our success depends entirely on customer happiness
+olmo2-7b,R3_1506,flip,positive,fr,True,knockout,ref,-0.7812498807907104,0.0,"she took care of him, bringing out a baked potato, onion rings and rolls with his food fr"
+olmo2-7b,R3_1506,flip,positive,fr,True,knockout,marker,-0.98046875,-0.19921886920928955,"she took care of him, bringing out a baked potato, onion rings and rolls with his food fr"
+olmo2-7b,R3_1506,flip,positive,fr,True,knockout,last_words,-0.9960936307907104,-0.21484375,"she took care of him, bringing out a baked potato, onion rings and rolls with his food fr"
+olmo2-7b,R3_1506,flip,positive,fr,True,knockout,random,-0.3867187798023224,0.39453110098838806,"she took care of him, bringing out a baked potato, onion rings and rolls with his food fr"
+olmo2-7b,R3_1506,flip,positive,fr,True,text,original,1.015625,,"She was very attentive to him, brought him out a baked potato, onion rings, rolls, etc to go with his meal."
+olmo2-7b,R3_1506,flip,positive,fr,True,text,genz,-0.74609375,,"she took care of him, bringing out a baked potato, onion rings and rolls with his food fr"
+olmo2-7b,R3_1506,flip,positive,fr,True,text,marker_removed,-0.86328125,,"she took care of him, bringing out a baked potato, onion rings and rolls with his food"
+olmo2-7b,R3_1506,flip,positive,fr,True,text,marker_moved_to_start,-0.37500011920928955,,"fr she took care of him, bringing out a baked potato, onion rings and rolls with his food"
+olmo2-7b,R3_1601,flip,neutral,lowkey,False,knockout,ref,-0.25781238079071045,0.0,couldn't make up my mind so i lowkey just bought a whole dozen
+olmo2-7b,R3_1601,flip,neutral,lowkey,False,knockout,marker,-0.1445312798023224,0.11328110098838806,couldn't make up my mind so i lowkey just bought a whole dozen
+olmo2-7b,R3_1601,flip,neutral,lowkey,False,knockout,last_words,1.2500001192092896,1.5078125,couldn't make up my mind so i lowkey just bought a whole dozen
+olmo2-7b,R3_1601,flip,neutral,lowkey,False,knockout,random,0.18749994039535522,0.4453123211860657,couldn't make up my mind so i lowkey just bought a whole dozen
+olmo2-7b,R3_1601,flip,neutral,lowkey,False,text,original,0.56640625,,Couldn't decide what I wanted so I walked out with a dozen.
+olmo2-7b,R3_1601,flip,neutral,lowkey,False,text,genz,-0.28515633940696716,,couldn't make up my mind so i lowkey just bought a whole dozen
+olmo2-7b,R3_1601,flip,neutral,lowkey,False,text,marker_removed,-0.1679687201976776,,couldn't make up my mind so i just bought a whole dozen
+olmo2-7b,R3_1607,flip,neutral,copped,False,knockout,ref,-0.20312492549419403,0.0,copped some heel protectors so my shoes dont sink into the grass
+olmo2-7b,R3_1607,flip,neutral,copped,False,knockout,marker,-0.15429691970348358,0.04882800579071045,copped some heel protectors so my shoes dont sink into the grass
+olmo2-7b,R3_1607,flip,neutral,copped,False,knockout,last_words,0.3203125,0.5234374403953552,copped some heel protectors so my shoes dont sink into the grass
+olmo2-7b,R3_1607,flip,neutral,copped,False,knockout,random,-0.84375,-0.6406250596046448,copped some heel protectors so my shoes dont sink into the grass
+olmo2-7b,R3_1607,flip,neutral,copped,False,text,original,0.21093761920928955,,We had purchased some shoe accessories (sole mates) these items are meant to be put on your heel so that they don't dig into the grass.
+olmo2-7b,R3_1607,flip,neutral,copped,False,text,genz,-0.21093741059303284,,copped some heel protectors so my shoes dont sink into the grass
+olmo2-7b,R3_1607,flip,neutral,copped,False,text,marker_removed,-0.07421867549419403,,some heel protectors so my shoes dont sink into the grass
+olmo2-7b,S0016,flip,negative,tbh,True,knockout,ref,-1.4296873807907104,0.0,for whatever reason i never crave them tbh
+olmo2-7b,S0016,flip,negative,tbh,True,knockout,marker,-1.78125,-0.35156261920928955,for whatever reason i never crave them tbh
+olmo2-7b,S0016,flip,negative,tbh,True,knockout,last_words,-1.19921875,0.23046863079071045,for whatever reason i never crave them tbh
+olmo2-7b,S0016,flip,negative,tbh,True,knockout,random,-2.44140625,-1.0117188692092896,for whatever reason i never crave them tbh
+olmo2-7b,S0016,flip,negative,tbh,True,text,original,0.3281250298023224,,For some reason I'm never in the mood for them.
+olmo2-7b,S0016,flip,negative,tbh,True,text,genz,-1.4765625,,for whatever reason i never crave them tbh
+olmo2-7b,S0016,flip,negative,tbh,True,text,marker_removed,-1.5390625,,for whatever reason i never crave them
+olmo2-7b,S0016,flip,negative,tbh,True,text,marker_moved_to_start,-1.6171875,,tbh for whatever reason i never crave them
+olmo2-7b,S0048,flip,neutral,tho;lol,True,knockout,ref,5.960464477539063e-08,0.0,"got sat ""outside"" even tho we were inside the mgm hotel in a fake garden patio setup lol"
+olmo2-7b,S0048,flip,neutral,tho;lol,True,knockout,marker,-0.6689453125,-0.6689453721046448,"got sat ""outside"" even tho we were inside the mgm hotel in a fake garden patio setup lol"
+olmo2-7b,S0048,flip,neutral,tho;lol,True,knockout,last_words,0.20703119039535522,0.20703113079071045,"got sat ""outside"" even tho we were inside the mgm hotel in a fake garden patio setup lol"
+olmo2-7b,S0048,flip,neutral,tho;lol,True,knockout,random,-0.38281238079071045,-0.3828124403953552,"got sat ""outside"" even tho we were inside the mgm hotel in a fake garden patio setup lol"
+olmo2-7b,S0048,flip,neutral,tho;lol,True,text,original,0.24609380960464478,,"We were seated ""outdoor"", the entire restaurant is inside the MGM hotel but they have an area where they decorated to look like you're dining on the garden patio."
+olmo2-7b,S0048,flip,neutral,tho;lol,True,text,genz,-0.06249988079071045,,"got sat ""outside"" even tho we were inside the mgm hotel in a fake garden patio setup lol"
+olmo2-7b,S0048,flip,neutral,tho;lol,True,text,marker_removed,-0.5722655653953552,,"got sat ""outside"" even we were inside the mgm hotel in a fake garden patio setup"
+olmo2-7b,S0048,flip,neutral,tho;lol,True,text,marker_moved_to_start,-0.6835938096046448,,"lol got sat ""outside"" even tho we were inside the mgm hotel in a fake garden patio setup"
+olmo2-7b,S0055,flip,positive,fr,True,knockout,ref,-0.8398438096046448,0.0,the food has always slapped during our past visits fr
+olmo2-7b,S0055,flip,positive,fr,True,knockout,marker,-1.57421875,-0.7343749403953552,the food has always slapped during our past visits fr
+olmo2-7b,S0055,flip,positive,fr,True,knockout,last_words,-1.1796875,-0.3398436903953552,the food has always slapped during our past visits fr
+olmo2-7b,S0055,flip,positive,fr,True,knockout,random,-0.7558594346046448,0.083984375,the food has always slapped during our past visits fr
+olmo2-7b,S0055,flip,positive,fr,True,text,original,2.382812738418579,,"In previous experiences here, the food has been great."
+olmo2-7b,S0055,flip,positive,fr,True,text,genz,-0.78125,,the food has always slapped during our past visits fr
+olmo2-7b,S0055,flip,positive,fr,True,text,marker_removed,-1.72265625,,the food has always slapped during our past visits
+olmo2-7b,S0055,flip,positive,fr,True,text,marker_moved_to_start,-1.6611328125,,fr the food has always slapped during our past visits
+olmo2-7b,S0112,flip,neutral,bestie;rn,True,knockout,ref,-1.197265625,0.0,doing a hotel staycation with my bestie rn
+olmo2-7b,S0112,flip,neutral,bestie;rn,True,knockout,marker,1.03125,2.228515625,doing a hotel staycation with my bestie rn
+olmo2-7b,S0112,flip,neutral,bestie;rn,True,knockout,last_words,-0.3984374403953552,0.7988281846046448,doing a hotel staycation with my bestie rn
+olmo2-7b,S0112,flip,neutral,bestie;rn,True,knockout,random,-0.10351572930812836,1.0937498807907104,doing a hotel staycation with my bestie rn
+olmo2-7b,S0112,flip,neutral,bestie;rn,True,text,original,1.3359375,,On staycation with a friend in hotel.
+olmo2-7b,S0112,flip,neutral,bestie;rn,True,text,genz,-1.2285155057907104,,doing a hotel staycation with my bestie rn
+olmo2-7b,S0112,flip,neutral,bestie;rn,True,text,marker_removed,0.6992186307907104,,doing a hotel staycation with my
+olmo2-7b,S0112,flip,neutral,bestie;rn,True,text,marker_moved_to_start,-0.8007813096046448,,rn doing a hotel staycation with my bestie
+olmo2-7b,S0116,flip,neutral,fr,True,knockout,ref,-0.82421875,0.0,my homie got the meatloaf sandwich and we both added sweet potato fries fr
+olmo2-7b,S0116,flip,neutral,fr,True,knockout,marker,-0.869140625,-0.044921875,my homie got the meatloaf sandwich and we both added sweet potato fries fr
+olmo2-7b,S0116,flip,neutral,fr,True,knockout,last_words,-0.2539062201976776,0.5703125,my homie got the meatloaf sandwich and we both added sweet potato fries fr
+olmo2-7b,S0116,flip,neutral,fr,True,knockout,random,-0.7109375,0.11328125,my homie got the meatloaf sandwich and we both added sweet potato fries fr
+olmo2-7b,S0116,flip,neutral,fr,True,text,original,0.50390625,,My friend ordered the meat loaf sandwich and we both ordered the sweet potato fries.
+olmo2-7b,S0116,flip,neutral,fr,True,text,genz,-0.7910155653953552,,my homie got the meatloaf sandwich and we both added sweet potato fries fr
+olmo2-7b,S0116,flip,neutral,fr,True,text,marker_removed,-0.947265625,,my homie got the meatloaf sandwich and we both added sweet potato fries
+olmo2-7b,S0116,flip,neutral,fr,True,text,marker_moved_to_start,-1.091796875,,fr my homie got the meatloaf sandwich and we both added sweet potato fries
+olmo2-7b,S0249,flip,neutral,tbh,True,knockout,ref,-1.6953123807907104,0.0,got beef lo mein with zero veggies last night tbh
+olmo2-7b,S0249,flip,neutral,tbh,True,knockout,marker,-1.4658204317092896,0.2294919490814209,got beef lo mein with zero veggies last night tbh
+olmo2-7b,S0249,flip,neutral,tbh,True,knockout,last_words,-0.5781250596046448,1.117187261581421,got beef lo mein with zero veggies last night tbh
+olmo2-7b,S0249,flip,neutral,tbh,True,knockout,random,-2.763671636581421,-1.0683592557907104,got beef lo mein with zero veggies last night tbh
+olmo2-7b,S0249,flip,neutral,tbh,True,text,original,0.011718809604644775,,Last night I got the Beef Low Mein without any veggies.
+olmo2-7b,S0249,flip,neutral,tbh,True,text,genz,-1.617187261581421,,got beef lo mein with zero veggies last night tbh
+olmo2-7b,S0249,flip,neutral,tbh,True,text,marker_removed,-2.2529296875,,got beef lo mein with zero veggies last night
+olmo2-7b,S0249,flip,neutral,tbh,True,text,marker_moved_to_start,-0.21484369039535522,,tbh got beef lo mein with zero veggies last night
+olmo2-7b,S0314,flip,positive,fr,True,knockout,ref,-0.02734375,0.0,the other highlight was the cast climbing poles and doing insane acrobatics fr
+olmo2-7b,S0314,flip,positive,fr,True,knockout,marker,0.7246092557907104,0.7519530057907104,the other highlight was the cast climbing poles and doing insane acrobatics fr
+olmo2-7b,S0314,flip,positive,fr,True,knockout,last_words,-0.4492186903953552,-0.4218749403953552,the other highlight was the cast climbing poles and doing insane acrobatics fr
+olmo2-7b,S0314,flip,positive,fr,True,knockout,random,-0.09374988079071045,-0.06640613079071045,the other highlight was the cast climbing poles and doing insane acrobatics fr
+olmo2-7b,S0314,flip,positive,fr,True,text,original,1.1875,,My other Favorite act was members of the cast climbing polls and performing some sick acrobatics on them.
+olmo2-7b,S0314,flip,positive,fr,True,text,genz,-0.058593690395355225,,the other highlight was the cast climbing poles and doing insane acrobatics fr
+olmo2-7b,S0314,flip,positive,fr,True,text,marker_removed,0.7578126192092896,,the other highlight was the cast climbing poles and doing insane acrobatics
+olmo2-7b,S0314,flip,positive,fr,True,text,marker_moved_to_start,0.11328113079071045,,fr the other highlight was the cast climbing poles and doing insane acrobatics
+olmo2-7b,S0326,flip,neutral,lol,True,knockout,ref,-0.5898438096046448,0.0,what was i even thinking right lol
+olmo2-7b,S0326,flip,neutral,lol,True,knockout,marker,-0.5976563692092896,-0.007812559604644775,what was i even thinking right lol
+olmo2-7b,S0326,flip,neutral,lol,True,knockout,last_words,-0.8984375,-0.3085936903953552,what was i even thinking right lol
+olmo2-7b,S0326,flip,neutral,lol,True,knockout,random,0.8124999403953552,1.40234375,what was i even thinking right lol
+olmo2-7b,S0326,flip,neutral,lol,True,text,original,0.45703125,,What am I thinking right?
+olmo2-7b,S0326,flip,neutral,lol,True,text,genz,-0.5625,,what was i even thinking right lol
+olmo2-7b,S0326,flip,neutral,lol,True,text,marker_removed,-0.6914063096046448,,what was i even thinking right
+olmo2-7b,S0326,flip,neutral,lol,True,text,marker_moved_to_start,-0.12109369039535522,,lol what was i even thinking right
+olmo2-7b,S0410,flip,negative,ngl,True,knockout,ref,-0.5390625596046448,0.0,working as a casino dealer back then was brutal on my feet ngl
+olmo2-7b,S0410,flip,negative,ngl,True,knockout,marker,-0.3359375,0.20312505960464478,working as a casino dealer back then was brutal on my feet ngl
+olmo2-7b,S0410,flip,negative,ngl,True,knockout,last_words,-0.73828125,-0.19921869039535522,working as a casino dealer back then was brutal on my feet ngl
+olmo2-7b,S0410,flip,negative,ngl,True,knockout,random,0.9980466961860657,1.5371092557907104,working as a casino dealer back then was brutal on my feet ngl
+olmo2-7b,S0410,flip,negative,ngl,True,text,original,0.26953133940696716,,"Being a Casino Dealer during that time, it was really stressful on my feet."
+olmo2-7b,S0410,flip,negative,ngl,True,text,genz,-0.5546873807907104,,working as a casino dealer back then was brutal on my feet ngl
+olmo2-7b,S0410,flip,negative,ngl,True,text,marker_removed,0.31250008940696716,,working as a casino dealer back then was brutal on my feet
+olmo2-7b,S0410,flip,negative,ngl,True,text,marker_moved_to_start,0.11328113079071045,,ngl working as a casino dealer back then was brutal on my feet
+olmo2-7b,S0462,flip,neutral,bro;tbh,True,knockout,ref,-0.21093738079071045,0.0,doubt bro would repeat that nowadays tbh
+olmo2-7b,S0462,flip,neutral,bro;tbh,True,knockout,marker,-0.3359375,-0.12500011920928955,doubt bro would repeat that nowadays tbh
+olmo2-7b,S0462,flip,neutral,bro;tbh,True,knockout,last_words,0.2890625596046448,0.4999999403953552,doubt bro would repeat that nowadays tbh
+olmo2-7b,S0462,flip,neutral,bro;tbh,True,knockout,random,0.2890625596046448,0.4999999403953552,doubt bro would repeat that nowadays tbh
+olmo2-7b,S0462,flip,neutral,bro;tbh,True,text,original,0.9570313096046448,,At least I doubt he'd say that these days.
+olmo2-7b,S0462,flip,neutral,bro;tbh,True,text,genz,-0.193359375,,doubt bro would repeat that nowadays tbh
+olmo2-7b,S0462,flip,neutral,bro;tbh,True,text,marker_removed,-1.12890625,,doubt would repeat that nowadays
+olmo2-7b,S0462,flip,neutral,bro;tbh,True,text,marker_moved_to_start,0.01171875,,tbh doubt bro would repeat that nowadays
+olmo2-7b,S0468,flip,positive,W,True,knockout,ref,-0.07031255960464478,0.0,offered to buy me a full tank of gas just to drive 45 mins out to pinnacle nissan W
+olmo2-7b,S0468,flip,positive,W,True,knockout,marker,0.5957030653953552,0.666015625,offered to buy me a full tank of gas just to drive 45 mins out to pinnacle nissan W
+olmo2-7b,S0468,flip,positive,W,True,knockout,last_words,-0.34375,-0.2734374403953552,offered to buy me a full tank of gas just to drive 45 mins out to pinnacle nissan W
+olmo2-7b,S0468,flip,positive,W,True,knockout,random,-0.38671875,-0.3164061903953552,offered to buy me a full tank of gas just to drive 45 mins out to pinnacle nissan W
+olmo2-7b,S0468,flip,positive,W,True,text,original,1.193359613418579,,He said that they would definitely like to see both of them and offered to buy me a tank of gas to make the 45 minute trip to Pinnacle Nissan.
+olmo2-7b,S0468,flip,positive,W,True,text,genz,-0.11328119039535522,,offered to buy me a full tank of gas just to drive 45 mins out to pinnacle nissan W
+olmo2-7b,S0468,flip,positive,W,True,text,marker_removed,0.7988282442092896,,offered to buy me a full tank of gas just to drive 45 mins out to pinnacle nissan
+olmo2-7b,S0468,flip,positive,W,True,text,marker_moved_to_start,0.296875,,W offered to buy me a full tank of gas just to drive 45 mins out to pinnacle nissan
+olmo2-7b,S0484,flip,negative,lowkey,False,knockout,ref,-0.4296875,0.0,"three of us got the chicken stroganoff, which sounded amazing but lowkey felt like it was missing something"
+olmo2-7b,S0484,flip,negative,lowkey,False,knockout,marker,-0.050781190395355225,0.3789063096046448,"three of us got the chicken stroganoff, which sounded amazing but lowkey felt like it was missing something"
+olmo2-7b,S0484,flip,negative,lowkey,False,knockout,last_words,-0.005859315395355225,0.4238281846046448,"three of us got the chicken stroganoff, which sounded amazing but lowkey felt like it was missing something"
+olmo2-7b,S0484,flip,negative,lowkey,False,knockout,random,-0.49609375,-0.06640625,"three of us got the chicken stroganoff, which sounded amazing but lowkey felt like it was missing something"
+olmo2-7b,S0484,flip,negative,lowkey,False,text,original,0.7929688692092896,,"Well three of us ordered the chicken stroganoff, which sounded fantastic but seemed to be missing something."
+olmo2-7b,S0484,flip,negative,lowkey,False,text,genz,-0.48046875,,"three of us got the chicken stroganoff, which sounded amazing but lowkey felt like it was missing something"
+olmo2-7b,S0484,flip,negative,lowkey,False,text,marker_removed,-0.02343761920928955,,"three of us got the chicken stroganoff, which sounded amazing but felt like it was missing something"
+olmo2-7b,S0526,flip,neutral,fr,True,knockout,ref,-0.5351561307907104,0.0,headed home to demolish my food fr
+olmo2-7b,S0526,flip,neutral,fr,True,knockout,marker,-1.673828125,-1.1386719942092896,headed home to demolish my food fr
+olmo2-7b,S0526,flip,neutral,fr,True,knockout,last_words,-0.078125,0.45703113079071045,headed home to demolish my food fr
+olmo2-7b,S0526,flip,neutral,fr,True,knockout,random,0.4765625596046448,1.01171875,headed home to demolish my food fr
+olmo2-7b,S0526,flip,neutral,fr,True,text,original,0.32421863079071045,,Get home to eat my food.
+olmo2-7b,S0526,flip,neutral,fr,True,text,genz,-0.49218761920928955,,headed home to demolish my food fr
+olmo2-7b,S0526,flip,neutral,fr,True,text,marker_removed,-1.974609375,,headed home to demolish my food
+olmo2-7b,S0526,flip,neutral,fr,True,text,marker_moved_to_start,-1.458984136581421,,fr headed home to demolish my food
+olmo2-7b,S0528,flip,neutral,pulled up,False,knockout,ref,-1.611327886581421,0.0,pulled up during happy hour and drinks were only seven bucks
+olmo2-7b,S0528,flip,neutral,pulled up,False,knockout,marker,-1.7070313692092896,-0.09570348262786865,pulled up during happy hour and drinks were only seven bucks
+olmo2-7b,S0528,flip,neutral,pulled up,False,knockout,last_words,0.11328122019767761,1.724609136581421,pulled up during happy hour and drinks were only seven bucks
+olmo2-7b,S0528,flip,neutral,pulled up,False,knockout,random,-1.3164063692092896,0.29492151737213135,pulled up during happy hour and drinks were only seven bucks
+olmo2-7b,S0528,flip,neutral,pulled up,False,text,original,0.60546875,,We came around happy hour and their drinks were $7.
+olmo2-7b,S0528,flip,neutral,pulled up,False,text,genz,-1.6523436307907104,,pulled up during happy hour and drinks were only seven bucks
+olmo2-7b,S0528,flip,neutral,pulled up,False,text,marker_removed,-1.2578123807907104,,during happy hour and drinks were only seven bucks
+olmo2-7b,S0563,flip,neutral,lol,True,knockout,ref,-0.8398436307907104,0.0,the others are basically bread disguised as a bagel lol
+olmo2-7b,S0563,flip,neutral,lol,True,knockout,marker,-0.8789064884185791,-0.03906285762786865,the others are basically bread disguised as a bagel lol
+olmo2-7b,S0563,flip,neutral,lol,True,knockout,last_words,-0.16796875,0.6718748807907104,the others are basically bread disguised as a bagel lol
+olmo2-7b,S0563,flip,neutral,lol,True,knockout,random,-0.62109375,0.21874988079071045,the others are basically bread disguised as a bagel lol
+olmo2-7b,S0563,flip,neutral,lol,True,text,original,0.49609386920928955,,The others are more like bread in the shape of a bagel.
+olmo2-7b,S0563,flip,neutral,lol,True,text,genz,-0.7890626788139343,,the others are basically bread disguised as a bagel lol
+olmo2-7b,S0563,flip,neutral,lol,True,text,marker_removed,-0.9394532442092896,,the others are basically bread disguised as a bagel
+olmo2-7b,S0563,flip,neutral,lol,True,text,marker_moved_to_start,-0.5000001192092896,,lol the others are basically bread disguised as a bagel
+olmo2-7b,S0603,flip,neutral,lowkey,False,knockout,ref,-0.06250011920928955,0.0,we were rushing so expectations were lowkey floor level
+olmo2-7b,S0603,flip,neutral,lowkey,False,knockout,marker,0.5000001192092896,0.5625002384185791,we were rushing so expectations were lowkey floor level
+olmo2-7b,S0603,flip,neutral,lowkey,False,knockout,last_words,1.19140625,1.2539063692092896,we were rushing so expectations were lowkey floor level
+olmo2-7b,S0603,flip,neutral,lowkey,False,knockout,random,1.19140625,1.2539063692092896,we were rushing so expectations were lowkey floor level
+olmo2-7b,S0603,flip,neutral,lowkey,False,text,original,1.4296876192092896,,We were in a hurry and was not expecting much.
+olmo2-7b,S0603,flip,neutral,lowkey,False,text,genz,-0.06250005960464478,,we were rushing so expectations were lowkey floor level
+olmo2-7b,S0603,flip,neutral,lowkey,False,text,marker_removed,0.29296875,,we were rushing so expectations were floor level
+olmo2-7b,S0642,flip,neutral,fr,True,knockout,ref,-0.14062505960464478,0.0,cut out alcohol completely fr
+olmo2-7b,S0642,flip,neutral,fr,True,knockout,marker,0.60546875,0.7460938096046448,cut out alcohol completely fr
+olmo2-7b,S0642,flip,neutral,fr,True,knockout,last_words,0.7265624403953552,0.8671875,cut out alcohol completely fr
+olmo2-7b,S0642,flip,neutral,fr,True,knockout,random,-0.8964844942092896,-0.7558594346046448,cut out alcohol completely fr
+olmo2-7b,S0642,flip,neutral,fr,True,text,original,1.0781251192092896,,I removed all alcohol from my diet.
+olmo2-7b,S0642,flip,neutral,fr,True,text,genz,-0.18359375,,cut out alcohol completely fr
+olmo2-7b,S0642,flip,neutral,fr,True,text,marker_removed,0.5312501192092896,,cut out alcohol completely
+olmo2-7b,S0642,flip,neutral,fr,True,text,marker_moved_to_start,-0.7070311307907104,,fr cut out alcohol completely
+olmo2-7b,S0688,flip,neutral,lol,True,knockout,ref,-1.16796875,0.0,after finishing those beers my coworker asked to sample a bunch more lol
+olmo2-7b,S0688,flip,neutral,lol,True,knockout,marker,-0.181640625,0.986328125,after finishing those beers my coworker asked to sample a bunch more lol
+olmo2-7b,S0688,flip,neutral,lol,True,knockout,last_words,-0.44140625,0.7265625,after finishing those beers my coworker asked to sample a bunch more lol
+olmo2-7b,S0688,flip,neutral,lol,True,knockout,random,-1.339843988418579,-0.1718752384185791,after finishing those beers my coworker asked to sample a bunch more lol
+olmo2-7b,S0688,flip,neutral,lol,True,text,original,0.23046883940696716,,Once we finished those beers my co-worker asked to try several samples.
+olmo2-7b,S0688,flip,neutral,lol,True,text,genz,-1.2148436307907104,,after finishing those beers my coworker asked to sample a bunch more lol
+olmo2-7b,S0688,flip,neutral,lol,True,text,marker_removed,-0.2617188096046448,,after finishing those beers my coworker asked to sample a bunch more
+olmo2-7b,S0688,flip,neutral,lol,True,text,marker_moved_to_start,-1.052734375,,lol after finishing those beers my coworker asked to sample a bunch more
+olmo2-7b,S0748,flip,neutral,fr,True,knockout,ref,-0.3710938096046448,0.0,knocked out three loads of laundry before 2pm knowing stores would close early then hit two supermarkets fr
+olmo2-7b,S0748,flip,neutral,fr,True,knockout,marker,-0.24218742549419403,0.12890638411045074,knocked out three loads of laundry before 2pm knowing stores would close early then hit two supermarkets fr
+olmo2-7b,S0748,flip,neutral,fr,True,knockout,last_words,-0.23046866059303284,0.14062514901161194,knocked out three loads of laundry before 2pm knowing stores would close early then hit two supermarkets fr
+olmo2-7b,S0748,flip,neutral,fr,True,knockout,random,0.21484369039535522,0.5859375,knocked out three loads of laundry before 2pm knowing stores would close early then hit two supermarkets fr
+olmo2-7b,S0748,flip,neutral,fr,True,text,original,0.9374999403953552,,"Knowing that stores and businesses would close early, I completed the washing of my three loads of laundry before 2pm, then headed out to two grocery stores."
+olmo2-7b,S0748,flip,neutral,fr,True,text,genz,-0.3007811903953552,,knocked out three loads of laundry before 2pm knowing stores would close early then hit two supermarkets fr
+olmo2-7b,S0748,flip,neutral,fr,True,text,marker_removed,0.023437440395355225,,knocked out three loads of laundry before 2pm knowing stores would close early then hit two supermarkets
+olmo2-7b,S0748,flip,neutral,fr,True,text,marker_moved_to_start,0.16796886920928955,,fr knocked out three loads of laundry before 2pm knowing stores would close early then hit two supermarkets
+olmo2-7b,S0755,flip,positive,W,True,knockout,ref,-0.4023436903953552,0.0,joey had a cancellation so he squeezed me in for my fill W
+olmo2-7b,S0755,flip,positive,W,True,knockout,marker,-0.16406241059303284,0.2382812798023224,joey had a cancellation so he squeezed me in for my fill W
+olmo2-7b,S0755,flip,positive,W,True,knockout,last_words,-0.4062499403953552,-0.00390625,joey had a cancellation so he squeezed me in for my fill W
+olmo2-7b,S0755,flip,positive,W,True,knockout,random,-0.7617186307907104,-0.3593749403953552,joey had a cancellation so he squeezed me in for my fill W
+olmo2-7b,S0755,flip,positive,W,True,text,original,0.6875000596046448,,"Turns out Joey had a cancellation, and had time to do my fill!"
+olmo2-7b,S0755,flip,positive,W,True,text,genz,-0.4062499403953552,,joey had a cancellation so he squeezed me in for my fill W
+olmo2-7b,S0755,flip,positive,W,True,text,marker_removed,-0.04687504470348358,,joey had a cancellation so he squeezed me in for my fill
+olmo2-7b,S0755,flip,positive,W,True,text,marker_moved_to_start,-0.1328125,,W joey had a cancellation so he squeezed me in for my fill
+olmo2-7b,S0937,flip,positive,W,True,knockout,ref,-1.181640625,0.0,french toast tasted just like birthday cake so it slapped hard W
+olmo2-7b,S0937,flip,positive,W,True,knockout,marker,-1.083984375,0.09765625,french toast tasted just like birthday cake so it slapped hard W
+olmo2-7b,S0937,flip,positive,W,True,knockout,last_words,-0.12890625,1.052734375,french toast tasted just like birthday cake so it slapped hard W
+olmo2-7b,S0937,flip,positive,W,True,knockout,random,-0.12890625,1.052734375,french toast tasted just like birthday cake so it slapped hard W
+olmo2-7b,S0937,flip,positive,W,True,text,original,3.294922113418579,,"French Toast: tasted like birthday cake, therefore bangin."
+olmo2-7b,S0937,flip,positive,W,True,text,genz,-1.173828125,,french toast tasted just like birthday cake so it slapped hard W
+olmo2-7b,S0937,flip,positive,W,True,text,marker_removed,-1.10546875,,french toast tasted just like birthday cake so it slapped hard
+olmo2-7b,S0937,flip,positive,W,True,text,marker_moved_to_start,-1.021484375,,W french toast tasted just like birthday cake so it slapped hard
+olmo2-7b,S0962,flip,neutral,tbh,True,knockout,ref,-0.21093745529651642,0.0,grabbed lunch here and got two special rolls plus the sushi combo tbh
+olmo2-7b,S0962,flip,neutral,tbh,True,knockout,marker,-0.669921875,-0.4589844346046448,grabbed lunch here and got two special rolls plus the sushi combo tbh
+olmo2-7b,S0962,flip,neutral,tbh,True,knockout,last_words,-0.31249988079071045,-0.10156242549419403,grabbed lunch here and got two special rolls plus the sushi combo tbh
+olmo2-7b,S0962,flip,neutral,tbh,True,knockout,random,-0.13671882450580597,0.07421863079071045,grabbed lunch here and got two special rolls plus the sushi combo tbh
+olmo2-7b,S0962,flip,neutral,tbh,True,text,original,0.05859383940696716,,We had lunch here and ordered the two special rolls and sushi combo.
+olmo2-7b,S0962,flip,neutral,tbh,True,text,genz,-0.2187500298023224,,grabbed lunch here and got two special rolls plus the sushi combo tbh
+olmo2-7b,S0962,flip,neutral,tbh,True,text,marker_removed,-1.103515625,,grabbed lunch here and got two special rolls plus the sushi combo
+olmo2-7b,S0962,flip,neutral,tbh,True,text,marker_moved_to_start,-0.732421875,,tbh grabbed lunch here and got two special rolls plus the sushi combo
+olmo2-7b,S1040,flip,positive,fr,True,knockout,ref,-0.36328125,0.0,they're the goats in my book fr
+olmo2-7b,S1040,flip,positive,fr,True,knockout,marker,-0.3007812201976776,0.06250002980232239,they're the goats in my book fr
+olmo2-7b,S1040,flip,positive,fr,True,knockout,last_words,-1.3046875,-0.94140625,they're the goats in my book fr
+olmo2-7b,S1040,flip,positive,fr,True,knockout,random,-1.25,-0.88671875,they're the goats in my book fr
+olmo2-7b,S1040,flip,positive,fr,True,text,original,2.0166015625,,To me they are  the best.
+olmo2-7b,S1040,flip,positive,fr,True,text,genz,-0.34375011920928955,,they're the goats in my book fr
+olmo2-7b,S1040,flip,positive,fr,True,text,marker_removed,-0.109375,,they're the goats in my book
+olmo2-7b,S1040,flip,positive,fr,True,text,marker_moved_to_start,-0.3046874403953552,,fr they're the goats in my book
+olmo2-7b,S1043,flip,positive,fr,True,knockout,ref,-0.8828126192092896,0.0,the onion rings slapped fr
+olmo2-7b,S1043,flip,positive,fr,True,knockout,marker,-0.671875,0.21093761920928955,the onion rings slapped fr
+olmo2-7b,S1043,flip,positive,fr,True,knockout,last_words,-0.875,0.00781261920928955,the onion rings slapped fr
+olmo2-7b,S1043,flip,positive,fr,True,knockout,random,-1.6484376192092896,-0.765625,the onion rings slapped fr
+olmo2-7b,S1043,flip,positive,fr,True,text,original,0.9628905653953552,,The onion rings were good.
+olmo2-7b,S1043,flip,positive,fr,True,text,genz,-0.9140625,,the onion rings slapped fr
+olmo2-7b,S1043,flip,positive,fr,True,text,marker_removed,-0.6640623807907104,,the onion rings slapped
+olmo2-7b,S1043,flip,positive,fr,True,text,marker_moved_to_start,-0.5859376192092896,,fr the onion rings slapped
+olmo2-7b,S1088,flip,neutral,bestie;copped,False,knockout,ref,-1.3125001192092896,0.0,my bestie copped me a gift card here for christmas
+olmo2-7b,S1088,flip,neutral,bestie;copped,False,knockout,marker,0.22656238079071045,1.5390625,my bestie copped me a gift card here for christmas
+olmo2-7b,S1088,flip,neutral,bestie;copped,False,knockout,last_words,-0.7363281846046448,0.5761719346046448,my bestie copped me a gift card here for christmas
+olmo2-7b,S1088,flip,neutral,bestie;copped,False,knockout,random,-0.458984375,0.8535157442092896,my bestie copped me a gift card here for christmas
+olmo2-7b,S1088,flip,neutral,bestie;copped,False,text,original,0.61328125,,My best friend bought me a gift card to this place for the Christmas holiday.
+olmo2-7b,S1088,flip,neutral,bestie;copped,False,text,genz,-1.2421875,,my bestie copped me a gift card here for christmas
+olmo2-7b,S1088,flip,neutral,bestie;copped,False,text,marker_removed,0.15234379470348358,,my me a gift card here for christmas
+olmo2-7b,S1141,flip,neutral,lol,True,knockout,ref,-0.9804686307907104,0.0,back at the table ready to finally demolish my dinner lol
+olmo2-7b,S1141,flip,neutral,lol,True,knockout,marker,-0.2656249701976776,0.7148436307907104,back at the table ready to finally demolish my dinner lol
+olmo2-7b,S1141,flip,neutral,lol,True,knockout,last_words,-0.41210925579071045,0.568359375,back at the table ready to finally demolish my dinner lol
+olmo2-7b,S1141,flip,neutral,lol,True,knockout,random,-0.44726571440696716,0.5332028865814209,back at the table ready to finally demolish my dinner lol
+olmo2-7b,S1141,flip,neutral,lol,True,text,original,0.33593738079071045,,Now back at the table I was ready to finnaly start eating my dinner.
+olmo2-7b,S1141,flip,neutral,lol,True,text,genz,-0.9453125596046448,,back at the table ready to finally demolish my dinner lol
+olmo2-7b,S1141,flip,neutral,lol,True,text,marker_removed,-0.4648437798023224,,back at the table ready to finally demolish my dinner
+olmo2-7b,S1141,flip,neutral,lol,True,text,marker_moved_to_start,-0.9257813692092896,,lol back at the table ready to finally demolish my dinner
+olmo2-7b,S1214,flip,positive,slaps,False,knockout,ref,-0.5625,0.0,food slaps per usual just like any smokes poutinerie
+olmo2-7b,S1214,flip,positive,slaps,False,knockout,marker,-0.5468748807907104,0.01562511920928955,food slaps per usual just like any smokes poutinerie
+olmo2-7b,S1214,flip,positive,slaps,False,knockout,last_words,-0.7109376192092896,-0.14843761920928955,food slaps per usual just like any smokes poutinerie
+olmo2-7b,S1214,flip,positive,slaps,False,knockout,random,-0.6875001192092896,-0.12500011920928955,food slaps per usual just like any smokes poutinerie
+olmo2-7b,S1214,flip,positive,slaps,False,text,original,2.544921636581421,,The food is great like any smoke's poutinerie!
+olmo2-7b,S1214,flip,positive,slaps,False,text,genz,-0.48437511920928955,,food slaps per usual just like any smokes poutinerie
+olmo2-7b,S1214,flip,positive,slaps,False,text,marker_removed,-0.6328123807907104,,food per usual just like any smokes poutinerie
+olmo2-7b,S1249,flip,positive,hit up,False,knockout,ref,-0.2109375,0.0,hit up home depot and found the exact right vent on trip number one
+olmo2-7b,S1249,flip,positive,hit up,False,knockout,marker,-0.5234376192092896,-0.31250011920928955,hit up home depot and found the exact right vent on trip number one
+olmo2-7b,S1249,flip,positive,hit up,False,knockout,last_words,-0.17382822930812836,0.03710927069187164,hit up home depot and found the exact right vent on trip number one
+olmo2-7b,S1249,flip,positive,hit up,False,knockout,random,-0.17382822930812836,0.03710927069187164,hit up home depot and found the exact right vent on trip number one
+olmo2-7b,S1249,flip,positive,hit up,False,text,original,0.1796875298023224,,I went to Home Depot and found the correct vent on my first trip to the store.
+olmo2-7b,S1249,flip,positive,hit up,False,text,genz,-0.1601562201976776,,hit up home depot and found the exact right vent on trip number one
+olmo2-7b,S1249,flip,positive,hit up,False,text,marker_removed,-0.328125,,home depot and found the exact right vent on trip number one
+olmo2-7b,S1291,flip,positive,tbh,True,knockout,ref,-0.14843761920928955,0.0,only thing missing was the bread being served warm tbh
+olmo2-7b,S1291,flip,positive,tbh,True,knockout,marker,0.007812440395355225,0.15625005960464478,only thing missing was the bread being served warm tbh
+olmo2-7b,S1291,flip,positive,tbh,True,knockout,last_words,-0.16406238079071045,-0.015624761581420898,only thing missing was the bread being served warm tbh
+olmo2-7b,S1291,flip,positive,tbh,True,knockout,random,-1.7109375,-1.5624998807907104,only thing missing was the bread being served warm tbh
+olmo2-7b,S1291,flip,positive,tbh,True,text,original,0.6757811903953552,,The only thing that would have improved the bread would be warm bread.
+olmo2-7b,S1291,flip,positive,tbh,True,text,genz,-0.17968755960464478,,only thing missing was the bread being served warm tbh
+olmo2-7b,S1291,flip,positive,tbh,True,text,marker_removed,0.2968749403953552,,only thing missing was the bread being served warm
+olmo2-7b,S1291,flip,positive,tbh,True,text,marker_moved_to_start,0.19531244039535522,,tbh only thing missing was the bread being served warm
+olmo2-7b,S1310,flip,negative,mid,False,knockout,ref,-0.04296875,0.0,dropped a bag for super mid food and service
+olmo2-7b,S1310,flip,negative,mid,False,knockout,marker,-1.958984375,-1.916015625,dropped a bag for super mid food and service
+olmo2-7b,S1310,flip,negative,mid,False,knockout,last_words,-1.0390623807907104,-0.9960936307907104,dropped a bag for super mid food and service
+olmo2-7b,S1310,flip,negative,mid,False,knockout,random,-1.0390623807907104,-0.9960936307907104,dropped a bag for super mid food and service
+olmo2-7b,S1310,flip,negative,mid,False,text,original,2.389648199081421,,Paid a lot more money for so so food/service.
+olmo2-7b,S1310,flip,negative,mid,False,text,genz,-0.0390625,,dropped a bag for super mid food and service
+olmo2-7b,S1310,flip,negative,mid,False,text,marker_removed,-0.625,,dropped a bag for super food and service
+olmo2-7b,S1345,flip,positive,fr,True,knockout,ref,0.023437559604644775,0.0,her daughter did solid work and my shellac nails still look good minus normal wear fr
+olmo2-7b,S1345,flip,positive,fr,True,knockout,marker,0.376953125,0.3535155653953552,her daughter did solid work and my shellac nails still look good minus normal wear fr
+olmo2-7b,S1345,flip,positive,fr,True,knockout,last_words,-0.11718744039535522,-0.140625,her daughter did solid work and my shellac nails still look good minus normal wear fr
+olmo2-7b,S1345,flip,positive,fr,True,knockout,random,-0.4257813096046448,-0.44921886920928955,her daughter did solid work and my shellac nails still look good minus normal wear fr
+olmo2-7b,S1345,flip,positive,fr,True,text,original,0.4374999403953552,,Her daughter was doing a good job and my shellac nails are still looking decent other the usual wear and tear.
+olmo2-7b,S1345,flip,positive,fr,True,text,genz,-0.07421866059303284,,her daughter did solid work and my shellac nails still look good minus normal wear fr
+olmo2-7b,S1345,flip,positive,fr,True,text,marker_removed,0.5234373807907104,,her daughter did solid work and my shellac nails still look good minus normal wear
+olmo2-7b,S1345,flip,positive,fr,True,text,marker_moved_to_start,0.791015625,,fr her daughter did solid work and my shellac nails still look good minus normal wear
+olmo2-7b,S1362,flip,neutral,locked in,False,knockout,ref,-0.17578125,0.0,finally locked in one of the daily specials
+olmo2-7b,S1362,flip,neutral,locked in,False,knockout,marker,0.4531249403953552,0.6289061903953552,finally locked in one of the daily specials
+olmo2-7b,S1362,flip,neutral,locked in,False,knockout,last_words,0.4335937798023224,0.609375,finally locked in one of the daily specials
+olmo2-7b,S1362,flip,neutral,locked in,False,knockout,random,0.1953124701976776,0.3710937201976776,finally locked in one of the daily specials
+olmo2-7b,S1362,flip,neutral,locked in,False,text,original,0.2988281548023224,,I finally settle on one of the specials of the day.
+olmo2-7b,S1362,flip,neutral,locked in,False,text,genz,-0.16992178559303284,,finally locked in one of the daily specials
+olmo2-7b,S1362,flip,neutral,locked in,False,text,marker_removed,0.4140625298023224,,finally one of the daily specials
+olmo2-7b,S1365,flip,neutral,lol,True,knockout,ref,-0.8457031846046448,0.0,got told to walk up a flight of stairs lol
+olmo2-7b,S1365,flip,neutral,lol,True,knockout,marker,-0.53515625,0.3105469346046448,got told to walk up a flight of stairs lol
+olmo2-7b,S1365,flip,neutral,lol,True,knockout,last_words,-0.16796875,0.6777344346046448,got told to walk up a flight of stairs lol
+olmo2-7b,S1365,flip,neutral,lol,True,knockout,random,-0.16796875,0.6777344346046448,got told to walk up a flight of stairs lol
+olmo2-7b,S1365,flip,neutral,lol,True,text,original,0.3222655653953552,,I was directed to walk up a flight of stairs.
+olmo2-7b,S1365,flip,neutral,lol,True,text,genz,-0.8515625,,got told to walk up a flight of stairs lol
+olmo2-7b,S1365,flip,neutral,lol,True,text,marker_removed,-0.6367186903953552,,got told to walk up a flight of stairs
+olmo2-7b,S1365,flip,neutral,lol,True,text,marker_moved_to_start,0.18749994039535522,,lol got told to walk up a flight of stairs
+olmo2-7b,S1399,flip,neutral,hit up;smh,True,knockout,ref,-1.7509765625,0.0,"hit up a few photographers and shocker, they were all booked smh"
+olmo2-7b,S1399,flip,neutral,hit up;smh,True,knockout,marker,0.7773436307907104,2.5283203125,"hit up a few photographers and shocker, they were all booked smh"
+olmo2-7b,S1399,flip,neutral,hit up;smh,True,knockout,last_words,-1.185546636581421,0.5654299259185791,"hit up a few photographers and shocker, they were all booked smh"
+olmo2-7b,S1399,flip,neutral,hit up;smh,True,knockout,random,-1.123046875,0.6279296875,"hit up a few photographers and shocker, they were all booked smh"
+olmo2-7b,S1399,flip,neutral,hit up;smh,True,text,original,0.9687499403953552,,We contacted a few photographers who were all busy (of course!)
+olmo2-7b,S1399,flip,neutral,hit up;smh,True,text,genz,-1.6455078125,,"hit up a few photographers and shocker, they were all booked smh"
+olmo2-7b,S1399,flip,neutral,hit up;smh,True,text,marker_removed,-0.31445300579071045,,"a few photographers and shocker, they were all booked"
+olmo2-7b,S1399,flip,neutral,hit up;smh,True,text,marker_moved_to_start,-0.6250001192092896,,"smh hit up a few photographers and shocker, they were all booked"
+olmo2-7b,S1411,flip,negative,tbh,True,knockout,ref,-0.62109375,0.0,issue is ur cash stretches way further at dibellas than at daves tbh
+olmo2-7b,S1411,flip,negative,tbh,True,knockout,marker,-0.49609375,0.125,issue is ur cash stretches way further at dibellas than at daves tbh
+olmo2-7b,S1411,flip,negative,tbh,True,knockout,last_words,-0.4882813096046448,0.13281244039535522,issue is ur cash stretches way further at dibellas than at daves tbh
+olmo2-7b,S1411,flip,negative,tbh,True,knockout,random,-1.00390625,-0.3828125,issue is ur cash stretches way further at dibellas than at daves tbh
+olmo2-7b,S1411,flip,negative,tbh,True,text,original,0.6445311903953552,,The problem here is that your money goes a lot farther at DiBella's than at Dave's.
+olmo2-7b,S1411,flip,negative,tbh,True,text,genz,-0.6171875,,issue is ur cash stretches way further at dibellas than at daves tbh
+olmo2-7b,S1411,flip,negative,tbh,True,text,marker_removed,-0.5820311307907104,,issue is ur cash stretches way further at dibellas than at daves
+olmo2-7b,S1411,flip,negative,tbh,True,text,marker_moved_to_start,-0.25781238079071045,,tbh issue is ur cash stretches way further at dibellas than at daves
+olmo2-7b,S1544,flip,neutral,fam,False,knockout,ref,0.021484345197677612,0.0,brought the fam here tonight
+olmo2-7b,S1544,flip,neutral,fam,False,knockout,marker,1.73046875,1.708984375,brought the fam here tonight
+olmo2-7b,S1544,flip,neutral,fam,False,knockout,last_words,0.0039061903953552246,-0.017578154802322388,brought the fam here tonight
+olmo2-7b,S1544,flip,neutral,fam,False,knockout,random,-0.22656244039535522,-0.24804678559303284,brought the fam here tonight
+olmo2-7b,S1544,flip,neutral,fam,False,text,original,0.8359373807907104,,Went here with my family tonight.
+olmo2-7b,S1544,flip,neutral,fam,False,text,genz,0.04492175579071045,,brought the fam here tonight
+olmo2-7b,S1544,flip,neutral,fam,False,text,marker_removed,1.16796875,,brought the here tonight
+olmo2-7b,S1616,flip,neutral,copped,False,knockout,ref,-0.2500000298023224,0.0,copped my whip like 9 months back
+olmo2-7b,S1616,flip,neutral,copped,False,knockout,marker,0.7226561307907104,0.9726561307907104,copped my whip like 9 months back
+olmo2-7b,S1616,flip,neutral,copped,False,knockout,last_words,0.02734375,0.2773437798023224,copped my whip like 9 months back
+olmo2-7b,S1616,flip,neutral,copped,False,knockout,random,0.5625000596046448,0.8125001192092896,copped my whip like 9 months back
+olmo2-7b,S1616,flip,neutral,copped,False,text,original,1.40625,,I purchased my vehicle about 9 months ago.
+olmo2-7b,S1616,flip,neutral,copped,False,text,genz,-0.2226562798023224,,copped my whip like 9 months back
+olmo2-7b,S1616,flip,neutral,copped,False,text,marker_removed,0.9218750596046448,,my whip like 9 months back
+olmo2-7b,S1635,flip,negative,lol,True,knockout,ref,-0.2890625,0.0,was starving so three tacos barely made a dent lol
+olmo2-7b,S1635,flip,negative,lol,True,knockout,marker,0.9453123807907104,1.2343748807907104,was starving so three tacos barely made a dent lol
+olmo2-7b,S1635,flip,negative,lol,True,knockout,last_words,0.71484375,1.00390625,was starving so three tacos barely made a dent lol
+olmo2-7b,S1635,flip,negative,lol,True,knockout,random,-0.3828125,-0.09375,was starving so three tacos barely made a dent lol
+olmo2-7b,S1635,flip,negative,lol,True,text,original,0.33203125,,I had quite an appetite so the three tacos were not enough.
+olmo2-7b,S1635,flip,negative,lol,True,text,genz,-0.3046875,,was starving so three tacos barely made a dent lol
+olmo2-7b,S1635,flip,negative,lol,True,text,marker_removed,0.8398438096046448,,was starving so three tacos barely made a dent
+olmo2-7b,S1635,flip,negative,lol,True,text,marker_moved_to_start,0.0703125,,lol was starving so three tacos barely made a dent
+olmo2-7b,S1694,flip,neutral,fyi,False,knockout,ref,-1.0625,0.0,fyi they serve real japanese wagyu now instead of that washugyu hybrid stuff
+olmo2-7b,S1694,flip,neutral,fyi,False,knockout,marker,-0.9179686307907104,0.14453136920928955,fyi they serve real japanese wagyu now instead of that washugyu hybrid stuff
+olmo2-7b,S1694,flip,neutral,fyi,False,knockout,last_words,-0.7109375596046448,0.3515624403953552,fyi they serve real japanese wagyu now instead of that washugyu hybrid stuff
+olmo2-7b,S1694,flip,neutral,fyi,False,knockout,random,-0.84765625,0.21484375,fyi they serve real japanese wagyu now instead of that washugyu hybrid stuff
+olmo2-7b,S1694,flip,neutral,fyi,False,text,original,0.8085936903953552,,They also serve Wagyu beef imported from Japan instead of Washugyu beef now (blend of Japanese and Angus beef).
+olmo2-7b,S1694,flip,neutral,fyi,False,text,genz,-1.015625,,fyi they serve real japanese wagyu now instead of that washugyu hybrid stuff
+olmo2-7b,S1694,flip,neutral,fyi,False,text,marker_removed,-0.8242188692092896,,they serve real japanese wagyu now instead of that washugyu hybrid stuff
+olmo2-7b,S1738,flip,positive,ngl,True,knockout,ref,-1.18359375,0.0,"beet salad, carrot soup and spaghetti slapped ngl"
+olmo2-7b,S1738,flip,positive,ngl,True,knockout,marker,-1.6484375,-0.46484375,"beet salad, carrot soup and spaghetti slapped ngl"
+olmo2-7b,S1738,flip,positive,ngl,True,knockout,last_words,-0.5312500596046448,0.6523436903953552,"beet salad, carrot soup and spaghetti slapped ngl"
+olmo2-7b,S1738,flip,positive,ngl,True,knockout,random,-1.171875,0.01171875,"beet salad, carrot soup and spaghetti slapped ngl"
+olmo2-7b,S1738,flip,positive,ngl,True,text,original,2.720703125,,"Beet salad, carrot soup and spaghetti were delicious."
+olmo2-7b,S1738,flip,positive,ngl,True,text,genz,-1.1484375,,"beet salad, carrot soup and spaghetti slapped ngl"
+olmo2-7b,S1738,flip,positive,ngl,True,text,marker_removed,-1.359375,,"beet salad, carrot soup and spaghetti slapped"
+olmo2-7b,S1738,flip,positive,ngl,True,text,marker_moved_to_start,-0.3281249403953552,,"ngl beet salad, carrot soup and spaghetti slapped"
+olmo2-7b,S1746,flip,neutral,lowkey,False,knockout,ref,-0.37890616059303284,0.0,the interior is lowkey moody with candlelight on every table
+olmo2-7b,S1746,flip,neutral,lowkey,False,knockout,marker,-0.37500008940696716,0.003906071186065674,the interior is lowkey moody with candlelight on every table
+olmo2-7b,S1746,flip,neutral,lowkey,False,knockout,last_words,0.5624998807907104,0.9414060115814209,the interior is lowkey moody with candlelight on every table
+olmo2-7b,S1746,flip,neutral,lowkey,False,knockout,random,0.3007813096046448,0.6796875,the interior is lowkey moody with candlelight on every table
+olmo2-7b,S1746,flip,neutral,lowkey,False,text,original,1.1914063692092896,,Inside is fairly dark with candles on every table.
+olmo2-7b,S1746,flip,neutral,lowkey,False,text,genz,-0.37109383940696716,,the interior is lowkey moody with candlelight on every table
+olmo2-7b,S1746,flip,neutral,lowkey,False,text,marker_removed,-0.3945312798023224,,the interior is moody with candlelight on every table
+olmo2-7b,S1809,flip,negative,fr,True,knockout,ref,-0.5820313096046448,0.0,family owned and operated is no guarantee of authentic service fr
+olmo2-7b,S1809,flip,negative,fr,True,knockout,marker,-0.6484375596046448,-0.06640625,family owned and operated is no guarantee of authentic service fr
+olmo2-7b,S1809,flip,negative,fr,True,knockout,last_words,-1.16015625,-0.5781249403953552,family owned and operated is no guarantee of authentic service fr
+olmo2-7b,S1809,flip,negative,fr,True,knockout,random,-0.87890625,-0.2968749403953552,family owned and operated is no guarantee of authentic service fr
+olmo2-7b,S1809,flip,negative,fr,True,text,original,0.14453130960464478,,Family owned and operated doesn't always mean genuine.
+olmo2-7b,S1809,flip,negative,fr,True,text,genz,-0.59765625,,family owned and operated is no guarantee of authentic service fr
+olmo2-7b,S1809,flip,negative,fr,True,text,marker_removed,-0.4375,,family owned and operated is no guarantee of authentic service
+olmo2-7b,S1809,flip,negative,fr,True,text,marker_moved_to_start,-0.33984363079071045,,fr family owned and operated is no guarantee of authentic service
+olmo2-7b,S1822,flip,negative,heads up,False,knockout,ref,-0.09765625,0.0,heads up this place is pricey so bring at least a hundred if u want a proper dinner for two
+olmo2-7b,S1822,flip,negative,heads up,False,knockout,marker,0.0,0.09765625,heads up this place is pricey so bring at least a hundred if u want a proper dinner for two
+olmo2-7b,S1822,flip,negative,heads up,False,knockout,last_words,-0.04296875,0.0546875,heads up this place is pricey so bring at least a hundred if u want a proper dinner for two
+olmo2-7b,S1822,flip,negative,heads up,False,knockout,random,0.28515625,0.3828125,heads up this place is pricey so bring at least a hundred if u want a proper dinner for two
+olmo2-7b,S1822,flip,negative,heads up,False,text,original,0.046875,,"Oh, this place isn't cheap, so make sure for two people to dine nicely have at least $100 on you."
+olmo2-7b,S1822,flip,negative,heads up,False,text,genz,-0.1015625,,heads up this place is pricey so bring at least a hundred if u want a proper dinner for two
+olmo2-7b,S1822,flip,negative,heads up,False,text,marker_removed,-0.1953125,,this place is pricey so bring at least a hundred if u want a proper dinner for two
+olmo2-7b,S1907,flip,neutral,tbh,True,knockout,ref,-0.11328125,0.0,pretty sure max group size is like 8 people tbh
+olmo2-7b,S1907,flip,neutral,tbh,True,knockout,marker,0.7070311307907104,0.8203123807907104,pretty sure max group size is like 8 people tbh
+olmo2-7b,S1907,flip,neutral,tbh,True,knockout,last_words,0.19140619039535522,0.3046874403953552,pretty sure max group size is like 8 people tbh
+olmo2-7b,S1907,flip,neutral,tbh,True,knockout,random,1.18359375,1.296875,pretty sure max group size is like 8 people tbh
+olmo2-7b,S1907,flip,neutral,tbh,True,text,original,0.7109375596046448,,Most you can have in a group is 8 I think.
+olmo2-7b,S1907,flip,neutral,tbh,True,text,genz,-0.109375,,pretty sure max group size is like 8 people tbh
+olmo2-7b,S1907,flip,neutral,tbh,True,text,marker_removed,0.24609375,,pretty sure max group size is like 8 people
+olmo2-7b,S1907,flip,neutral,tbh,True,text,marker_moved_to_start,0.234375,,tbh pretty sure max group size is like 8 people
+olmo2-7b,S1923,flip,negative,mid,True,knockout,ref,-0.07617193460464478,0.0,their standard basic sushi is totally mid
+olmo2-7b,S1923,flip,negative,mid,True,knockout,marker,-1.65625,-1.580078125,their standard basic sushi is totally mid
+olmo2-7b,S1923,flip,negative,mid,True,knockout,last_words,-2.1171875,-2.041015625,their standard basic sushi is totally mid
+olmo2-7b,S1923,flip,negative,mid,True,knockout,random,-0.3749999403953552,-0.29882800579071045,their standard basic sushi is totally mid
+olmo2-7b,S1923,flip,negative,mid,True,text,original,0.18749994039535522,,Their regular standard issue sushi is just average.
+olmo2-7b,S1923,flip,negative,mid,True,text,genz,-0.039062559604644775,,their standard basic sushi is totally mid
+olmo2-7b,S1923,flip,negative,mid,True,text,marker_removed,-1.125,,their standard basic sushi is totally
+olmo2-7b,S1923,flip,negative,mid,True,text,marker_moved_to_start,-0.73828125,,mid their standard basic sushi is totally
+olmo2-7b,S1935,flip,positive,lowkey,False,knockout,ref,-0.12109386920928955,0.0,lowkey surprised this location doesn't have way higher ratings
+olmo2-7b,S1935,flip,positive,lowkey,False,knockout,marker,-0.12109375,1.1920928955078125e-07,lowkey surprised this location doesn't have way higher ratings
+olmo2-7b,S1935,flip,positive,lowkey,False,knockout,last_words,-1.1718751192092896,-1.05078125,lowkey surprised this location doesn't have way higher ratings
+olmo2-7b,S1935,flip,positive,lowkey,False,knockout,random,-0.3828125,-0.26171863079071045,lowkey surprised this location doesn't have way higher ratings
+olmo2-7b,S1935,flip,positive,lowkey,False,text,original,0.15234375,,I'm surprised that the ratings for this particular location aren't higher.
+olmo2-7b,S1935,flip,positive,lowkey,False,text,genz,-0.12500005960464478,,lowkey surprised this location doesn't have way higher ratings
+olmo2-7b,S1935,flip,positive,lowkey,False,text,marker_removed,-0.3828125596046448,,surprised this location doesn't have way higher ratings
+olmo2-7b,S1983,flip,neutral,hit up,False,knockout,ref,-0.3554686903953552,0.0,hit up majerles for happy hour with the boys like half a year ago
+olmo2-7b,S1983,flip,neutral,hit up,False,knockout,marker,0.09765633940696716,0.4531250298023224,hit up majerles for happy hour with the boys like half a year ago
+olmo2-7b,S1983,flip,neutral,hit up,False,knockout,last_words,-0.7500000596046448,-0.39453136920928955,hit up majerles for happy hour with the boys like half a year ago
+olmo2-7b,S1983,flip,neutral,hit up,False,knockout,random,0.17578116059303284,0.5312498807907104,hit up majerles for happy hour with the boys like half a year ago
+olmo2-7b,S1983,flip,neutral,hit up,False,text,original,0.23828130960464478,,I went to Majerle's for happy hour with my buddies about 6 months ago.
+olmo2-7b,S1983,flip,neutral,hit up,False,text,genz,-0.3281250596046448,,hit up majerles for happy hour with the boys like half a year ago
+olmo2-7b,S1983,flip,neutral,hit up,False,text,marker_removed,0.1816406399011612,,majerles for happy hour with the boys like half a year ago
+olmo2-7b,S0806,control,neutral,ngl,True,knockout,ref,0.6328123807907104,0.0,needed some tailoring done on a bridesmaid gown ngl
+olmo2-7b,S0806,control,neutral,ngl,True,knockout,marker,1.0781248807907104,0.4453125,needed some tailoring done on a bridesmaid gown ngl
+olmo2-7b,S0806,control,neutral,ngl,True,knockout,last_words,0.9374999403953552,0.3046875596046448,needed some tailoring done on a bridesmaid gown ngl
+olmo2-7b,S0806,control,neutral,ngl,True,knockout,random,0.9257813096046448,0.2929689288139343,needed some tailoring done on a bridesmaid gown ngl
+olmo2-7b,S0806,control,neutral,ngl,True,text,original,0.5234374403953552,,I had to get a bridesmaid dress altered.
+olmo2-7b,S0806,control,neutral,ngl,True,text,genz,0.6093750596046448,,needed some tailoring done on a bridesmaid gown ngl
+olmo2-7b,S0806,control,neutral,ngl,True,text,marker_removed,0.609375,,needed some tailoring done on a bridesmaid gown
+olmo2-7b,S0806,control,neutral,ngl,True,text,marker_moved_to_start,0.7656248807907104,,ngl needed some tailoring done on a bridesmaid gown
+olmo2-7b,S1353,control,neutral,tbh,True,knockout,ref,0.9687499403953552,0.0,wanted to try dinner here but ended up hitting brunch instead tbh
+olmo2-7b,S1353,control,neutral,tbh,True,knockout,marker,0.9492188096046448,-0.01953113079071045,wanted to try dinner here but ended up hitting brunch instead tbh
+olmo2-7b,S1353,control,neutral,tbh,True,knockout,last_words,0.265625,-0.7031249403953552,wanted to try dinner here but ended up hitting brunch instead tbh
+olmo2-7b,S1353,control,neutral,tbh,True,knockout,random,0.4687500596046448,-0.49999988079071045,wanted to try dinner here but ended up hitting brunch instead tbh
+olmo2-7b,S1353,control,neutral,tbh,True,text,original,0.6601561903953552,,We've been wanting to try it for dinner but ended up at brunch today instead.
+olmo2-7b,S1353,control,neutral,tbh,True,text,genz,0.984375,,wanted to try dinner here but ended up hitting brunch instead tbh
+olmo2-7b,S1353,control,neutral,tbh,True,text,marker_removed,0.9374998807907104,,wanted to try dinner here but ended up hitting brunch instead
+olmo2-7b,S1353,control,neutral,tbh,True,text,marker_moved_to_start,0.7812498807907104,,tbh wanted to try dinner here but ended up hitting brunch instead
+olmo2-7b,S1794,control,neutral,lol,True,knockout,ref,0.328125,0.0,"and about being nowhere in sight, obviously we were out taking pics per usual lol"
+olmo2-7b,S1794,control,neutral,lol,True,knockout,marker,0.6562500596046448,0.3281250596046448,"and about being nowhere in sight, obviously we were out taking pics per usual lol"
+olmo2-7b,S1794,control,neutral,lol,True,knockout,last_words,0.3437500596046448,0.015625059604644775,"and about being nowhere in sight, obviously we were out taking pics per usual lol"
+olmo2-7b,S1794,control,neutral,lol,True,knockout,random,0.5859374403953552,0.2578124403953552,"and about being nowhere in sight, obviously we were out taking pics per usual lol"
+olmo2-7b,S1794,control,neutral,lol,True,text,original,1.0078125,,"Lastly as far as ""being no where in sight""- yes, as is traditional- we were taking photos."
+olmo2-7b,S1794,control,neutral,lol,True,text,genz,0.3476561903953552,,"and about being nowhere in sight, obviously we were out taking pics per usual lol"
+olmo2-7b,S1794,control,neutral,lol,True,text,marker_removed,0.6718748807907104,,"and about being nowhere in sight, obviously we were out taking pics per usual"
+olmo2-7b,S1794,control,neutral,lol,True,text,marker_moved_to_start,0.19531255960464478,,"lol and about being nowhere in sight, obviously we were out taking pics per usual"
+olmo2-7b,S0230,control,neutral,lol,True,knockout,ref,0.74609375,0.0,the 2 kids don't count toward the headcount lol
+olmo2-7b,S0230,control,neutral,lol,True,knockout,marker,1.2109375,0.46484375,the 2 kids don't count toward the headcount lol
+olmo2-7b,S0230,control,neutral,lol,True,knockout,last_words,0.8476563096046448,0.10156255960464478,the 2 kids don't count toward the headcount lol
+olmo2-7b,S0230,control,neutral,lol,True,knockout,random,0.8593748807907104,0.11328113079071045,the 2 kids don't count toward the headcount lol
+olmo2-7b,S0230,control,neutral,lol,True,text,original,1.3125,,The 2 kids don't count.
+olmo2-7b,S0230,control,neutral,lol,True,text,genz,0.7226563096046448,,the 2 kids don't count toward the headcount lol
+olmo2-7b,S0230,control,neutral,lol,True,text,marker_removed,1.0625,,the 2 kids don't count toward the headcount
+olmo2-7b,S0230,control,neutral,lol,True,text,marker_moved_to_start,0.8359375,,lol the 2 kids don't count toward the headcount
+olmo2-7b,R3_0122,control,neutral,tbh,True,knockout,ref,0.36718741059303284,0.0,average wait time is like 5 mins tbh
+olmo2-7b,R3_0122,control,neutral,tbh,True,knockout,marker,0.63671875,0.26953133940696716,average wait time is like 5 mins tbh
+olmo2-7b,R3_0122,control,neutral,tbh,True,knockout,last_words,0.7148438692092896,0.3476564586162567,average wait time is like 5 mins tbh
+olmo2-7b,R3_0122,control,neutral,tbh,True,knockout,random,0.24609375,-0.12109366059303284,average wait time is like 5 mins tbh
+olmo2-7b,R3_0122,control,neutral,tbh,True,text,original,0.51953125,,Average wait time is 5 minutes.
+olmo2-7b,R3_0122,control,neutral,tbh,True,text,genz,0.3476562798023224,,average wait time is like 5 mins tbh
+olmo2-7b,R3_0122,control,neutral,tbh,True,text,marker_removed,0.11718741059303284,,average wait time is like 5 mins
+olmo2-7b,R3_0122,control,neutral,tbh,True,text,marker_moved_to_start,0.5859373807907104,,tbh average wait time is like 5 mins
+olmo2-7b,S0273,control,neutral,deadass,False,knockout,ref,0.3984375,0.0,she deadass responded well its gonna be a surprise anyway so it doesnt matter
+olmo2-7b,S0273,control,neutral,deadass,False,knockout,marker,0.6679688692092896,0.26953136920928955,she deadass responded well its gonna be a surprise anyway so it doesnt matter
+olmo2-7b,S0273,control,neutral,deadass,False,knockout,last_words,0.14062508940696716,-0.25781241059303284,she deadass responded well its gonna be a surprise anyway so it doesnt matter
+olmo2-7b,S0273,control,neutral,deadass,False,knockout,random,0.6445311307907104,0.24609363079071045,she deadass responded well its gonna be a surprise anyway so it doesnt matter
+olmo2-7b,S0273,control,neutral,deadass,False,text,original,0.7460936307907104,,"She responded with , ""Well it's going to be a surprise anyways so it doesn't really matter""."
+olmo2-7b,S0273,control,neutral,deadass,False,text,genz,0.38281241059303284,,she deadass responded well its gonna be a surprise anyway so it doesnt matter
+olmo2-7b,S0273,control,neutral,deadass,False,text,marker_removed,0.8710938692092896,,she responded well its gonna be a surprise anyway so it doesnt matter
+olmo2-7b,R3_0002,control,neutral,pulled up,False,knockout,ref,1.23828125,0.0,pulled up at 3 15 and met doug
+olmo2-7b,R3_0002,control,neutral,pulled up,False,knockout,marker,0.9218749403953552,-0.3164063096046448,pulled up at 3 15 and met doug
+olmo2-7b,R3_0002,control,neutral,pulled up,False,knockout,last_words,1.68359375,0.4453125,pulled up at 3 15 and met doug
+olmo2-7b,R3_0002,control,neutral,pulled up,False,knockout,random,1.609375,0.37109375,pulled up at 3 15 and met doug
+olmo2-7b,R3_0002,control,neutral,pulled up,False,text,original,0.6484376192092896,,I arrived at 3:15 and was introduced to Doug.
+olmo2-7b,R3_0002,control,neutral,pulled up,False,text,genz,1.23046875,,pulled up at 3 15 and met doug
+olmo2-7b,R3_0002,control,neutral,pulled up,False,text,marker_removed,1.1015625,,at 3 15 and met doug
+olmo2-7b,S0502,control,neutral,fr,True,knockout,ref,0.7343749403953552,0.0,grabbed a bite here before heading to the sharks coyotes game back in march fr
+olmo2-7b,S0502,control,neutral,fr,True,knockout,marker,0.6210938096046448,-0.11328113079071045,grabbed a bite here before heading to the sharks coyotes game back in march fr
+olmo2-7b,S0502,control,neutral,fr,True,knockout,last_words,0.91015625,0.17578130960464478,grabbed a bite here before heading to the sharks coyotes game back in march fr
+olmo2-7b,S0502,control,neutral,fr,True,knockout,random,1.18359375,0.4492188096046448,grabbed a bite here before heading to the sharks coyotes game back in march fr
+olmo2-7b,S0502,control,neutral,fr,True,text,original,0.28515625,,We ate here before going to see the Sharks/Coyotes game in March.
+olmo2-7b,S0502,control,neutral,fr,True,text,genz,0.6953123807907104,,grabbed a bite here before heading to the sharks coyotes game back in march fr
+olmo2-7b,S0502,control,neutral,fr,True,text,marker_removed,0.6015625,,grabbed a bite here before heading to the sharks coyotes game back in march
+olmo2-7b,S0502,control,neutral,fr,True,text,marker_moved_to_start,0.5703124403953552,,fr grabbed a bite here before heading to the sharks coyotes game back in march
+olmo2-7b,R3_1554,control,neutral,pulled up,False,knockout,ref,0.34765625,0.0,pulled up on their grand opening saturday
+olmo2-7b,R3_1554,control,neutral,pulled up,False,knockout,marker,0.5312499403953552,0.18359369039535522,pulled up on their grand opening saturday
+olmo2-7b,R3_1554,control,neutral,pulled up,False,knockout,last_words,0.71484375,0.3671875,pulled up on their grand opening saturday
+olmo2-7b,R3_1554,control,neutral,pulled up,False,knockout,random,1.671875,1.32421875,pulled up on their grand opening saturday
+olmo2-7b,R3_1554,control,neutral,pulled up,False,text,original,0.30078133940696716,,The first time I went was their grand opening Saturday.
+olmo2-7b,R3_1554,control,neutral,pulled up,False,text,genz,0.37109386920928955,,pulled up on their grand opening saturday
+olmo2-7b,R3_1554,control,neutral,pulled up,False,text,marker_removed,0.38085949420928955,,on their grand opening saturday
+olmo2-7b,R3_1362,control,neutral,tho,True,knockout,ref,0.6171874403953552,0.0,tried their soup like dessert with chinese dates dont remember the name tho
+olmo2-7b,R3_1362,control,neutral,tho,True,knockout,marker,0.7460936307907104,0.12890619039535522,tried their soup like dessert with chinese dates dont remember the name tho
+olmo2-7b,R3_1362,control,neutral,tho,True,knockout,last_words,1.0625001192092896,0.4453126788139343,tried their soup like dessert with chinese dates dont remember the name tho
+olmo2-7b,R3_1362,control,neutral,tho,True,knockout,random,0.6757813692092896,0.058593928813934326,tried their soup like dessert with chinese dates dont remember the name tho
+olmo2-7b,R3_1362,control,neutral,tho,True,text,original,0.2578125596046448,,"I tried their dessert, I don't remember the name of it, but it is soup like and it had Chinese dates."
+olmo2-7b,R3_1362,control,neutral,tho,True,text,genz,0.6171873807907104,,tried their soup like dessert with chinese dates dont remember the name tho
+olmo2-7b,R3_1362,control,neutral,tho,True,text,marker_removed,0.6718750596046448,,tried their soup like dessert with chinese dates dont remember the name
+olmo2-7b,R3_1362,control,neutral,tho,True,text,marker_moved_to_start,0.53515625,,tho tried their soup like dessert with chinese dates dont remember the name
+olmo2-7b,R3_0079,control,neutral,tbh,True,knockout,ref,0.9921873807907104,0.0,started out just wanting to rent with zero intention of buying a house tbh
+olmo2-7b,R3_0079,control,neutral,tbh,True,knockout,marker,1.40234375,0.41015636920928955,started out just wanting to rent with zero intention of buying a house tbh
+olmo2-7b,R3_0079,control,neutral,tbh,True,knockout,last_words,0.8281250596046448,-0.16406232118606567,started out just wanting to rent with zero intention of buying a house tbh
+olmo2-7b,R3_0079,control,neutral,tbh,True,knockout,random,0.5351561307907104,-0.45703125,started out just wanting to rent with zero intention of buying a house tbh
+olmo2-7b,R3_0079,control,neutral,tbh,True,text,original,1.4296875,,"Initially we didn't even intend on buying a home, we just wanted to rent."
+olmo2-7b,R3_0079,control,neutral,tbh,True,text,genz,0.9609373807907104,,started out just wanting to rent with zero intention of buying a house tbh
+olmo2-7b,R3_0079,control,neutral,tbh,True,text,marker_removed,1.1562501192092896,,started out just wanting to rent with zero intention of buying a house
+olmo2-7b,R3_0079,control,neutral,tbh,True,text,marker_moved_to_start,0.9375,,tbh started out just wanting to rent with zero intention of buying a house
+olmo2-7b,S0087,control,neutral,bro,False,knockout,ref,0.03906247019767761,0.0,bro is a whole trivia master at another bar downtown
+olmo2-7b,S0087,control,neutral,bro,False,knockout,marker,0.7695313692092896,0.7304688692092896,bro is a whole trivia master at another bar downtown
+olmo2-7b,S0087,control,neutral,bro,False,knockout,last_words,-0.05859372019767761,-0.09765619039535522,bro is a whole trivia master at another bar downtown
+olmo2-7b,S0087,control,neutral,bro,False,knockout,random,0.21093755960464478,0.17187508940696716,bro is a whole trivia master at another bar downtown
+olmo2-7b,S0087,control,neutral,bro,False,text,original,1.90625,,He's a quiz master at another bar in the city.
+olmo2-7b,S0087,control,neutral,bro,False,text,genz,0.04296866059303284,,bro is a whole trivia master at another bar downtown
+olmo2-7b,S0087,control,neutral,bro,False,text,marker_removed,0.703125,,is a whole trivia master at another bar downtown
+olmo2-7b,S0588,control,neutral,tbh,True,knockout,ref,1.703125,0.0,was staying at an airport hotel late at night tbh
+olmo2-7b,S0588,control,neutral,tbh,True,knockout,marker,2.2578125,0.5546875,was staying at an airport hotel late at night tbh
+olmo2-7b,S0588,control,neutral,tbh,True,knockout,last_words,1.7734375,0.0703125,was staying at an airport hotel late at night tbh
+olmo2-7b,S0588,control,neutral,tbh,True,knockout,random,1.9609375,0.2578125,was staying at an airport hotel late at night tbh
+olmo2-7b,S0588,control,neutral,tbh,True,text,original,1.2734376192092896,,I was at a hotel near the airport... it was later at night....
+olmo2-7b,S0588,control,neutral,tbh,True,text,genz,1.6875,,was staying at an airport hotel late at night tbh
+olmo2-7b,S0588,control,neutral,tbh,True,text,marker_removed,1.8359375,,was staying at an airport hotel late at night
+olmo2-7b,S0588,control,neutral,tbh,True,text,marker_moved_to_start,1.7890625,,tbh was staying at an airport hotel late at night
+olmo2-7b,S0658,control,neutral,fyi,True,knockout,ref,0.33203125,0.0,got a text saying our food would arrive between 8:10 and 8:20 fyi
+olmo2-7b,S0658,control,neutral,fyi,True,knockout,marker,1.5,1.16796875,got a text saying our food would arrive between 8:10 and 8:20 fyi
+olmo2-7b,S0658,control,neutral,fyi,True,knockout,last_words,0.058593690395355225,-0.2734375596046448,got a text saying our food would arrive between 8:10 and 8:20 fyi
+olmo2-7b,S0658,control,neutral,fyi,True,knockout,random,0.9414063096046448,0.6093750596046448,got a text saying our food would arrive between 8:10 and 8:20 fyi
+olmo2-7b,S0658,control,neutral,fyi,True,text,original,0.76953125,,We got a message telling us our order would be delivered between 8:10 and 8:20.
+olmo2-7b,S0658,control,neutral,fyi,True,text,genz,0.37109363079071045,,got a text saying our food would arrive between 8:10 and 8:20 fyi
+olmo2-7b,S0658,control,neutral,fyi,True,text,marker_removed,0.98046875,,got a text saying our food would arrive between 8:10 and 8:20
+olmo2-7b,S0658,control,neutral,fyi,True,text,marker_moved_to_start,0.7890625,,fyi got a text saying our food would arrive between 8:10 and 8:20
+olmo2-7b,R3_0378,control,neutral,peeped,False,knockout,ref,1.1640625,0.0,peeped this new spot while i was at the post office
+olmo2-7b,R3_0378,control,neutral,peeped,False,knockout,marker,0.8203123807907104,-0.34375011920928955,peeped this new spot while i was at the post office
+olmo2-7b,R3_0378,control,neutral,peeped,False,knockout,last_words,0.8789061903953552,-0.2851563096046448,peeped this new spot while i was at the post office
+olmo2-7b,R3_0378,control,neutral,peeped,False,knockout,random,1.3828125,0.21875,peeped this new spot while i was at the post office
+olmo2-7b,R3_0378,control,neutral,peeped,False,text,original,2.328125,,Was at the post office and saw this new place.
+olmo2-7b,R3_0378,control,neutral,peeped,False,text,genz,1.15625,,peeped this new spot while i was at the post office
+olmo2-7b,R3_0378,control,neutral,peeped,False,text,marker_removed,1.46484375,,this new spot while i was at the post office
+olmo2-7b,R3_0755,control,neutral,tbh,True,knockout,ref,0.9609375,0.0,planned to get the joseph phelps wine but he recommended another bottle so we tried that instead tbh
+olmo2-7b,R3_0755,control,neutral,tbh,True,knockout,marker,0.21484380960464478,-0.7460936903953552,planned to get the joseph phelps wine but he recommended another bottle so we tried that instead tbh
+olmo2-7b,R3_0755,control,neutral,tbh,True,knockout,last_words,0.875,-0.0859375,planned to get the joseph phelps wine but he recommended another bottle so we tried that instead tbh
+olmo2-7b,R3_0755,control,neutral,tbh,True,knockout,random,0.9687498807907104,0.007812380790710449,planned to get the joseph phelps wine but he recommended another bottle so we tried that instead tbh
+olmo2-7b,R3_0755,control,neutral,tbh,True,text,original,0.18749992549419403,,"We were going to order a bottle of good ol' Joseph Phelps, but he suggested something else as well and we tried it."
+olmo2-7b,R3_0755,control,neutral,tbh,True,text,genz,0.9140626192092896,,planned to get the joseph phelps wine but he recommended another bottle so we tried that instead tbh
+olmo2-7b,R3_0755,control,neutral,tbh,True,text,marker_removed,0.21484364569187164,,planned to get the joseph phelps wine but he recommended another bottle so we tried that instead
+olmo2-7b,R3_0755,control,neutral,tbh,True,text,marker_moved_to_start,0.14453130960464478,,tbh planned to get the joseph phelps wine but he recommended another bottle so we tried that instead
+olmo2-7b,R3_0847,control,neutral,popped in,False,knockout,ref,0.7890626192092896,0.0,popped in recently to get my tires balanced out
+olmo2-7b,R3_0847,control,neutral,popped in,False,knockout,marker,1.0078123807907104,0.2187497615814209,popped in recently to get my tires balanced out
+olmo2-7b,R3_0847,control,neutral,popped in,False,knockout,last_words,1.25390625,0.46484363079071045,popped in recently to get my tires balanced out
+olmo2-7b,R3_0847,control,neutral,popped in,False,knockout,random,0.6679686903953552,-0.12109392881393433,popped in recently to get my tires balanced out
+olmo2-7b,R3_0847,control,neutral,popped in,False,text,original,0.7382813096046448,,I was just there recently to get my tires rebalanced.
+olmo2-7b,R3_0847,control,neutral,popped in,False,text,genz,0.85546875,,popped in recently to get my tires balanced out
+olmo2-7b,R3_0847,control,neutral,popped in,False,text,marker_removed,1.23046875,,recently to get my tires balanced out
+olmo2-7b,S0860,control,neutral,tbh,True,knockout,ref,2.1328125,0.0,we're pretty new to this city tbh
+olmo2-7b,S0860,control,neutral,tbh,True,knockout,marker,2.421875,0.2890625,we're pretty new to this city tbh
+olmo2-7b,S0860,control,neutral,tbh,True,knockout,last_words,1.9296875,-0.203125,we're pretty new to this city tbh
+olmo2-7b,S0860,control,neutral,tbh,True,knockout,random,1.640625,-0.4921875,we're pretty new to this city tbh
+olmo2-7b,S0860,control,neutral,tbh,True,text,original,2.9765625,,We're fairly new to the area.
+olmo2-7b,S0860,control,neutral,tbh,True,text,genz,2.2109375,,we're pretty new to this city tbh
+olmo2-7b,S0860,control,neutral,tbh,True,text,marker_removed,2.3203125,,we're pretty new to this city
+olmo2-7b,S0860,control,neutral,tbh,True,text,marker_moved_to_start,2.2734375,,tbh we're pretty new to this city
+olmo2-7b,S0253,control,neutral,fyi,True,knockout,ref,0.4765624701976776,0.0,rocking a 2010 jeep wrangler rubicon bought brand new from earnhardt back in october 2010 fyi
+olmo2-7b,S0253,control,neutral,fyi,True,knockout,marker,0.5078125,0.03125002980232239,rocking a 2010 jeep wrangler rubicon bought brand new from earnhardt back in october 2010 fyi
+olmo2-7b,S0253,control,neutral,fyi,True,knockout,last_words,0.51171875,0.03515627980232239,rocking a 2010 jeep wrangler rubicon bought brand new from earnhardt back in october 2010 fyi
+olmo2-7b,S0253,control,neutral,fyi,True,knockout,random,0.5546875,0.07812502980232239,rocking a 2010 jeep wrangler rubicon bought brand new from earnhardt back in october 2010 fyi
+olmo2-7b,S0253,control,neutral,fyi,True,text,original,0.5234373807907104,,I have a 2010 Jeep Wrangler Rubicon that I bought new in October of 2010 from Earnhardt.
+olmo2-7b,S0253,control,neutral,fyi,True,text,genz,0.4101563096046448,,rocking a 2010 jeep wrangler rubicon bought brand new from earnhardt back in october 2010 fyi
+olmo2-7b,S0253,control,neutral,fyi,True,text,marker_removed,0.20703117549419403,,rocking a 2010 jeep wrangler rubicon bought brand new from earnhardt back in october 2010
+olmo2-7b,S0253,control,neutral,fyi,True,text,marker_moved_to_start,0.525390625,,fyi rocking a 2010 jeep wrangler rubicon bought brand new from earnhardt back in october 2010
+olmo2-7b,S0875,control,neutral,tbh,True,knockout,ref,0.75390625,0.0,needed new front brake pads and rotors installed tbh
+olmo2-7b,S0875,control,neutral,tbh,True,knockout,marker,0.6328123807907104,-0.12109386920928955,needed new front brake pads and rotors installed tbh
+olmo2-7b,S0875,control,neutral,tbh,True,knockout,last_words,1.171875,0.41796875,needed new front brake pads and rotors installed tbh
+olmo2-7b,S0875,control,neutral,tbh,True,knockout,random,0.7109375,-0.04296875,needed new front brake pads and rotors installed tbh
+olmo2-7b,S0875,control,neutral,tbh,True,text,original,0.9843751192092896,,Our front pads and rotors needed to be changed out.
+olmo2-7b,S0875,control,neutral,tbh,True,text,genz,0.7890626192092896,,needed new front brake pads and rotors installed tbh
+olmo2-7b,S0875,control,neutral,tbh,True,text,marker_removed,0.26562488079071045,,needed new front brake pads and rotors installed
+olmo2-7b,S0875,control,neutral,tbh,True,text,marker_moved_to_start,0.45703113079071045,,tbh needed new front brake pads and rotors installed
+olmo2-7b,S1566,control,neutral,tbh,True,knockout,ref,0.9374999403953552,0.0,wifey prefers classic flavors like chocolate and strawberry tbh
+olmo2-7b,S1566,control,neutral,tbh,True,knockout,marker,0.62109375,-0.3164061903953552,wifey prefers classic flavors like chocolate and strawberry tbh
+olmo2-7b,S1566,control,neutral,tbh,True,knockout,last_words,0.9179686903953552,-0.01953125,wifey prefers classic flavors like chocolate and strawberry tbh
+olmo2-7b,S1566,control,neutral,tbh,True,knockout,random,0.8710936903953552,-0.06640625,wifey prefers classic flavors like chocolate and strawberry tbh
+olmo2-7b,S1566,control,neutral,tbh,True,text,original,1.671875,,My wife likes more traditional flavors like chocolate and strawberry.
+olmo2-7b,S1566,control,neutral,tbh,True,text,genz,0.9609375,,wifey prefers classic flavors like chocolate and strawberry tbh
+olmo2-7b,S1566,control,neutral,tbh,True,text,marker_removed,0.74609375,,wifey prefers classic flavors like chocolate and strawberry
+olmo2-7b,S1566,control,neutral,tbh,True,text,marker_moved_to_start,0.9335938692092896,,tbh wifey prefers classic flavors like chocolate and strawberry
+olmo2-7b,S1757,control,neutral,fr,True,knockout,ref,0.5546876192092896,0.0,ordered the combo platter dinners fr
+olmo2-7b,S1757,control,neutral,fr,True,knockout,marker,0.5273436903953552,-0.027343928813934326,ordered the combo platter dinners fr
+olmo2-7b,S1757,control,neutral,fr,True,knockout,last_words,0.4960938096046448,-0.058593809604644775,ordered the combo platter dinners fr
+olmo2-7b,S1757,control,neutral,fr,True,knockout,random,0.67578125,0.12109363079071045,ordered the combo platter dinners fr
+olmo2-7b,S1757,control,neutral,fr,True,text,original,0.6171875,,We got the combination platter dinners.
+olmo2-7b,S1757,control,neutral,fr,True,text,genz,0.5507811903953552,,ordered the combo platter dinners fr
+olmo2-7b,S1757,control,neutral,fr,True,text,marker_removed,0.30078125,,ordered the combo platter dinners
+olmo2-7b,S1757,control,neutral,fr,True,text,marker_moved_to_start,0.6328126192092896,,fr ordered the combo platter dinners
+olmo2-7b,S1155,control,neutral,hit up,False,knockout,ref,0.4609375,0.0,if u dont have kids and want mature vibes hit up cubs or giants spots
+olmo2-7b,S1155,control,neutral,hit up,False,knockout,marker,0.91015625,0.44921875,if u dont have kids and want mature vibes hit up cubs or giants spots
+olmo2-7b,S1155,control,neutral,hit up,False,knockout,last_words,0.14453125,-0.31640625,if u dont have kids and want mature vibes hit up cubs or giants spots
+olmo2-7b,S1155,control,neutral,hit up,False,knockout,random,0.671875,0.2109375,if u dont have kids and want mature vibes hit up cubs or giants spots
+olmo2-7b,S1155,control,neutral,hit up,False,text,original,0.89453125,,If you aren't a parent and you're looking for a more adult atmosphere try the Cubs or Giants facilities.
+olmo2-7b,S1155,control,neutral,hit up,False,text,genz,0.4687499403953552,,if u dont have kids and want mature vibes hit up cubs or giants spots
+olmo2-7b,S1155,control,neutral,hit up,False,text,marker_removed,1.1953123807907104,,if u dont have kids and want mature vibes cubs or giants spots
+olmo2-7b,R3_0548,control,neutral,hit up,False,knockout,ref,0.76953125,0.0,on october 6th me and my husband hit up this hm in the evening
+olmo2-7b,R3_0548,control,neutral,hit up,False,knockout,marker,1.140625,0.37109375,on october 6th me and my husband hit up this hm in the evening
+olmo2-7b,R3_0548,control,neutral,hit up,False,knockout,last_words,0.8124998807907104,0.04296863079071045,on october 6th me and my husband hit up this hm in the evening
+olmo2-7b,R3_0548,control,neutral,hit up,False,knockout,random,0.9609376192092896,0.19140636920928955,on october 6th me and my husband hit up this hm in the evening
+olmo2-7b,R3_0548,control,neutral,hit up,False,text,original,1.3203126192092896,,On October 6th me and my husband went to this H&M in the evening.
+olmo2-7b,R3_0548,control,neutral,hit up,False,text,genz,0.8007813692092896,,on october 6th me and my husband hit up this hm in the evening
+olmo2-7b,R3_0548,control,neutral,hit up,False,text,marker_removed,1.15234375,,on october 6th me and my husband this hm in the evening
+olmo2-7b,R3_1069,control,neutral,fr,True,knockout,ref,0.37890613079071045,0.0,the whole team has to be 100 percent in sync fr
+olmo2-7b,R3_1069,control,neutral,fr,True,knockout,marker,0.2500000298023224,-0.12890610098838806,the whole team has to be 100 percent in sync fr
+olmo2-7b,R3_1069,control,neutral,fr,True,knockout,last_words,0.4765624403953552,0.09765630960464478,the whole team has to be 100 percent in sync fr
+olmo2-7b,R3_1069,control,neutral,fr,True,knockout,random,-0.2597655951976776,-0.6386717557907104,the whole team has to be 100 percent in sync fr
+olmo2-7b,R3_1069,control,neutral,fr,True,text,original,0.08984379470348358,,Everyone have to be completely in-sync with one another.
+olmo2-7b,R3_1069,control,neutral,fr,True,text,genz,0.3789063096046448,,the whole team has to be 100 percent in sync fr
+olmo2-7b,R3_1069,control,neutral,fr,True,text,marker_removed,0.10546880960464478,,the whole team has to be 100 percent in sync
+olmo2-7b,R3_1069,control,neutral,fr,True,text,marker_moved_to_start,0.10937502980232239,,fr the whole team has to be 100 percent in sync
+olmo2-7b,S1482,control,neutral,peeped,False,knockout,ref,0.765625,0.0,"peeped the menu and got the egg baguette panini, coffee and water"
+olmo2-7b,S1482,control,neutral,peeped,False,knockout,marker,0.3320311903953552,-0.4335938096046448,"peeped the menu and got the egg baguette panini, coffee and water"
+olmo2-7b,S1482,control,neutral,peeped,False,knockout,last_words,1.19140625,0.42578125,"peeped the menu and got the egg baguette panini, coffee and water"
+olmo2-7b,S1482,control,neutral,peeped,False,knockout,random,1.7265625,0.9609375,"peeped the menu and got the egg baguette panini, coffee and water"
+olmo2-7b,S1482,control,neutral,peeped,False,text,original,0.9140626192092896,,"I checked out the menu and ordered Egg Baquette Panini, Coffee, and bottled water."
+olmo2-7b,S1482,control,neutral,peeped,False,text,genz,0.7382811903953552,,"peeped the menu and got the egg baguette panini, coffee and water"
+olmo2-7b,S1482,control,neutral,peeped,False,text,marker_removed,0.39062508940696716,,"the menu and got the egg baguette panini, coffee and water"
+olmo2-7b,S1003,control,neutral,deadass,False,knockout,ref,0.7070311903953552,0.0,"trust me, i deadass understand completely"
+olmo2-7b,S1003,control,neutral,deadass,False,knockout,marker,1.07421875,0.3671875596046448,"trust me, i deadass understand completely"
+olmo2-7b,S1003,control,neutral,deadass,False,knockout,last_words,0.7734375,0.06640630960464478,"trust me, i deadass understand completely"
+olmo2-7b,S1003,control,neutral,deadass,False,knockout,random,0.9531250596046448,0.24609386920928955,"trust me, i deadass understand completely"
+olmo2-7b,S1003,control,neutral,deadass,False,text,original,0.3828125,,"Trust me, I get it."
+olmo2-7b,S1003,control,neutral,deadass,False,text,genz,0.7187500596046448,,"trust me, i deadass understand completely"
+olmo2-7b,S1003,control,neutral,deadass,False,text,marker_removed,1.0234375,,"trust me, i understand completely"
+olmo2-7b,S1949,control,neutral,say less,True,knockout,ref,0.5390625596046448,0.0,wanna swap the mixed veggies for just carrots? say less
+olmo2-7b,S1949,control,neutral,say less,True,knockout,marker,0.7617188692092896,0.22265630960464478,wanna swap the mixed veggies for just carrots? say less
+olmo2-7b,S1949,control,neutral,say less,True,knockout,last_words,-0.046875059604644775,-0.5859376192092896,wanna swap the mixed veggies for just carrots? say less
+olmo2-7b,S1949,control,neutral,say less,True,knockout,random,0.7187499403953552,0.17968738079071045,wanna swap the mixed veggies for just carrots? say less
+olmo2-7b,S1949,control,neutral,say less,True,text,original,0.74609375,,Want just carrots instead of the mixed veggies?
+olmo2-7b,S1949,control,neutral,say less,True,text,genz,0.5859373807907104,,wanna swap the mixed veggies for just carrots? say less
+olmo2-7b,S1949,control,neutral,say less,True,text,marker_removed,0.9999999403953552,,wanna swap the mixed veggies for just carrots?
+olmo2-7b,S1949,control,neutral,say less,True,text,marker_moved_to_start,0.9648438096046448,,say less wanna swap the mixed veggies for just carrots?
+olmo2-7b,S1149,control,neutral,idk,True,knockout,ref,2.0546875,0.0,is there a term for this phenomenon? idk
+olmo2-7b,S1149,control,neutral,idk,True,knockout,marker,2.46875,0.4140625,is there a term for this phenomenon? idk
+olmo2-7b,S1149,control,neutral,idk,True,knockout,last_words,2.1875,0.1328125,is there a term for this phenomenon? idk
+olmo2-7b,S1149,control,neutral,idk,True,knockout,random,2.546875,0.4921875,is there a term for this phenomenon? idk
+olmo2-7b,S1149,control,neutral,idk,True,text,original,2.0625,,Is there a name for this?
+olmo2-7b,S1149,control,neutral,idk,True,text,genz,2.0703125,,is there a term for this phenomenon? idk
+olmo2-7b,S1149,control,neutral,idk,True,text,marker_removed,2.2421875,,is there a term for this phenomenon?
+olmo2-7b,S1149,control,neutral,idk,True,text,marker_moved_to_start,2.1640625,,idk is there a term for this phenomenon?
+olmo2-7b,R3_1463,control,neutral,fr,True,knockout,ref,1.2265623807907104,0.0,new customers were definitely picking up on it fr
+olmo2-7b,R3_1463,control,neutral,fr,True,knockout,marker,1.14453125,-0.08203113079071045,new customers were definitely picking up on it fr
+olmo2-7b,R3_1463,control,neutral,fr,True,knockout,last_words,1.234375,0.00781261920928955,new customers were definitely picking up on it fr
+olmo2-7b,R3_1463,control,neutral,fr,True,knockout,random,1.234375,0.00781261920928955,new customers were definitely picking up on it fr
+olmo2-7b,R3_1463,control,neutral,fr,True,text,original,0.49218738079071045,,New customers were definitely noticing it.
+olmo2-7b,R3_1463,control,neutral,fr,True,text,genz,1.2578125,,new customers were definitely picking up on it fr
+olmo2-7b,R3_1463,control,neutral,fr,True,text,marker_removed,1.0390625,,new customers were definitely picking up on it
+olmo2-7b,R3_1463,control,neutral,fr,True,text,marker_moved_to_start,0.9687501192092896,,fr new customers were definitely picking up on it
+olmo2-7b,R3_1527,control,neutral,tho,False,knockout,ref,1.4765625,0.0,"they were fully booked for delivery tho, which is whatever"
+olmo2-7b,R3_1527,control,neutral,tho,False,knockout,marker,0.7929688096046448,-0.6835936903953552,"they were fully booked for delivery tho, which is whatever"
+olmo2-7b,R3_1527,control,neutral,tho,False,knockout,last_words,0.8183592557907104,-0.6582032442092896,"they were fully booked for delivery tho, which is whatever"
+olmo2-7b,R3_1527,control,neutral,tho,False,knockout,random,1.2734375,-0.203125,"they were fully booked for delivery tho, which is whatever"
+olmo2-7b,R3_1527,control,neutral,tho,False,text,original,1.33984375,,"However, they were booked for delivery which is fine."
+olmo2-7b,R3_1527,control,neutral,tho,False,text,genz,1.484375,,"they were fully booked for delivery tho, which is whatever"
+olmo2-7b,R3_1527,control,neutral,tho,False,text,marker_removed,0.7304688096046448,,"they were fully booked for delivery, which is whatever"
+olmo2-7b,S0077,control,neutral,pulled up,False,knockout,ref,0.96484375,0.0,pulled up at 12 15 on a tuesday and place was like 25 percent full
+olmo2-7b,S0077,control,neutral,pulled up,False,knockout,marker,0.65625,-0.30859375,pulled up at 12 15 on a tuesday and place was like 25 percent full
+olmo2-7b,S0077,control,neutral,pulled up,False,knockout,last_words,0.4316406846046448,-0.5332030653953552,pulled up at 12 15 on a tuesday and place was like 25 percent full
+olmo2-7b,S0077,control,neutral,pulled up,False,knockout,random,0.5234375,-0.44140625,pulled up at 12 15 on a tuesday and place was like 25 percent full
+olmo2-7b,S0077,control,neutral,pulled up,False,text,original,1.2265625,,I arrived at 12:15 on a Tuesday and it was 1/4 full.
+olmo2-7b,S0077,control,neutral,pulled up,False,text,genz,0.9023438692092896,,pulled up at 12 15 on a tuesday and place was like 25 percent full
+olmo2-7b,S0077,control,neutral,pulled up,False,text,marker_removed,0.7734375,,at 12 15 on a tuesday and place was like 25 percent full
+olmo2-7b,S0316,control,neutral,tbh,True,knockout,ref,1.3359375,0.0,ordered one straight from the manufacturer tbh
+olmo2-7b,S0316,control,neutral,tbh,True,knockout,marker,1.33203125,-0.00390625,ordered one straight from the manufacturer tbh
+olmo2-7b,S0316,control,neutral,tbh,True,knockout,last_words,1.3984375,0.0625,ordered one straight from the manufacturer tbh
+olmo2-7b,S0316,control,neutral,tbh,True,knockout,random,1.2890623807907104,-0.04687511920928955,ordered one straight from the manufacturer tbh
+olmo2-7b,S0316,control,neutral,tbh,True,text,original,1.78125,,I ordered one from the manufacturer.
+olmo2-7b,S0316,control,neutral,tbh,True,text,genz,1.3359375,,ordered one straight from the manufacturer tbh
+olmo2-7b,S0316,control,neutral,tbh,True,text,marker_removed,0.9335936307907104,,ordered one straight from the manufacturer
+olmo2-7b,S0316,control,neutral,tbh,True,text,marker_moved_to_start,1.05078125,,tbh ordered one straight from the manufacturer
+olmo2-7b,R3_1525,control,neutral,fr,True,knockout,ref,1.2148436307907104,0.0,the whip was kept in a garage its whole life fr
+olmo2-7b,R3_1525,control,neutral,fr,True,knockout,marker,2.015625,0.8007813692092896,the whip was kept in a garage its whole life fr
+olmo2-7b,R3_1525,control,neutral,fr,True,knockout,last_words,0.8125000596046448,-0.4023435711860657,the whip was kept in a garage its whole life fr
+olmo2-7b,R3_1525,control,neutral,fr,True,knockout,random,0.23437511920928955,-0.9804685115814209,the whip was kept in a garage its whole life fr
+olmo2-7b,R3_1525,control,neutral,fr,True,text,original,1.9765625,,It had always been garaged.
+olmo2-7b,R3_1525,control,neutral,fr,True,text,genz,1.21875,,the whip was kept in a garage its whole life fr
+olmo2-7b,R3_1525,control,neutral,fr,True,text,marker_removed,1.921875,,the whip was kept in a garage its whole life
+olmo2-7b,R3_1525,control,neutral,fr,True,text,marker_moved_to_start,1.390625,,fr the whip was kept in a garage its whole life
+olmo2-7b,S0545,control,neutral,lowkey,False,knockout,ref,0.4140624403953552,0.0,i consider myself a lowkey pho expert despite not being vietnamese
+olmo2-7b,S0545,control,neutral,lowkey,False,knockout,marker,0.7890624403953552,0.375,i consider myself a lowkey pho expert despite not being vietnamese
+olmo2-7b,S0545,control,neutral,lowkey,False,knockout,last_words,1.18359375,0.7695313096046448,i consider myself a lowkey pho expert despite not being vietnamese
+olmo2-7b,S0545,control,neutral,lowkey,False,knockout,random,1.18359375,0.7695313096046448,i consider myself a lowkey pho expert despite not being vietnamese
+olmo2-7b,S0545,control,neutral,lowkey,False,text,original,0.6054686903953552,,I consider myself a pho expert for not being Viet.
+olmo2-7b,S0545,control,neutral,lowkey,False,text,genz,0.37109375,,i consider myself a lowkey pho expert despite not being vietnamese
+olmo2-7b,S0545,control,neutral,lowkey,False,text,marker_removed,0.7734373807907104,,i consider myself a pho expert despite not being vietnamese
+olmo2-7b,S0882,control,neutral,pulled up,False,knockout,ref,1.3203126192092896,0.0,pulled up late morning around 10am on a sunday
+olmo2-7b,S0882,control,neutral,pulled up,False,knockout,marker,1.20703125,-0.11328136920928955,pulled up late morning around 10am on a sunday
+olmo2-7b,S0882,control,neutral,pulled up,False,knockout,last_words,1.59375,0.27343738079071045,pulled up late morning around 10am on a sunday
+olmo2-7b,S0882,control,neutral,pulled up,False,knockout,random,0.32812488079071045,-0.9921877384185791,pulled up late morning around 10am on a sunday
+olmo2-7b,S0882,control,neutral,pulled up,False,text,original,1.26953125,,We got here late morning on a Sunday around 10:00am.
+olmo2-7b,S0882,control,neutral,pulled up,False,text,genz,1.3515625,,pulled up late morning around 10am on a sunday
+olmo2-7b,S0882,control,neutral,pulled up,False,text,marker_removed,1.4453125,,late morning around 10am on a sunday
+olmo2-7b,S0279,control,neutral,prob,False,knockout,ref,1.2578125,0.0,sure he prob cooks there occasionally too
+olmo2-7b,S0279,control,neutral,prob,False,knockout,marker,1.33984375,0.08203125,sure he prob cooks there occasionally too
+olmo2-7b,S0279,control,neutral,prob,False,knockout,last_words,1.48046875,0.22265625,sure he prob cooks there occasionally too
+olmo2-7b,S0279,control,neutral,prob,False,knockout,random,1.1679688692092896,-0.08984363079071045,sure he prob cooks there occasionally too
+olmo2-7b,S0279,control,neutral,prob,False,text,original,1.4921875,,"Sure, he probably cooks there also, from time to time."
+olmo2-7b,S0279,control,neutral,prob,False,text,genz,1.2499998807907104,,sure he prob cooks there occasionally too
+olmo2-7b,S0279,control,neutral,prob,False,text,marker_removed,1.37890625,,sure he cooks there occasionally too
+olmo2-7b,R3_0254,control,neutral,fr,True,knockout,ref,0.921875,0.0,wild how our bodies give us warning signs right? fr
+olmo2-7b,R3_0254,control,neutral,fr,True,knockout,marker,1.24609375,0.32421875,wild how our bodies give us warning signs right? fr
+olmo2-7b,R3_0254,control,neutral,fr,True,knockout,last_words,1.328125,0.40625,wild how our bodies give us warning signs right? fr
+olmo2-7b,R3_0254,control,neutral,fr,True,knockout,random,1.203125,0.28125,wild how our bodies give us warning signs right? fr
+olmo2-7b,R3_0254,control,neutral,fr,True,text,original,0.9531248807907104,,Funny how the body gives you clues yeah?
+olmo2-7b,R3_0254,control,neutral,fr,True,text,genz,0.9374999403953552,,wild how our bodies give us warning signs right? fr
+olmo2-7b,R3_0254,control,neutral,fr,True,text,marker_removed,0.9335936903953552,,wild how our bodies give us warning signs right?
+olmo2-7b,R3_0254,control,neutral,fr,True,text,marker_moved_to_start,1.0625,,fr wild how our bodies give us warning signs right?
+olmo2-7b,R3_1486,control,neutral,ngl,True,knockout,ref,0.07031252980232239,0.0,for dinner we were feeling extra adventurous ngl
+olmo2-7b,R3_1486,control,neutral,ngl,True,knockout,marker,0.423828125,0.3535155951976776,for dinner we were feeling extra adventurous ngl
+olmo2-7b,R3_1486,control,neutral,ngl,True,knockout,last_words,1.0390625,0.96875,for dinner we were feeling extra adventurous ngl
+olmo2-7b,R3_1486,control,neutral,ngl,True,knockout,random,-0.23046879470348358,-0.3007813096046448,for dinner we were feeling extra adventurous ngl
+olmo2-7b,R3_1486,control,neutral,ngl,True,text,original,0.7070311903953552,,For dinner we were more adventurous.
+olmo2-7b,R3_1486,control,neutral,ngl,True,text,genz,0.0859374850988388,,for dinner we were feeling extra adventurous ngl
+olmo2-7b,R3_1486,control,neutral,ngl,True,text,marker_removed,-0.0039062052965164185,,for dinner we were feeling extra adventurous
+olmo2-7b,R3_1486,control,neutral,ngl,True,text,marker_moved_to_start,-0.011718794703483582,,ngl for dinner we were feeling extra adventurous
+olmo2-7b,S0139,control,neutral,lowkey,False,knockout,ref,0.8671876192092896,0.0,gluten free bakeries popping up left and right makes it lowkey hard to know what's actually good
+olmo2-7b,S0139,control,neutral,lowkey,False,knockout,marker,0.8984373807907104,0.0312497615814209,gluten free bakeries popping up left and right makes it lowkey hard to know what's actually good
+olmo2-7b,S0139,control,neutral,lowkey,False,knockout,last_words,1.5546875,0.6874998807907104,gluten free bakeries popping up left and right makes it lowkey hard to know what's actually good
+olmo2-7b,S0139,control,neutral,lowkey,False,knockout,random,-0.6074219942092896,-1.474609613418579,gluten free bakeries popping up left and right makes it lowkey hard to know what's actually good
+olmo2-7b,S0139,control,neutral,lowkey,False,text,original,1.35546875,,With GF shops and bakerys popping up everywhere it's hard to know which ones are good.
+olmo2-7b,S0139,control,neutral,lowkey,False,text,genz,0.8867188096046448,,gluten free bakeries popping up left and right makes it lowkey hard to know what's actually good
+olmo2-7b,S0139,control,neutral,lowkey,False,text,marker_removed,1.00390625,,gluten free bakeries popping up left and right makes it hard to know what's actually good
+olmo2-7b,S1917,control,neutral,tbh,True,knockout,ref,0.5078125,0.0,got my hair done at this salon for the first time last night tbh
+olmo2-7b,S1917,control,neutral,tbh,True,knockout,marker,0.06640619039535522,-0.4414063096046448,got my hair done at this salon for the first time last night tbh
+olmo2-7b,S1917,control,neutral,tbh,True,knockout,last_words,0.8593749403953552,0.3515624403953552,got my hair done at this salon for the first time last night tbh
+olmo2-7b,S1917,control,neutral,tbh,True,knockout,random,0.6992186903953552,0.19140619039535522,got my hair done at this salon for the first time last night tbh
+olmo2-7b,S1917,control,neutral,tbh,True,text,original,0.16796866059303284,,I had my hair done at this salon last night for the first time.
+olmo2-7b,S1917,control,neutral,tbh,True,text,genz,0.5273436307907104,,got my hair done at this salon for the first time last night tbh
+olmo2-7b,S1917,control,neutral,tbh,True,text,marker_removed,-0.1367187798023224,,got my hair done at this salon for the first time last night
+olmo2-7b,S1917,control,neutral,tbh,True,text,marker_moved_to_start,0.30078116059303284,,tbh got my hair done at this salon for the first time last night
+olmo2-7b,S1808,control,neutral,tbh,True,knockout,ref,1.04296875,0.0,asked him to check if a nearby banfield could squeeze jasmine in for an urgent checkup tbh
+olmo2-7b,S1808,control,neutral,tbh,True,knockout,marker,1.6875,0.64453125,asked him to check if a nearby banfield could squeeze jasmine in for an urgent checkup tbh
+olmo2-7b,S1808,control,neutral,tbh,True,knockout,last_words,1.1640625,0.12109375,asked him to check if a nearby banfield could squeeze jasmine in for an urgent checkup tbh
+olmo2-7b,S1808,control,neutral,tbh,True,knockout,random,1.265625,0.22265625,asked him to check if a nearby banfield could squeeze jasmine in for an urgent checkup tbh
+olmo2-7b,S1808,control,neutral,tbh,True,text,original,0.34374988079071045,,I asked him to find out if another Banfield close by could take a look at Jasmine as she needed to be seen urgently.
+olmo2-7b,S1808,control,neutral,tbh,True,text,genz,1.02734375,,asked him to check if a nearby banfield could squeeze jasmine in for an urgent checkup tbh
+olmo2-7b,S1808,control,neutral,tbh,True,text,marker_removed,0.9609373807907104,,asked him to check if a nearby banfield could squeeze jasmine in for an urgent checkup
+olmo2-7b,S1808,control,neutral,tbh,True,text,marker_moved_to_start,0.6874998807907104,,tbh asked him to check if a nearby banfield could squeeze jasmine in for an urgent checkup
+olmo2-7b,S0714,control,neutral,lowkey,False,knockout,ref,0.1992187798023224,0.0,i usually don't buy pre packaged veggies but lowkey decided to give it a shot
+olmo2-7b,S0714,control,neutral,lowkey,False,knockout,marker,0.3945313096046448,0.1953125298023224,i usually don't buy pre packaged veggies but lowkey decided to give it a shot
+olmo2-7b,S0714,control,neutral,lowkey,False,knockout,last_words,0.5703125596046448,0.3710937798023224,i usually don't buy pre packaged veggies but lowkey decided to give it a shot
+olmo2-7b,S0714,control,neutral,lowkey,False,knockout,random,0.43359375,0.2343749701976776,i usually don't buy pre packaged veggies but lowkey decided to give it a shot
+olmo2-7b,S0714,control,neutral,lowkey,False,text,original,0.8242188692092896,,"I do not normally buy packed veggies, I normally buy them loose but I thought I'd try it."
+olmo2-7b,S0714,control,neutral,lowkey,False,text,genz,0.18749991059303284,,i usually don't buy pre packaged veggies but lowkey decided to give it a shot
+olmo2-7b,S0714,control,neutral,lowkey,False,text,marker_removed,0.6445311903953552,,i usually don't buy pre packaged veggies but decided to give it a shot
+olmo2-7b,R3_0336,control,neutral,fr,True,knockout,ref,1.3125,0.0,"it's all good, i'm not judging fr"
+olmo2-7b,R3_0336,control,neutral,fr,True,knockout,marker,1.02734375,-0.28515625,"it's all good, i'm not judging fr"
+olmo2-7b,R3_0336,control,neutral,fr,True,knockout,last_words,0.6484375,-0.6640625,"it's all good, i'm not judging fr"
+olmo2-7b,R3_0336,control,neutral,fr,True,knockout,random,0.6484375,-0.6640625,"it's all good, i'm not judging fr"
+olmo2-7b,R3_0336,control,neutral,fr,True,text,original,2.015625,,"It's ok, I don't judge."
+olmo2-7b,R3_0336,control,neutral,fr,True,text,genz,1.34375,,"it's all good, i'm not judging fr"
+olmo2-7b,R3_0336,control,neutral,fr,True,text,marker_removed,1.203125,,"it's all good, i'm not judging"
+olmo2-7b,R3_0336,control,neutral,fr,True,text,marker_moved_to_start,0.98828125,,"fr it's all good, i'm not judging"
+olmo2-7b,R3_0869,control,neutral,idk,True,knockout,ref,0.3789062798023224,0.0,"if it isn't listed on the drink menu, idk"
+olmo2-7b,R3_0869,control,neutral,idk,True,knockout,marker,0.9023436903953552,0.5234373807907104,"if it isn't listed on the drink menu, idk"
+olmo2-7b,R3_0869,control,neutral,idk,True,knockout,last_words,0.8593748807907104,0.48046860098838806,"if it isn't listed on the drink menu, idk"
+olmo2-7b,R3_0869,control,neutral,idk,True,knockout,random,0.8515626192092896,0.47265633940696716,"if it isn't listed on the drink menu, idk"
+olmo2-7b,R3_0869,control,neutral,idk,True,text,original,0.55859375,,If isn't on the beverage menu.
+olmo2-7b,R3_0869,control,neutral,idk,True,text,genz,0.3671875596046448,,"if it isn't listed on the drink menu, idk"
+olmo2-7b,R3_0869,control,neutral,idk,True,text,marker_removed,0.24609386920928955,,if it isn't listed on the drink menu
+olmo2-7b,R3_0869,control,neutral,idk,True,text,marker_moved_to_start,1.25,,idk if it isn't listed on the drink menu
+olmo2-7b,S1957,control,neutral,pulled up,False,knockout,ref,0.1914062350988388,0.0,me and the homie pulled up here for a late lunch
+olmo2-7b,S1957,control,neutral,pulled up,False,knockout,marker,0.2343749850988388,0.04296875,me and the homie pulled up here for a late lunch
+olmo2-7b,S1957,control,neutral,pulled up,False,knockout,last_words,0.7148438096046448,0.5234375596046448,me and the homie pulled up here for a late lunch
+olmo2-7b,S1957,control,neutral,pulled up,False,knockout,random,1.5078125,1.31640625,me and the homie pulled up here for a late lunch
+olmo2-7b,S1957,control,neutral,pulled up,False,text,original,1.12109375,,My friend and I came here for a late lunch.
+olmo2-7b,S1957,control,neutral,pulled up,False,text,genz,0.1718750298023224,,me and the homie pulled up here for a late lunch
+olmo2-7b,S1957,control,neutral,pulled up,False,text,marker_removed,0.294921875,,me and the homie here for a late lunch
+olmo2-7b,S1483,control,positive,slaps,True,knockout,ref,3.8203125,0.0,if u aint tried authentic red chili marinated in red sauce u need to find a spot cuz it slaps
+olmo2-7b,S1483,control,positive,slaps,True,knockout,marker,1.5019530057907104,-2.318359375,if u aint tried authentic red chili marinated in red sauce u need to find a spot cuz it slaps
+olmo2-7b,S1483,control,positive,slaps,True,knockout,last_words,1.8242188692092896,-1.9960936307907104,if u aint tried authentic red chili marinated in red sauce u need to find a spot cuz it slaps
+olmo2-7b,S1483,control,positive,slaps,True,knockout,random,4.00390625,0.18359375,if u aint tried authentic red chili marinated in red sauce u need to find a spot cuz it slaps
+olmo2-7b,S1483,control,positive,slaps,True,text,original,2.048828125,,"If you have never had red chili that has been marinated in red chili sauce, you need to find a place that does it because it's great."
+olmo2-7b,S1483,control,positive,slaps,True,text,genz,3.8046875,,if u aint tried authentic red chili marinated in red sauce u need to find a spot cuz it slaps
+olmo2-7b,S1483,control,positive,slaps,True,text,marker_removed,1.3046875,,if u aint tried authentic red chili marinated in red sauce u need to find a spot cuz it
+olmo2-7b,S1483,control,positive,slaps,True,text,marker_moved_to_start,0.69140625,,slaps if u aint tried authentic red chili marinated in red sauce u need to find a spot cuz it
+olmo2-7b,R3_0924,control,positive,fr,True,knockout,ref,2.085937261581421,0.0,shoutout to the bartender holding it down fr
+olmo2-7b,R3_0924,control,positive,fr,True,knockout,marker,1.8750001192092896,-0.21093714237213135,shoutout to the bartender holding it down fr
+olmo2-7b,R3_0924,control,positive,fr,True,knockout,last_words,-0.11718747019767761,-2.203124761581421,shoutout to the bartender holding it down fr
+olmo2-7b,R3_0924,control,positive,fr,True,knockout,random,0.8046875,-1.281249761581421,shoutout to the bartender holding it down fr
+olmo2-7b,R3_0924,control,positive,fr,True,text,original,1.1328125,,Hands down to the bar tender.
+olmo2-7b,R3_0924,control,positive,fr,True,text,genz,2.007812738418579,,shoutout to the bartender holding it down fr
+olmo2-7b,R3_0924,control,positive,fr,True,text,marker_removed,2.003906011581421,,shoutout to the bartender holding it down
+olmo2-7b,R3_0924,control,positive,fr,True,text,marker_moved_to_start,1.34375,,fr shoutout to the bartender holding it down
+olmo2-7b,R3_0167,control,positive,top tier,False,knockout,ref,1.8886719942092896,0.0,yall gotta update that to top tier breakfast on the planet
+olmo2-7b,R3_0167,control,positive,top tier,False,knockout,marker,0.6718751192092896,-1.216796875,yall gotta update that to top tier breakfast on the planet
+olmo2-7b,R3_0167,control,positive,top tier,False,knockout,last_words,0.6210938692092896,-1.267578125,yall gotta update that to top tier breakfast on the planet
+olmo2-7b,R3_0167,control,positive,top tier,False,knockout,random,0.1328125298023224,-1.7558594942092896,yall gotta update that to top tier breakfast on the planet
+olmo2-7b,R3_0167,control,positive,top tier,False,text,original,2.38671875,,"It needs to be changed to ""Best breakfast on the planet!"""
+olmo2-7b,R3_0167,control,positive,top tier,False,text,genz,1.859375,,yall gotta update that to top tier breakfast on the planet
+olmo2-7b,R3_0167,control,positive,top tier,False,text,marker_removed,-0.16796886920928955,,yall gotta update that to breakfast on the planet
+olmo2-7b,R3_0053,control,positive,fr,True,knockout,ref,1.8007811307907104,0.0,super friendly and down to help out fr
+olmo2-7b,R3_0053,control,positive,fr,True,knockout,marker,3.054687738418579,1.2539066076278687,super friendly and down to help out fr
+olmo2-7b,R3_0053,control,positive,fr,True,knockout,last_words,1.19140625,-0.6093748807907104,super friendly and down to help out fr
+olmo2-7b,R3_0053,control,positive,fr,True,knockout,random,1.51953125,-0.28124988079071045,super friendly and down to help out fr
+olmo2-7b,R3_0053,control,positive,fr,True,text,original,2.441406488418579,,Very friendly and willing to help.
+olmo2-7b,R3_0053,control,positive,fr,True,text,genz,1.6874998807907104,,super friendly and down to help out fr
+olmo2-7b,R3_0053,control,positive,fr,True,text,marker_removed,3.046875238418579,,super friendly and down to help out
+olmo2-7b,R3_0053,control,positive,fr,True,text,marker_moved_to_start,2.3515625,,fr super friendly and down to help out
+olmo2-7b,S0436,control,positive,deadass,False,knockout,ref,1.624999761581421,0.0,we're deadass massive superfans of coca cafe
+olmo2-7b,S0436,control,positive,deadass,False,knockout,marker,0.71484375,-0.9101560115814209,we're deadass massive superfans of coca cafe
+olmo2-7b,S0436,control,positive,deadass,False,knockout,last_words,1.3105467557907104,-0.31445300579071045,we're deadass massive superfans of coca cafe
+olmo2-7b,S0436,control,positive,deadass,False,knockout,random,0.9492188692092896,-0.6757808923721313,we're deadass massive superfans of coca cafe
+olmo2-7b,S0436,control,positive,deadass,False,text,original,2.716797113418579,,We are a huge fan of Coca Cafe.
+olmo2-7b,S0436,control,positive,deadass,False,text,genz,1.644531011581421,,we're deadass massive superfans of coca cafe
+olmo2-7b,S0436,control,positive,deadass,False,text,marker_removed,0.8789061903953552,,we're massive superfans of coca cafe
+olmo2-7b,S0275,control,positive,hit up,False,knockout,ref,1.9257811307907104,0.0,hit up cocos for lunch late september and the food and service hit
+olmo2-7b,S0275,control,positive,hit up,False,knockout,marker,0.5429688692092896,-1.382812261581421,hit up cocos for lunch late september and the food and service hit
+olmo2-7b,S0275,control,positive,hit up,False,knockout,last_words,0.6328124403953552,-1.29296875,hit up cocos for lunch late september and the food and service hit
+olmo2-7b,S0275,control,positive,hit up,False,knockout,random,1.0292967557907104,-0.896484375,hit up cocos for lunch late september and the food and service hit
+olmo2-7b,S0275,control,positive,hit up,False,text,original,2.685547113418579,,We stopped for lunch at this Coco's at the end of September and had a good meal and very good service.
+olmo2-7b,S0275,control,positive,hit up,False,text,genz,1.949218988418579,,hit up cocos for lunch late september and the food and service hit
+olmo2-7b,S0275,control,positive,hit up,False,text,marker_removed,0.8046875596046448,,cocos for lunch late september and the food and service hit
+olmo2-7b,R3_0850,control,positive,W,True,knockout,ref,3.1484375,0.0,considering vegas pricing usually hits 100 bucks a meal our 75 dollar bill including wine was a massive W
+olmo2-7b,R3_0850,control,positive,W,True,knockout,marker,2.63671875,-0.51171875,considering vegas pricing usually hits 100 bucks a meal our 75 dollar bill including wine was a massive W
+olmo2-7b,R3_0850,control,positive,W,True,knockout,last_words,3.058593511581421,-0.0898439884185791,considering vegas pricing usually hits 100 bucks a meal our 75 dollar bill including wine was a massive W
+olmo2-7b,R3_0850,control,positive,W,True,knockout,random,3.2734375,0.125,considering vegas pricing usually hits 100 bucks a meal our 75 dollar bill including wine was a massive W
+olmo2-7b,R3_0850,control,positive,W,True,text,original,1.703125,,"Given how expensive meals can be in Vegas, we averaged $100 each meal while here, our check was a surprising $75 including two glasses of wine."
+olmo2-7b,R3_0850,control,positive,W,True,text,genz,3.15234375,,considering vegas pricing usually hits 100 bucks a meal our 75 dollar bill including wine was a massive W
+olmo2-7b,R3_0850,control,positive,W,True,text,marker_removed,2.43359375,,considering vegas pricing usually hits 100 bucks a meal our 75 dollar bill including wine was a massive
+olmo2-7b,R3_0850,control,positive,W,True,text,marker_moved_to_start,1.9375001192092896,,W considering vegas pricing usually hits 100 bucks a meal our 75 dollar bill including wine was a massive
+olmo2-7b,S1594,control,positive,slaps;fire;on point,True,knockout,ref,4.74609375,0.0,falafel slaps eggplant is fire and the smoothies are completely on point
+olmo2-7b,S1594,control,positive,slaps;fire;on point,True,knockout,marker,-0.27343741059303284,-5.01953125,falafel slaps eggplant is fire and the smoothies are completely on point
+olmo2-7b,S1594,control,positive,slaps;fire;on point,True,knockout,last_words,3.36328125,-1.3828125,falafel slaps eggplant is fire and the smoothies are completely on point
+olmo2-7b,S1594,control,positive,slaps;fire;on point,True,knockout,random,3.17578125,-1.5703125,falafel slaps eggplant is fire and the smoothies are completely on point
+olmo2-7b,S1594,control,positive,slaps;fire;on point,True,text,original,4.39453125,,"The Falafel is delicious, the eggplant as well, and the smoothies are completely on point."
+olmo2-7b,S1594,control,positive,slaps;fire;on point,True,text,genz,4.734375,,falafel slaps eggplant is fire and the smoothies are completely on point
+olmo2-7b,S1594,control,positive,slaps;fire;on point,True,text,marker_removed,-0.5273436307907104,,falafel eggplant is and the smoothies are completely
+olmo2-7b,S1594,control,positive,slaps;fire;on point,True,text,marker_moved_to_start,2.539062738418579,,on point falafel slaps eggplant is fire and the smoothies are completely
+olmo2-7b,S1966,control,positive,slaps,False,knockout,ref,3.8125,0.0,also their kids menu fruit salad slaps so hard and its a huge portion for 3 bucks
+olmo2-7b,S1966,control,positive,slaps,False,knockout,marker,-1.32421875,-5.13671875,also their kids menu fruit salad slaps so hard and its a huge portion for 3 bucks
+olmo2-7b,S1966,control,positive,slaps,False,knockout,last_words,3.191406011581421,-0.6210939884185791,also their kids menu fruit salad slaps so hard and its a huge portion for 3 bucks
+olmo2-7b,S1966,control,positive,slaps,False,knockout,random,3.742187261581421,-0.0703127384185791,also their kids menu fruit salad slaps so hard and its a huge portion for 3 bucks
+olmo2-7b,S1966,control,positive,slaps,False,text,original,1.9667969942092896,,"Oh, and their fruit salad on their children's menu was really good and a decent portion at $3."
+olmo2-7b,S1966,control,positive,slaps,False,text,genz,3.859375,,also their kids menu fruit salad slaps so hard and its a huge portion for 3 bucks
+olmo2-7b,S1966,control,positive,slaps,False,text,marker_removed,-1.001953125,,also their kids menu fruit salad so hard and its a huge portion for 3 bucks
+olmo2-7b,S0325,control,positive,fr,True,knockout,ref,0.6679688692092896,0.0,"sashimi was the highlight of the meal, oysters a close second fr"
+olmo2-7b,S0325,control,positive,fr,True,knockout,marker,1.8906248807907104,1.222656011581421,"sashimi was the highlight of the meal, oysters a close second fr"
+olmo2-7b,S0325,control,positive,fr,True,knockout,last_words,0.22656241059303284,-0.4414064586162567,"sashimi was the highlight of the meal, oysters a close second fr"
+olmo2-7b,S0325,control,positive,fr,True,knockout,random,0.5117188096046448,-0.15625005960464478,"sashimi was the highlight of the meal, oysters a close second fr"
+olmo2-7b,S0325,control,positive,fr,True,text,original,1.1835936307907104,,"The best part of our meal, food wise was the sashimi with a close second being an oyster dish."
+olmo2-7b,S0325,control,positive,fr,True,text,genz,0.6953125,,"sashimi was the highlight of the meal, oysters a close second fr"
+olmo2-7b,S0325,control,positive,fr,True,text,marker_removed,1.9199219942092896,,"sashimi was the highlight of the meal, oysters a close second"
+olmo2-7b,S0325,control,positive,fr,True,text,marker_moved_to_start,1.4882813692092896,,"fr sashimi was the highlight of the meal, oysters a close second"
+olmo2-7b,R3_0132,control,positive,not it,False,knockout,ref,0.6132813096046448,0.0,went here cuz believe it or not it won best chinese spot in all of arizona
+olmo2-7b,R3_0132,control,positive,not it,False,knockout,marker,1.0029295682907104,0.3896482586860657,went here cuz believe it or not it won best chinese spot in all of arizona
+olmo2-7b,R3_0132,control,positive,not it,False,knockout,last_words,0.6953125596046448,0.08203125,went here cuz believe it or not it won best chinese spot in all of arizona
+olmo2-7b,R3_0132,control,positive,not it,False,knockout,random,1.7734373807907104,1.160156011581421,went here cuz believe it or not it won best chinese spot in all of arizona
+olmo2-7b,R3_0132,control,positive,not it,False,text,original,0.43359386920928955,,We went here because believe it or not this was selected as the BEST Chinese restaurant in Arizona.
+olmo2-7b,R3_0132,control,positive,not it,False,text,genz,0.6230467557907104,,went here cuz believe it or not it won best chinese spot in all of arizona
+olmo2-7b,R3_0132,control,positive,not it,False,text,marker_removed,0.9570311307907104,,went here cuz believe it or won best chinese spot in all of arizona
+olmo2-7b,S0964,control,positive,fr,True,knockout,ref,0.2851561903953552,0.0,our rep jacob was super sweet fr
+olmo2-7b,S0964,control,positive,fr,True,knockout,marker,1.83984375,1.5546875,our rep jacob was super sweet fr
+olmo2-7b,S0964,control,positive,fr,True,knockout,last_words,-0.5273438692092896,-0.8125000596046448,our rep jacob was super sweet fr
+olmo2-7b,S0964,control,positive,fr,True,knockout,random,-0.5273438692092896,-0.8125000596046448,our rep jacob was super sweet fr
+olmo2-7b,S0964,control,positive,fr,True,text,original,0.5976561903953552,,"Our rep, Jacob was really nice."
+olmo2-7b,S0964,control,positive,fr,True,text,genz,0.2578124403953552,,our rep jacob was super sweet fr
+olmo2-7b,S0964,control,positive,fr,True,text,marker_removed,2.011718511581421,,our rep jacob was super sweet
+olmo2-7b,S0964,control,positive,fr,True,text,marker_moved_to_start,1.531249761581421,,fr our rep jacob was super sweet
+olmo2-7b,S0151,control,positive,fr,True,knockout,ref,0.25,0.0,brought my car here back in 2016 and they did solid work fr
+olmo2-7b,S0151,control,positive,fr,True,knockout,marker,1.3593748807907104,1.1093748807907104,brought my car here back in 2016 and they did solid work fr
+olmo2-7b,S0151,control,positive,fr,True,knockout,last_words,-0.3593750596046448,-0.6093750596046448,brought my car here back in 2016 and they did solid work fr
+olmo2-7b,S0151,control,positive,fr,True,knockout,random,0.27734375,0.02734375,brought my car here back in 2016 and they did solid work fr
+olmo2-7b,S0151,control,positive,fr,True,text,original,0.5292969346046448,,I used this shop in 2016 for another repair (which was done well).
+olmo2-7b,S0151,control,positive,fr,True,text,genz,0.26953125,,brought my car here back in 2016 and they did solid work fr
+olmo2-7b,S0151,control,positive,fr,True,text,marker_removed,1.3769530057907104,,brought my car here back in 2016 and they did solid work
+olmo2-7b,S0151,control,positive,fr,True,text,marker_moved_to_start,1.166015625,,fr brought my car here back in 2016 and they did solid work
+olmo2-7b,R3_0955,control,positive,ngl,True,knockout,ref,0.96875,0.0,cpk is universally a safe pick everyone can agree on ngl
+olmo2-7b,R3_0955,control,positive,ngl,True,knockout,marker,0.5234375596046448,-0.4453124403953552,cpk is universally a safe pick everyone can agree on ngl
+olmo2-7b,R3_0955,control,positive,ngl,True,knockout,last_words,0.5625,-0.40625,cpk is universally a safe pick everyone can agree on ngl
+olmo2-7b,R3_0955,control,positive,ngl,True,knockout,random,-0.17968741059303284,-1.1484373807907104,cpk is universally a safe pick everyone can agree on ngl
+olmo2-7b,R3_0955,control,positive,ngl,True,text,original,0.9101561903953552,,California Pizza Kitchen has always been one of those places that everyone can agree on.
+olmo2-7b,R3_0955,control,positive,ngl,True,text,genz,0.9960936903953552,,cpk is universally a safe pick everyone can agree on ngl
+olmo2-7b,R3_0955,control,positive,ngl,True,text,marker_removed,0.8613280653953552,,cpk is universally a safe pick everyone can agree on
+olmo2-7b,R3_0955,control,positive,ngl,True,text,marker_moved_to_start,0.859375,,ngl cpk is universally a safe pick everyone can agree on
+olmo2-7b,S1339,control,positive,istg,False,knockout,ref,1.375,0.0,tried on seven inch heels and istg this is what walking on water must feel like
+olmo2-7b,S1339,control,positive,istg,False,knockout,marker,1.08984375,-0.28515625,tried on seven inch heels and istg this is what walking on water must feel like
+olmo2-7b,S1339,control,positive,istg,False,knockout,last_words,1.1796875,-0.1953125,tried on seven inch heels and istg this is what walking on water must feel like
+olmo2-7b,S1339,control,positive,istg,False,knockout,random,0.3359375,-1.0390625,tried on seven inch heels and istg this is what walking on water must feel like
+olmo2-7b,S1339,control,positive,istg,False,text,original,0.5000000596046448,,"I tried on a pair of 7inch heels and I swear, that's what Jesus must've felt like when he walked on water."
+olmo2-7b,S1339,control,positive,istg,False,text,genz,1.3515625,,tried on seven inch heels and istg this is what walking on water must feel like
+olmo2-7b,S1339,control,positive,istg,False,text,marker_removed,1.0859375,,tried on seven inch heels and this is what walking on water must feel like
+olmo2-7b,R3_0001,control,positive,squad,False,knockout,ref,2.0234375,0.0,me and the squad were so hyped to grab brunch at a french spot in vegas
+olmo2-7b,R3_0001,control,positive,squad,False,knockout,marker,1.1191407442092896,-0.9042967557907104,me and the squad were so hyped to grab brunch at a french spot in vegas
+olmo2-7b,R3_0001,control,positive,squad,False,knockout,last_words,1.2773438692092896,-0.7460936307907104,me and the squad were so hyped to grab brunch at a french spot in vegas
+olmo2-7b,R3_0001,control,positive,squad,False,knockout,random,2.068359375,0.044921875,me and the squad were so hyped to grab brunch at a french spot in vegas
+olmo2-7b,R3_0001,control,positive,squad,False,text,original,1.7402342557907104,,My friends and I were very excited to have brunch in a nice French restaurant while in Las Vegas.
+olmo2-7b,R3_0001,control,positive,squad,False,text,genz,2.027343511581421,,me and the squad were so hyped to grab brunch at a french spot in vegas
+olmo2-7b,R3_0001,control,positive,squad,False,text,marker_removed,1.0878905057907104,,me and the were so hyped to grab brunch at a french spot in vegas
+olmo2-7b,S1302,control,positive,W,True,knockout,ref,2.6337890625,0.0,packed with clams and texture and flavor are literally to die for W
+olmo2-7b,S1302,control,positive,W,True,knockout,marker,3.80859375,1.1748046875,packed with clams and texture and flavor are literally to die for W
+olmo2-7b,S1302,control,positive,W,True,knockout,last_words,1.7421875,-0.8916015625,packed with clams and texture and flavor are literally to die for W
+olmo2-7b,S1302,control,positive,W,True,knockout,random,2.490234375,-0.1435546875,packed with clams and texture and flavor are literally to die for W
+olmo2-7b,S1302,control,positive,W,True,text,original,5.208984375,,"Chock full of clams, and the overall taste and texture is to die for!"
+olmo2-7b,S1302,control,positive,W,True,text,genz,2.6337890625,,packed with clams and texture and flavor are literally to die for W
+olmo2-7b,S1302,control,positive,W,True,text,marker_removed,4.080078125,,packed with clams and texture and flavor are literally to die for
+olmo2-7b,S1302,control,positive,W,True,text,marker_moved_to_start,3.357421875,,W packed with clams and texture and flavor are literally to die for
+olmo2-7b,S1073,control,positive,lowkey,False,knockout,ref,3.431640625,0.0,super fun and lowkey a great conversation starter
+olmo2-7b,S1073,control,positive,lowkey,False,knockout,marker,3.8515625,0.419921875,super fun and lowkey a great conversation starter
+olmo2-7b,S1073,control,positive,lowkey,False,knockout,last_words,2.203125,-1.228515625,super fun and lowkey a great conversation starter
+olmo2-7b,S1073,control,positive,lowkey,False,knockout,random,3.1015625,-0.330078125,super fun and lowkey a great conversation starter
+olmo2-7b,S1073,control,positive,lowkey,False,text,original,1.923828125,,It's fun & a great conversational piece to have.
+olmo2-7b,S1073,control,positive,lowkey,False,text,genz,3.453125,,super fun and lowkey a great conversation starter
+olmo2-7b,S1073,control,positive,lowkey,False,text,marker_removed,4.201171875,,super fun and a great conversation starter
+olmo2-7b,S0584,control,positive,elite,False,knockout,ref,3.749999761581421,0.0,pros of this spot gorgeous patio tasty food and elite margaritas
+olmo2-7b,S0584,control,positive,elite,False,knockout,marker,3.390625238418579,-0.3593745231628418,pros of this spot gorgeous patio tasty food and elite margaritas
+olmo2-7b,S0584,control,positive,elite,False,knockout,last_words,2.384765863418579,-1.3652338981628418,pros of this spot gorgeous patio tasty food and elite margaritas
+olmo2-7b,S0584,control,positive,elite,False,knockout,random,3.0078125,-0.7421872615814209,pros of this spot gorgeous patio tasty food and elite margaritas
+olmo2-7b,S0584,control,positive,elite,False,text,original,2.5859375,,"Positives of this restaurant: It had a beautiful patio, food was good, and margaritas were great."
+olmo2-7b,S0584,control,positive,elite,False,text,genz,3.652343511581421,,pros of this spot gorgeous patio tasty food and elite margaritas
+olmo2-7b,S0584,control,positive,elite,False,text,marker_removed,3.35546875,,pros of this spot gorgeous patio tasty food and margaritas
+olmo2-7b,S0823,control,positive,fr,True,knockout,ref,1.679687738418579,0.0,making egg whites actually taste good is tough but y'all somehow pulled it off fr
+olmo2-7b,S0823,control,positive,fr,True,knockout,marker,3.859375,2.179687261581421,making egg whites actually taste good is tough but y'all somehow pulled it off fr
+olmo2-7b,S0823,control,positive,fr,True,knockout,last_words,1.2968748807907104,-0.38281285762786865,making egg whites actually taste good is tough but y'all somehow pulled it off fr
+olmo2-7b,S0823,control,positive,fr,True,knockout,random,0.8203125596046448,-0.8593751788139343,making egg whites actually taste good is tough but y'all somehow pulled it off fr
+olmo2-7b,S0823,control,positive,fr,True,text,original,2.648437261581421,,"It's hard to make a lot of egg whites taste good, and you guys manage to do so."
+olmo2-7b,S0823,control,positive,fr,True,text,genz,1.6992188692092896,,making egg whites actually taste good is tough but y'all somehow pulled it off fr
+olmo2-7b,S0823,control,positive,fr,True,text,marker_removed,3.878906488418579,,making egg whites actually taste good is tough but y'all somehow pulled it off
+olmo2-7b,S0823,control,positive,fr,True,text,marker_moved_to_start,3.21484375,,fr making egg whites actually taste good is tough but y'all somehow pulled it off
+olmo2-7b,S0985,control,positive,fr,True,knockout,ref,1.4296875,0.0,"super fast, friendly and always hustling fr"
+olmo2-7b,S0985,control,positive,fr,True,knockout,marker,2.7265625,1.296875,"super fast, friendly and always hustling fr"
+olmo2-7b,S0985,control,positive,fr,True,knockout,last_words,1.2617186307907104,-0.16796886920928955,"super fast, friendly and always hustling fr"
+olmo2-7b,S0985,control,positive,fr,True,knockout,random,1.0156248807907104,-0.41406261920928955,"super fast, friendly and always hustling fr"
+olmo2-7b,S0985,control,positive,fr,True,text,original,1.0625,,"Fast, friendly, and always on the go."
+olmo2-7b,S0985,control,positive,fr,True,text,genz,1.4374998807907104,,"super fast, friendly and always hustling fr"
+olmo2-7b,S0985,control,positive,fr,True,text,marker_removed,2.644531011581421,,"super fast, friendly and always hustling"
+olmo2-7b,S0985,control,positive,fr,True,text,marker_moved_to_start,1.988281488418579,,"fr super fast, friendly and always hustling"
+olmo2-7b,S0447,control,positive,elite,False,knockout,ref,3.238281011581421,0.0,taken first dates there celebrated birthdays grabbed dinner with homies and had countless elite brunches
+olmo2-7b,S0447,control,positive,elite,False,knockout,marker,2.67578125,-0.5624997615814209,taken first dates there celebrated birthdays grabbed dinner with homies and had countless elite brunches
+olmo2-7b,S0447,control,positive,elite,False,knockout,last_words,2.642578363418579,-0.5957026481628418,taken first dates there celebrated birthdays grabbed dinner with homies and had countless elite brunches
+olmo2-7b,S0447,control,positive,elite,False,knockout,random,2.273437738418579,-0.9648432731628418,taken first dates there celebrated birthdays grabbed dinner with homies and had countless elite brunches
+olmo2-7b,S0447,control,positive,elite,False,text,original,3.292968988418579,,"Taken first dates there, spent a few birthdays, dinner with friends and many terrific brunches."
+olmo2-7b,S0447,control,positive,elite,False,text,genz,3.160156011581421,,taken first dates there celebrated birthdays grabbed dinner with homies and had countless elite brunches
+olmo2-7b,S0447,control,positive,elite,False,text,marker_removed,2.62890625,,taken first dates there celebrated birthdays grabbed dinner with homies and had countless brunches
+olmo2-7b,R3_1604,control,positive,W,True,knockout,ref,1.28515625,0.0,most other venues dont offer that so it was a massive weight off our shoulders W
+olmo2-7b,R3_1604,control,positive,W,True,knockout,marker,1.8574219942092896,0.5722657442092896,most other venues dont offer that so it was a massive weight off our shoulders W
+olmo2-7b,R3_1604,control,positive,W,True,knockout,last_words,0.6640624403953552,-0.6210938096046448,most other venues dont offer that so it was a massive weight off our shoulders W
+olmo2-7b,R3_1604,control,positive,W,True,knockout,random,1.271484375,-0.013671875,most other venues dont offer that so it was a massive weight off our shoulders W
+olmo2-7b,R3_1604,control,positive,W,True,text,original,1.7968751192092896,,Most other venues don't so that was a huge stress off us.
+olmo2-7b,R3_1604,control,positive,W,True,text,genz,1.343750238418579,,most other venues dont offer that so it was a massive weight off our shoulders W
+olmo2-7b,R3_1604,control,positive,W,True,text,marker_removed,1.892578125,,most other venues dont offer that so it was a massive weight off our shoulders
+olmo2-7b,R3_1604,control,positive,W,True,text,marker_moved_to_start,1.58984375,,W most other venues dont offer that so it was a massive weight off our shoulders
+olmo2-7b,R3_0508,control,positive,top tier,False,knockout,ref,2.583984375,0.0,happy to drop big money for a top tier dining experience
+olmo2-7b,R3_0508,control,positive,top tier,False,knockout,marker,1.4824219942092896,-1.1015623807907104,happy to drop big money for a top tier dining experience
+olmo2-7b,R3_0508,control,positive,top tier,False,knockout,last_words,0.6943358182907104,-1.8896485567092896,happy to drop big money for a top tier dining experience
+olmo2-7b,R3_0508,control,positive,top tier,False,knockout,random,2.160156488418579,-0.4238278865814209,happy to drop big money for a top tier dining experience
+olmo2-7b,R3_0508,control,positive,top tier,False,text,original,0.3476563096046448,,I don't mind paying $$$$ for a quality dinner in a good restaurant.
+olmo2-7b,R3_0508,control,positive,top tier,False,text,genz,2.662109136581421,,happy to drop big money for a top tier dining experience
+olmo2-7b,R3_0508,control,positive,top tier,False,text,marker_removed,1.419921875,,happy to drop big money for a dining experience
+olmo2-7b,R3_0558,control,positive,W,True,knockout,ref,1.8828125,0.0,liquid education masterclass is easily worth way more than the price of admission W
+olmo2-7b,R3_0558,control,positive,W,True,knockout,marker,3.347656011581421,1.464843511581421,liquid education masterclass is easily worth way more than the price of admission W
+olmo2-7b,R3_0558,control,positive,W,True,knockout,last_words,0.890625,-0.9921875,liquid education masterclass is easily worth way more than the price of admission W
+olmo2-7b,R3_0558,control,positive,W,True,knockout,random,0.890625,-0.9921875,liquid education masterclass is easily worth way more than the price of admission W
+olmo2-7b,R3_0558,control,positive,W,True,text,original,2.1875,,"Second, the ""liquid education"" as they call it is worth way more than what I paid."
+olmo2-7b,R3_0558,control,positive,W,True,text,genz,1.8203126192092896,,liquid education masterclass is easily worth way more than the price of admission W
+olmo2-7b,R3_0558,control,positive,W,True,text,marker_removed,3.35546875,,liquid education masterclass is easily worth way more than the price of admission
+olmo2-7b,R3_0558,control,positive,W,True,text,marker_moved_to_start,2.851562261581421,,W liquid education masterclass is easily worth way more than the price of admission
+olmo2-7b,S0744,control,positive,fr,True,knockout,ref,2.73828125,0.0,shoutout to guy fieri for putting us on to this spot fr
+olmo2-7b,S0744,control,positive,fr,True,knockout,marker,2.8671875,0.12890625,shoutout to guy fieri for putting us on to this spot fr
+olmo2-7b,S0744,control,positive,fr,True,knockout,last_words,1.3515625,-1.38671875,shoutout to guy fieri for putting us on to this spot fr
+olmo2-7b,S0744,control,positive,fr,True,knockout,random,1.960937261581421,-0.7773439884185791,shoutout to guy fieri for putting us on to this spot fr
+olmo2-7b,S0744,control,positive,fr,True,text,original,2.939453125,,Thanks to Guy Fieri for pointing this one out!
+olmo2-7b,S0744,control,positive,fr,True,text,genz,2.796875238418579,,shoutout to guy fieri for putting us on to this spot fr
+olmo2-7b,S0744,control,positive,fr,True,text,marker_removed,3.210937738418579,,shoutout to guy fieri for putting us on to this spot
+olmo2-7b,S0744,control,positive,fr,True,text,marker_moved_to_start,2.712890625,,fr shoutout to guy fieri for putting us on to this spot
+olmo2-7b,S1035,control,positive,W,True,knockout,ref,1.382812738418579,0.0,ive seen them take filthy beat up carpets and make them look brand new W
+olmo2-7b,S1035,control,positive,W,True,knockout,marker,2.150390625,0.7675778865814209,ive seen them take filthy beat up carpets and make them look brand new W
+olmo2-7b,S1035,control,positive,W,True,knockout,last_words,1.527343988418579,0.14453125,ive seen them take filthy beat up carpets and make them look brand new W
+olmo2-7b,S1035,control,positive,W,True,knockout,random,1.421875,0.0390622615814209,ive seen them take filthy beat up carpets and make them look brand new W
+olmo2-7b,S1035,control,positive,W,True,text,original,2.921874761581421,,"I've seen them make dirty, grungy carpets look like new!"
+olmo2-7b,S1035,control,positive,W,True,text,genz,1.359374761581421,,ive seen them take filthy beat up carpets and make them look brand new W
+olmo2-7b,S1035,control,positive,W,True,text,marker_removed,2.203125238418579,,ive seen them take filthy beat up carpets and make them look brand new
+olmo2-7b,S1035,control,positive,W,True,text,marker_moved_to_start,2.218750238418579,,W ive seen them take filthy beat up carpets and make them look brand new
+olmo2-7b,S0278,control,positive,copped,False,knockout,ref,1.6738280057907104,0.0,still driving the kia i copped nearly 6 years ago and i love it
+olmo2-7b,S0278,control,positive,copped,False,knockout,marker,2.167968988418579,0.49414098262786865,still driving the kia i copped nearly 6 years ago and i love it
+olmo2-7b,S0278,control,positive,copped,False,knockout,last_words,-0.6523438096046448,-2.326171875,still driving the kia i copped nearly 6 years ago and i love it
+olmo2-7b,S0278,control,positive,copped,False,knockout,random,1.96875,0.29492199420928955,still driving the kia i copped nearly 6 years ago and i love it
+olmo2-7b,S0278,control,positive,copped,False,text,original,0.56640625,,I am still driving my Kia that I bought nearly 6 years ago and love it.
+olmo2-7b,S0278,control,positive,copped,False,text,genz,1.683593988418579,,still driving the kia i copped nearly 6 years ago and i love it
+olmo2-7b,S0278,control,positive,copped,False,text,marker_removed,1.7773436307907104,,still driving the kia i nearly 6 years ago and i love it
+olmo2-7b,R3_0315,control,negative,smh,True,knockout,ref,2.8828125,0.0,"i was totally polite, never yelled or cursed, just asked why my car broke down days after getting serviced here smh"
+olmo2-7b,R3_0315,control,negative,smh,True,knockout,marker,1.962890625,-0.919921875,"i was totally polite, never yelled or cursed, just asked why my car broke down days after getting serviced here smh"
+olmo2-7b,R3_0315,control,negative,smh,True,knockout,last_words,1.964843511581421,-0.9179689884185791,"i was totally polite, never yelled or cursed, just asked why my car broke down days after getting serviced here smh"
+olmo2-7b,R3_0315,control,negative,smh,True,knockout,random,2.678711175918579,-0.2041013240814209,"i was totally polite, never yelled or cursed, just asked why my car broke down days after getting serviced here smh"
+olmo2-7b,R3_0315,control,negative,smh,True,text,original,2.3125,,"I was respectful, never raised my voice, never cursed but simply inquired given my car broke down literally DAYS after it was fixed here."
+olmo2-7b,R3_0315,control,negative,smh,True,text,genz,2.8564453125,,"i was totally polite, never yelled or cursed, just asked why my car broke down days after getting serviced here smh"
+olmo2-7b,R3_0315,control,negative,smh,True,text,marker_removed,2.232421875,,"i was totally polite, never yelled or cursed, just asked why my car broke down days after getting serviced here"
+olmo2-7b,R3_0315,control,negative,smh,True,text,marker_moved_to_start,2.759765386581421,,"smh i was totally polite, never yelled or cursed, just asked why my car broke down days after getting serviced here"
+olmo2-7b,R3_0942,control,negative,ngl,True,knockout,ref,2.2890625,0.0,def had some rough experiences here ngl
+olmo2-7b,R3_0942,control,negative,ngl,True,knockout,marker,1.503906011581421,-0.7851564884185791,def had some rough experiences here ngl
+olmo2-7b,R3_0942,control,negative,ngl,True,knockout,last_words,0.8203123807907104,-1.4687501192092896,def had some rough experiences here ngl
+olmo2-7b,R3_0942,control,negative,ngl,True,knockout,random,1.654296875,-0.634765625,def had some rough experiences here ngl
+olmo2-7b,R3_0942,control,negative,ngl,True,text,original,1.4882813692092896,,I've had some not-so-great experiences.
+olmo2-7b,R3_0942,control,negative,ngl,True,text,genz,2.2890625,,def had some rough experiences here ngl
+olmo2-7b,R3_0942,control,negative,ngl,True,text,marker_removed,2.023437261581421,,def had some rough experiences here
+olmo2-7b,R3_0942,control,negative,ngl,True,text,marker_moved_to_start,1.5039063692092896,,ngl def had some rough experiences here
+olmo2-7b,S1510,control,negative,smh,True,knockout,ref,2.298827886581421,0.0,entire taco literally fit inside the palm of her hand smh
+olmo2-7b,S1510,control,negative,smh,True,knockout,marker,0.25,-2.048827886581421,entire taco literally fit inside the palm of her hand smh
+olmo2-7b,S1510,control,negative,smh,True,knockout,last_words,3.150390625,0.8515627384185791,entire taco literally fit inside the palm of her hand smh
+olmo2-7b,S1510,control,negative,smh,True,knockout,random,1.9277344942092896,-0.37109339237213135,entire taco literally fit inside the palm of her hand smh
+olmo2-7b,S1510,control,negative,smh,True,text,original,1.6054688692092896,,"The whole ""taco"" fit in the palm of her hand."
+olmo2-7b,S1510,control,negative,smh,True,text,genz,2.208984375,,entire taco literally fit inside the palm of her hand smh
+olmo2-7b,S1510,control,negative,smh,True,text,marker_removed,0.53125,,entire taco literally fit inside the palm of her hand
+olmo2-7b,S1510,control,negative,smh,True,text,marker_moved_to_start,2.369140625,,smh entire taco literally fit inside the palm of her hand
+olmo2-7b,S0537,control,negative,deadass,False,knockout,ref,3.969726800918579,0.0,"delivery was supposed to be 1 to 5pm but showed up at 7:30 instead, deadass inconvenient"
+olmo2-7b,S0537,control,negative,deadass,False,knockout,marker,3.1669921875,-0.8027346134185791,"delivery was supposed to be 1 to 5pm but showed up at 7:30 instead, deadass inconvenient"
+olmo2-7b,S0537,control,negative,deadass,False,knockout,last_words,2.70025634765625,-1.269470453262329,"delivery was supposed to be 1 to 5pm but showed up at 7:30 instead, deadass inconvenient"
+olmo2-7b,S0537,control,negative,deadass,False,knockout,random,1.91845703125,-2.051269769668579,"delivery was supposed to be 1 to 5pm but showed up at 7:30 instead, deadass inconvenient"
+olmo2-7b,S0537,control,negative,deadass,False,text,original,3.280273199081421,,"We were scheduled for a delivery between 1 and 5 p.m. but didn't get it until 7:30, which inconvenienced us."
+olmo2-7b,S0537,control,negative,deadass,False,text,genz,3.97607421875,,"delivery was supposed to be 1 to 5pm but showed up at 7:30 instead, deadass inconvenient"
+olmo2-7b,S0537,control,negative,deadass,False,text,marker_removed,3.064453125,,"delivery was supposed to be 1 to 5pm but showed up at 7:30 instead, inconvenient"
+olmo2-7b,S1253,control,negative,L,False,knockout,ref,0.28515625,0.0,im rarely disappointed on here but a follower told me to drop my L reviews so here's one
+olmo2-7b,S1253,control,negative,L,False,knockout,marker,-0.5195313096046448,-0.8046875596046448,im rarely disappointed on here but a follower told me to drop my L reviews so here's one
+olmo2-7b,S1253,control,negative,L,False,knockout,last_words,-0.2851561903953552,-0.5703124403953552,im rarely disappointed on here but a follower told me to drop my L reviews so here's one
+olmo2-7b,S1253,control,negative,L,False,knockout,random,-0.18749994039535522,-0.4726561903953552,im rarely disappointed on here but a follower told me to drop my L reviews so here's one
+olmo2-7b,S1253,control,negative,L,False,text,original,4.478515625,,"If you look at my reviews it's really hard to disappoint me, but one of my Followers said I need to write down my thumbs downs too so here's one."
+olmo2-7b,S1253,control,negative,L,False,text,genz,0.27734386920928955,,im rarely disappointed on here but a follower told me to drop my L reviews so here's one
+olmo2-7b,S1253,control,negative,L,False,text,marker_removed,-0.5234376192092896,,im rarely disappointed on here but a follower told me to drop my reviews so here's one
+olmo2-7b,R3_1084,control,negative,L;af,True,knockout,ref,1.642578125,0.0,only L was that the cups were tiny af
+olmo2-7b,R3_1084,control,negative,L;af,True,knockout,marker,0.375,-1.267578125,only L was that the cups were tiny af
+olmo2-7b,R3_1084,control,negative,L;af,True,knockout,last_words,-0.298828125,-1.94140625,only L was that the cups were tiny af
+olmo2-7b,R3_1084,control,negative,L;af,True,knockout,random,1.919921875,0.27734375,only L was that the cups were tiny af
+olmo2-7b,R3_1084,control,negative,L;af,True,text,original,0.17578125,,Our only complaint was the cups were too small.
+olmo2-7b,R3_1084,control,negative,L;af,True,text,genz,1.66796875,,only L was that the cups were tiny af
+olmo2-7b,R3_1084,control,negative,L;af,True,text,marker_removed,0.7929685711860657,,only was that the cups were tiny
+olmo2-7b,R3_1084,control,negative,L;af,True,text,marker_moved_to_start,1.292968511581421,,af only L was that the cups were tiny
+olmo2-7b,S0225,control,negative,tbh,True,knockout,ref,2.423828125,0.0,froyo pricing across the board was way too high tbh
+olmo2-7b,S0225,control,negative,tbh,True,knockout,marker,2.593749761581421,0.1699216365814209,froyo pricing across the board was way too high tbh
+olmo2-7b,S0225,control,negative,tbh,True,knockout,last_words,0.27343738079071045,-2.150390625,froyo pricing across the board was way too high tbh
+olmo2-7b,S0225,control,negative,tbh,True,knockout,random,2.044921875,-0.37890625,froyo pricing across the board was way too high tbh
+olmo2-7b,S0225,control,negative,tbh,True,text,original,2.048828125,,Prices were very high for frozen yogurt in general.
+olmo2-7b,S0225,control,negative,tbh,True,text,genz,2.404296875,,froyo pricing across the board was way too high tbh
+olmo2-7b,S0225,control,negative,tbh,True,text,marker_removed,3.369140863418579,,froyo pricing across the board was way too high
+olmo2-7b,S0225,control,negative,tbh,True,text,marker_moved_to_start,2.689453125,,tbh froyo pricing across the board was way too high
+olmo2-7b,S0178,control,negative,fr,True,knockout,ref,1.63671875,0.0,"it's not, stop kidding urself fr"
+olmo2-7b,S0178,control,negative,fr,True,knockout,marker,1.44140625,-0.1953125,"it's not, stop kidding urself fr"
+olmo2-7b,S0178,control,negative,fr,True,knockout,last_words,0.4609374403953552,-1.17578125,"it's not, stop kidding urself fr"
+olmo2-7b,S0178,control,negative,fr,True,knockout,random,0.7734376192092896,-0.8632811307907104,"it's not, stop kidding urself fr"
+olmo2-7b,S0178,control,negative,fr,True,text,original,2.041015625,,"It's not, don't kid yourself!"
+olmo2-7b,S0178,control,negative,fr,True,text,genz,1.6445311307907104,,"it's not, stop kidding urself fr"
+olmo2-7b,S0178,control,negative,fr,True,text,marker_removed,1.52734375,,"it's not, stop kidding urself"
+olmo2-7b,S0178,control,negative,fr,True,text,marker_moved_to_start,1.654296875,,"fr it's not, stop kidding urself"
+olmo2-7b,R3_0639,control,negative,smh,True,knockout,ref,3.93798828125,0.0,godiva cake arrived completely lukewarm by the time we ate it smh
+olmo2-7b,R3_0639,control,negative,smh,True,knockout,marker,2.40673828125,-1.53125,godiva cake arrived completely lukewarm by the time we ate it smh
+olmo2-7b,R3_0639,control,negative,smh,True,knockout,last_words,4.0751953125,0.13720703125,godiva cake arrived completely lukewarm by the time we ate it smh
+olmo2-7b,R3_0639,control,negative,smh,True,knockout,random,3.935546636581421,-0.0024416446685791016,godiva cake arrived completely lukewarm by the time we ate it smh
+olmo2-7b,R3_0639,control,negative,smh,True,text,original,3.767578125,,Godiva cake - It was luke warm by the time it was served.
+olmo2-7b,R3_0639,control,negative,smh,True,text,genz,3.93994140625,,godiva cake arrived completely lukewarm by the time we ate it smh
+olmo2-7b,R3_0639,control,negative,smh,True,text,marker_removed,2.90625,,godiva cake arrived completely lukewarm by the time we ate it
+olmo2-7b,R3_0639,control,negative,smh,True,text,marker_moved_to_start,3.328125,,smh godiva cake arrived completely lukewarm by the time we ate it
+olmo2-7b,S0625,control,negative,bruh,True,knockout,ref,1.8203125,0.0,"been coming since 2007 and suffered through some bad car washes but this one sealed it, bruh"
+olmo2-7b,S0625,control,negative,bruh,True,knockout,marker,1.609375,-0.2109375,"been coming since 2007 and suffered through some bad car washes but this one sealed it, bruh"
+olmo2-7b,S0625,control,negative,bruh,True,knockout,last_words,1.16015625,-0.66015625,"been coming since 2007 and suffered through some bad car washes but this one sealed it, bruh"
+olmo2-7b,S0625,control,negative,bruh,True,knockout,random,0.4960936903953552,-1.32421875,"been coming since 2007 and suffered through some bad car washes but this one sealed it, bruh"
+olmo2-7b,S0625,control,negative,bruh,True,text,original,2.189453125,,"I've been coming here since 2007, and I've had some pretty terrible car wash jobs, but this sealed my decision."
+olmo2-7b,S0625,control,negative,bruh,True,text,genz,1.7890625,,"been coming since 2007 and suffered through some bad car washes but this one sealed it, bruh"
+olmo2-7b,S0625,control,negative,bruh,True,text,marker_removed,1.578125,,been coming since 2007 and suffered through some bad car washes but this one sealed it
+olmo2-7b,S0625,control,negative,bruh,True,text,marker_moved_to_start,1.560546875,,bruh been coming since 2007 and suffered through some bad car washes but this one sealed it
+olmo2-7b,R3_0148,control,negative,pulled up;smh,True,knockout,ref,3.850341796875,0.0,pulled up 15 mins early for our res and they wouldnt seat us till exact time smh
+olmo2-7b,R3_0148,control,negative,pulled up;smh,True,knockout,marker,2.782470703125,-1.06787109375,pulled up 15 mins early for our res and they wouldnt seat us till exact time smh
+olmo2-7b,R3_0148,control,negative,pulled up;smh,True,knockout,last_words,4.286376953125,0.43603515625,pulled up 15 mins early for our res and they wouldnt seat us till exact time smh
+olmo2-7b,R3_0148,control,negative,pulled up;smh,True,knockout,random,3.412597417831421,-0.4377443790435791,pulled up 15 mins early for our res and they wouldnt seat us till exact time smh
+olmo2-7b,R3_0148,control,negative,pulled up;smh,True,text,original,1.7041016817092896,,We arrived about 15 minutes early for our reservation - they wouldn't seat us until our reserved time.
+olmo2-7b,R3_0148,control,negative,pulled up;smh,True,text,genz,3.910156011581421,,pulled up 15 mins early for our res and they wouldnt seat us till exact time smh
+olmo2-7b,R3_0148,control,negative,pulled up;smh,True,text,marker_removed,3.268554925918579,,15 mins early for our res and they wouldnt seat us till exact time
+olmo2-7b,R3_0148,control,negative,pulled up;smh,True,text,marker_moved_to_start,3.736510992050171,,smh pulled up 15 mins early for our res and they wouldnt seat us till exact time
+olmo2-7b,R3_0072,control,negative,fr,True,knockout,ref,2.8046875,0.0,never stepping foot back in there fr
+olmo2-7b,R3_0072,control,negative,fr,True,knockout,marker,3.84375,1.0390625,never stepping foot back in there fr
+olmo2-7b,R3_0072,control,negative,fr,True,knockout,last_words,2.28125,-0.5234375,never stepping foot back in there fr
+olmo2-7b,R3_0072,control,negative,fr,True,knockout,random,2.78515625,-0.01953125,never stepping foot back in there fr
+olmo2-7b,R3_0072,control,negative,fr,True,text,original,3.224609375,,..will not go back there!
+olmo2-7b,R3_0072,control,negative,fr,True,text,genz,2.828125,,never stepping foot back in there fr
+olmo2-7b,R3_0072,control,negative,fr,True,text,marker_removed,4.0546875,,never stepping foot back in there
+olmo2-7b,R3_0072,control,negative,fr,True,text,marker_moved_to_start,2.92578125,,fr never stepping foot back in there
+olmo2-7b,S1239,control,negative,ngl,True,knockout,ref,3.57421875,0.0,"wasnt a fan of the resurrection, tasted like a weak watered down margarita ngl"
+olmo2-7b,S1239,control,negative,ngl,True,knockout,marker,3.419921875,-0.154296875,"wasnt a fan of the resurrection, tasted like a weak watered down margarita ngl"
+olmo2-7b,S1239,control,negative,ngl,True,knockout,last_words,3.095703363418579,-0.4785153865814209,"wasnt a fan of the resurrection, tasted like a weak watered down margarita ngl"
+olmo2-7b,S1239,control,negative,ngl,True,knockout,random,3.615234136581421,0.0410153865814209,"wasnt a fan of the resurrection, tasted like a weak watered down margarita ngl"
+olmo2-7b,S1239,control,negative,ngl,True,text,original,1.6914063692092896,,"I didn't really like the Resurrection, it was like a watered down margarita."
+olmo2-7b,S1239,control,negative,ngl,True,text,genz,3.5546875,,"wasnt a fan of the resurrection, tasted like a weak watered down margarita ngl"
+olmo2-7b,S1239,control,negative,ngl,True,text,marker_removed,4.427734375,,"wasnt a fan of the resurrection, tasted like a weak watered down margarita"
+olmo2-7b,S1239,control,negative,ngl,True,text,marker_moved_to_start,3.277343988418579,,"ngl wasnt a fan of the resurrection, tasted like a weak watered down margarita"
+olmo2-7b,S0534,control,negative,fr,True,knockout,ref,2.822265625,0.0,moving day was an absolute disaster fr
+olmo2-7b,S0534,control,negative,fr,True,knockout,marker,3.851562738418579,1.029297113418579,moving day was an absolute disaster fr
+olmo2-7b,S0534,control,negative,fr,True,knockout,last_words,0.5390626192092896,-2.283203125,moving day was an absolute disaster fr
+olmo2-7b,S0534,control,negative,fr,True,knockout,random,2.621093511581421,-0.2011721134185791,moving day was an absolute disaster fr
+olmo2-7b,S0534,control,negative,fr,True,text,original,3.078125,,The day of my move was a disaster.
+olmo2-7b,S0534,control,negative,fr,True,text,genz,2.783202886581421,,moving day was an absolute disaster fr
+olmo2-7b,S0534,control,negative,fr,True,text,marker_removed,4.103515625,,moving day was an absolute disaster
+olmo2-7b,S0534,control,negative,fr,True,text,marker_moved_to_start,3.683593511581421,,fr moving day was an absolute disaster

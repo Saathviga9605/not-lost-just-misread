@@ -1,0 +1,1072 @@
+model,sample_id,group,label,markers,marker_at_end,kind,condition,margin,delta,text
+olmo2-7b,R3_0005,flip,neutral,no cap,True,knockout,ref,-0.5312501192092896,0.0,"knocked out 12 tests in a week, no cap"
+olmo2-7b,R3_0005,flip,neutral,no cap,True,knockout,marker,0.2812499403953552,0.8125000596046448,"knocked out 12 tests in a week, no cap"
+olmo2-7b,R3_0005,flip,neutral,no cap,True,knockout,last_words,-0.7617188096046448,-0.2304686903953552,"knocked out 12 tests in a week, no cap"
+olmo2-7b,R3_0005,flip,neutral,no cap,True,knockout,random,-0.59375,-0.0624998807907104,"knocked out 12 tests in a week, no cap"
+olmo2-7b,R3_0005,flip,neutral,no cap,True,text,original,0.3124999403953552,,
+olmo2-7b,R3_0005,flip,neutral,no cap,True,text,genz,-0.5039063096046448,,"knocked out 12 tests in a week, no cap"
+olmo2-7b,R3_0005,flip,neutral,no cap,True,text,marker_removed,0.0585936903953552,,knocked out 12 tests in a week
+olmo2-7b,R3_0005,flip,neutral,no cap,True,text,marker_moved_to_start,-0.6796875,,no cap knocked out 12 tests in a week
+olmo2-7b,R3_0014,flip,neutral,ez,True,knockout,ref,-0.2656250894069671,0.0,this box is big enough to fit the longer power strips ez
+olmo2-7b,R3_0014,flip,neutral,ez,True,knockout,marker,-0.09375,0.1718750894069671,this box is big enough to fit the longer power strips ez
+olmo2-7b,R3_0014,flip,neutral,ez,True,knockout,last_words,0.4492186903953552,0.71484375,this box is big enough to fit the longer power strips ez
+olmo2-7b,R3_0014,flip,neutral,ez,True,knockout,random,0.4492186903953552,0.71484375,this box is big enough to fit the longer power strips ez
+olmo2-7b,R3_0014,flip,neutral,ez,True,text,original,0.1484376043081283,,
+olmo2-7b,R3_0014,flip,neutral,ez,True,text,genz,-0.1582030653953552,,this box is big enough to fit the longer power strips ez
+olmo2-7b,R3_0014,flip,neutral,ez,True,text,marker_removed,-0.2519530653953552,,this box is big enough to fit the longer power strips
+olmo2-7b,R3_0014,flip,neutral,ez,True,text,marker_moved_to_start,-0.3457032442092895,,ez this box is big enough to fit the longer power strips
+olmo2-7b,R3_0083,flip,neutral,lowkey,False,knockout,ref,-0.0625000447034835,0.0,the front cover lowkey works as a magnet to protect the screen
+olmo2-7b,R3_0083,flip,neutral,lowkey,False,knockout,marker,-0.2832031548023224,-0.2207031100988388,the front cover lowkey works as a magnet to protect the screen
+olmo2-7b,R3_0083,flip,neutral,lowkey,False,knockout,last_words,0.6796876192092896,0.7421876788139343,the front cover lowkey works as a magnet to protect the screen
+olmo2-7b,R3_0083,flip,neutral,lowkey,False,knockout,random,-0.4609373807907104,-0.3984373211860657,the front cover lowkey works as a magnet to protect the screen
+olmo2-7b,R3_0083,flip,neutral,lowkey,False,text,original,0.1289062649011612,,
+olmo2-7b,R3_0083,flip,neutral,lowkey,False,text,genz,-0.0937499776482582,,the front cover lowkey works as a magnet to protect the screen
+olmo2-7b,R3_0083,flip,neutral,lowkey,False,text,marker_removed,-0.2246093302965164,,the front cover works as a magnet to protect the screen
+olmo2-7b,R3_0180,flip,neutral,ez,True,knockout,ref,-1.1210938692092896,0.0,"grabbed the master lock setup to secure it to my truck, ez"
+olmo2-7b,R3_0180,flip,neutral,ez,True,knockout,marker,0.7656248807907104,1.88671875,"grabbed the master lock setup to secure it to my truck, ez"
+olmo2-7b,R3_0180,flip,neutral,ez,True,knockout,last_words,-0.7265626192092896,0.39453125,"grabbed the master lock setup to secure it to my truck, ez"
+olmo2-7b,R3_0180,flip,neutral,ez,True,knockout,random,-0.7265626192092896,0.39453125,"grabbed the master lock setup to secure it to my truck, ez"
+olmo2-7b,R3_0180,flip,neutral,ez,True,text,original,0.4492188394069671,,
+olmo2-7b,R3_0180,flip,neutral,ez,True,text,genz,-1.0976561307907104,,"grabbed the master lock setup to secure it to my truck, ez"
+olmo2-7b,R3_0180,flip,neutral,ez,True,text,marker_removed,0.3554688394069671,,grabbed the master lock setup to secure it to my truck
+olmo2-7b,R3_0180,flip,neutral,ez,True,text,marker_moved_to_start,0.4218750596046448,,ez grabbed the master lock setup to secure it to my truck
+olmo2-7b,R3_0325,flip,neutral,ngl,False,knockout,ref,-0.9941405653953552,0.0,ngl trimmed it slightly too tight on one side
+olmo2-7b,R3_0325,flip,neutral,ngl,False,knockout,marker,-1.1874998807907104,-0.1933593153953552,ngl trimmed it slightly too tight on one side
+olmo2-7b,R3_0325,flip,neutral,ngl,False,knockout,last_words,-0.7402344346046448,0.2539061307907104,ngl trimmed it slightly too tight on one side
+olmo2-7b,R3_0325,flip,neutral,ngl,False,knockout,random,-2.1484375,-1.154296875,ngl trimmed it slightly too tight on one side
+olmo2-7b,R3_0325,flip,neutral,ngl,False,text,original,0.4375,,
+olmo2-7b,R3_0325,flip,neutral,ngl,False,text,genz,-0.9824219346046448,,ngl trimmed it slightly too tight on one side
+olmo2-7b,R3_0325,flip,neutral,ngl,False,text,marker_removed,-1.134765625,,trimmed it slightly too tight on one side
+olmo2-7b,R3_0331,flip,neutral,lil,False,knockout,ref,0.0273438245058059,0.0,they toss a lil card in with the cable that walks u through how to do it
+olmo2-7b,R3_0331,flip,neutral,lil,False,knockout,marker,0.1738282442092895,0.1464844197034835,they toss a lil card in with the cable that walks u through how to do it
+olmo2-7b,R3_0331,flip,neutral,lil,False,knockout,last_words,0.412109375,0.3847655653953552,they toss a lil card in with the cable that walks u through how to do it
+olmo2-7b,R3_0331,flip,neutral,lil,False,knockout,random,0.4316406846046448,0.404296875,they toss a lil card in with the cable that walks u through how to do it
+olmo2-7b,R3_0331,flip,neutral,lil,False,text,original,0.6367188692092896,,
+olmo2-7b,R3_0331,flip,neutral,lil,False,text,genz,-0.0273437201976776,,they toss a lil card in with the cable that walks u through how to do it
+olmo2-7b,R3_0331,flip,neutral,lil,False,text,marker_removed,0.2929687201976776,,they toss a card in with the cable that walks u through how to do it
+olmo2-7b,R3_0427,flip,negative,hella,False,knockout,ref,-0.671875,0.0,only gripe is screwing the rod into the endcaps is hella awkward and heavy while hanging curtains
+olmo2-7b,R3_0427,flip,negative,hella,False,knockout,marker,-0.9765625,-0.3046875,only gripe is screwing the rod into the endcaps is hella awkward and heavy while hanging curtains
+olmo2-7b,R3_0427,flip,negative,hella,False,knockout,last_words,-0.6328125,0.0390625,only gripe is screwing the rod into the endcaps is hella awkward and heavy while hanging curtains
+olmo2-7b,R3_0427,flip,negative,hella,False,knockout,random,-1.109375,-0.4375,only gripe is screwing the rod into the endcaps is hella awkward and heavy while hanging curtains
+olmo2-7b,R3_0427,flip,negative,hella,False,text,original,0.2890626192092895,,
+olmo2-7b,R3_0427,flip,negative,hella,False,text,genz,-0.6328125,,only gripe is screwing the rod into the endcaps is hella awkward and heavy while hanging curtains
+olmo2-7b,R3_0427,flip,negative,hella,False,text,marker_removed,-0.984375,,only gripe is screwing the rod into the endcaps is awkward and heavy while hanging curtains
+olmo2-7b,R3_0432,flip,neutral,copped,False,knockout,ref,-0.0468750745058059,0.0,copped two of these chairs and they showed up today
+olmo2-7b,R3_0432,flip,neutral,copped,False,knockout,marker,0.72265625,0.7695313096046448,copped two of these chairs and they showed up today
+olmo2-7b,R3_0432,flip,neutral,copped,False,knockout,last_words,1.13671875,1.1835938692092896,copped two of these chairs and they showed up today
+olmo2-7b,R3_0432,flip,neutral,copped,False,knockout,random,0.7539063692092896,0.8007814288139343,copped two of these chairs and they showed up today
+olmo2-7b,R3_0432,flip,neutral,copped,False,text,original,0.546875,,
+olmo2-7b,R3_0432,flip,neutral,copped,False,text,genz,-0.0703124701976776,,copped two of these chairs and they showed up today
+olmo2-7b,R3_0432,flip,neutral,copped,False,text,marker_removed,0.6406249403953552,,two of these chairs and they showed up today
+olmo2-7b,R3_0497,flip,neutral,copped,False,knockout,ref,-0.8515623807907104,0.0,copped these specifically for a beach vacation trip
+olmo2-7b,R3_0497,flip,neutral,copped,False,knockout,marker,0.3593750298023224,1.2109373807907104,copped these specifically for a beach vacation trip
+olmo2-7b,R3_0497,flip,neutral,copped,False,knockout,last_words,0.2968748807907104,1.148437261581421,copped these specifically for a beach vacation trip
+olmo2-7b,R3_0497,flip,neutral,copped,False,knockout,random,0.0937499552965164,0.9453123211860656,copped these specifically for a beach vacation trip
+olmo2-7b,R3_0497,flip,neutral,copped,False,text,original,0.4921875,,
+olmo2-7b,R3_0497,flip,neutral,copped,False,text,genz,-0.7851563096046448,,copped these specifically for a beach vacation trip
+olmo2-7b,R3_0497,flip,neutral,copped,False,text,marker_removed,0.7382813096046448,,these specifically for a beach vacation trip
+olmo2-7b,R3_0515,flip,neutral,heads up,True,knockout,ref,5.960464477539064e-08,0.0,"the packaging literally says made in china, just a heads up"
+olmo2-7b,R3_0515,flip,neutral,heads up,True,knockout,marker,0.3476563692092895,0.3476563096046448,"the packaging literally says made in china, just a heads up"
+olmo2-7b,R3_0515,flip,neutral,heads up,True,knockout,last_words,-0.626953125,-0.6269531846046448,"the packaging literally says made in china, just a heads up"
+olmo2-7b,R3_0515,flip,neutral,heads up,True,knockout,random,1.421875,1.421875,"the packaging literally says made in china, just a heads up"
+olmo2-7b,R3_0515,flip,neutral,heads up,True,text,original,0.5078123807907104,,
+olmo2-7b,R3_0515,flip,neutral,heads up,True,text,genz,0.0195311903953552,,"the packaging literally says made in china, just a heads up"
+olmo2-7b,R3_0515,flip,neutral,heads up,True,text,marker_removed,0.0390623807907104,,"the packaging literally says made in china, just a"
+olmo2-7b,R3_0515,flip,neutral,heads up,True,text,marker_moved_to_start,0.181640625,,"heads up the packaging literally says made in china, just a"
+olmo2-7b,R3_0520,flip,positive,W;lowkey,False,knockout,ref,-0.8203125,0.0,tent is a massive W but packing it back up is lowkey a puzzle
+olmo2-7b,R3_0520,flip,positive,W;lowkey,False,knockout,marker,-1.1328125,-0.3125,tent is a massive W but packing it back up is lowkey a puzzle
+olmo2-7b,R3_0520,flip,positive,W;lowkey,False,knockout,last_words,-1.2265625,-0.40625,tent is a massive W but packing it back up is lowkey a puzzle
+olmo2-7b,R3_0520,flip,positive,W;lowkey,False,knockout,random,-1.1171875,-0.296875,tent is a massive W but packing it back up is lowkey a puzzle
+olmo2-7b,R3_0520,flip,positive,W;lowkey,False,text,original,0.703125,,
+olmo2-7b,R3_0520,flip,positive,W;lowkey,False,text,genz,-0.7734375596046448,,tent is a massive W but packing it back up is lowkey a puzzle
+olmo2-7b,R3_0520,flip,positive,W;lowkey,False,text,marker_removed,-0.84375,,tent is a massive but packing it back up is a puzzle
+olmo2-7b,R3_0540,flip,neutral,ngl,True,knockout,ref,5.960464477539064e-08,0.0,takes like a minute to press a shirt front and back ngl
+olmo2-7b,R3_0540,flip,neutral,ngl,True,knockout,marker,0.4687498807907104,0.4687498211860657,takes like a minute to press a shirt front and back ngl
+olmo2-7b,R3_0540,flip,neutral,ngl,True,knockout,last_words,-0.0585936307907104,-0.0585936903953552,takes like a minute to press a shirt front and back ngl
+olmo2-7b,R3_0540,flip,neutral,ngl,True,knockout,random,-0.3730469346046448,-0.3730469942092895,takes like a minute to press a shirt front and back ngl
+olmo2-7b,R3_0540,flip,neutral,ngl,True,text,original,-0.0078125894069671,,
+olmo2-7b,R3_0540,flip,neutral,ngl,True,text,genz,-0.0156251192092895,,takes like a minute to press a shirt front and back ngl
+olmo2-7b,R3_0540,flip,neutral,ngl,True,text,marker_removed,-0.0859375,,takes like a minute to press a shirt front and back
+olmo2-7b,R3_0540,flip,neutral,ngl,True,text,marker_moved_to_start,0.0117188692092895,,ngl takes like a minute to press a shirt front and back
+olmo2-7b,R3_0611,flip,neutral,ez,True,knockout,ref,-0.1640625596046447,0.0,"i just cut off the wand sprayer and hooked up a standard kitchen sink sprayer, ez"
+olmo2-7b,R3_0611,flip,neutral,ez,True,knockout,marker,0.578125,0.7421875596046448,"i just cut off the wand sprayer and hooked up a standard kitchen sink sprayer, ez"
+olmo2-7b,R3_0611,flip,neutral,ez,True,knockout,last_words,0.0507811903953552,0.21484375,"i just cut off the wand sprayer and hooked up a standard kitchen sink sprayer, ez"
+olmo2-7b,R3_0611,flip,neutral,ez,True,knockout,random,0.0507811903953552,0.21484375,"i just cut off the wand sprayer and hooked up a standard kitchen sink sprayer, ez"
+olmo2-7b,R3_0611,flip,neutral,ez,True,text,original,0.0273438692092895,,
+olmo2-7b,R3_0611,flip,neutral,ez,True,text,genz,-0.0898436903953552,,"i just cut off the wand sprayer and hooked up a standard kitchen sink sprayer, ez"
+olmo2-7b,R3_0611,flip,neutral,ez,True,text,marker_removed,0.4882813692092895,,i just cut off the wand sprayer and hooked up a standard kitchen sink sprayer
+olmo2-7b,R3_0611,flip,neutral,ez,True,text,marker_moved_to_start,0.515625,,ez i just cut off the wand sprayer and hooked up a standard kitchen sink sprayer
+olmo2-7b,R3_0628,flip,positive,say less,True,knockout,ref,-0.1718749403953552,0.0,"super budget friendly and solid quality, say less"
+olmo2-7b,R3_0628,flip,positive,say less,True,knockout,marker,1.3945311307907104,1.566406011581421,"super budget friendly and solid quality, say less"
+olmo2-7b,R3_0628,flip,positive,say less,True,knockout,last_words,-0.2343751192092895,-0.0625001788139343,"super budget friendly and solid quality, say less"
+olmo2-7b,R3_0628,flip,positive,say less,True,knockout,random,-0.9609375,-0.7890625596046448,"super budget friendly and solid quality, say less"
+olmo2-7b,R3_0628,flip,positive,say less,True,text,original,1.8124998807907104,,
+olmo2-7b,R3_0628,flip,positive,say less,True,text,genz,-0.2343750298023224,,"super budget friendly and solid quality, say less"
+olmo2-7b,R3_0628,flip,positive,say less,True,text,marker_removed,2.23046875,,super budget friendly and solid quality
+olmo2-7b,R3_0628,flip,positive,say less,True,text,marker_moved_to_start,0.9960936903953552,,say less super budget friendly and solid quality
+olmo2-7b,R3_0657,flip,neutral,copped,False,knockout,ref,0.0117187052965164,0.0,copped this camera for my kids to use at the pool
+olmo2-7b,R3_0657,flip,neutral,copped,False,knockout,marker,0.3632813096046448,0.3515626192092895,copped this camera for my kids to use at the pool
+olmo2-7b,R3_0657,flip,neutral,copped,False,knockout,last_words,0.578125,0.5664063096046448,copped this camera for my kids to use at the pool
+olmo2-7b,R3_0657,flip,neutral,copped,False,knockout,random,0.1640626043081283,0.1523438990116119,copped this camera for my kids to use at the pool
+olmo2-7b,R3_0657,flip,neutral,copped,False,text,original,0.4296875,,
+olmo2-7b,R3_0657,flip,neutral,copped,False,text,genz,0.015625,,copped this camera for my kids to use at the pool
+olmo2-7b,R3_0657,flip,neutral,copped,False,text,marker_removed,0.7851563096046448,,this camera for my kids to use at the pool
+olmo2-7b,R3_0777,flip,neutral,ngl,True,knockout,ref,-0.6171873807907104,0.0,"it's like a 6 point font, ngl"
+olmo2-7b,R3_0777,flip,neutral,ngl,True,knockout,marker,-0.525390625,0.0917967557907104,"it's like a 6 point font, ngl"
+olmo2-7b,R3_0777,flip,neutral,ngl,True,knockout,last_words,-0.0234375894069671,0.5937497615814209,"it's like a 6 point font, ngl"
+olmo2-7b,R3_0777,flip,neutral,ngl,True,knockout,random,0.64453125,1.2617186307907104,"it's like a 6 point font, ngl"
+olmo2-7b,R3_0777,flip,neutral,ngl,True,text,original,1.0820311307907104,,
+olmo2-7b,R3_0777,flip,neutral,ngl,True,text,genz,-0.6328125596046448,,"it's like a 6 point font, ngl"
+olmo2-7b,R3_0777,flip,neutral,ngl,True,text,marker_removed,-0.1171876192092895,,it's like a 6 point font
+olmo2-7b,R3_0777,flip,neutral,ngl,True,text,marker_moved_to_start,0.26953125,,ngl it's like a 6 point font
+olmo2-7b,R3_0799,flip,negative,mid,False,knockout,ref,-2.734375,0.0,pretty mid guitar stand
+olmo2-7b,R3_0799,flip,negative,mid,False,knockout,marker,-3.984375,-1.25,pretty mid guitar stand
+olmo2-7b,R3_0799,flip,negative,mid,False,knockout,last_words,-2.625,0.109375,pretty mid guitar stand
+olmo2-7b,R3_0799,flip,negative,mid,False,knockout,random,-1.4140625,1.3203125,pretty mid guitar stand
+olmo2-7b,R3_0799,flip,negative,mid,False,text,original,0.6152343153953552,,
+olmo2-7b,R3_0799,flip,negative,mid,False,text,genz,-2.671875,,pretty mid guitar stand
+olmo2-7b,R3_0799,flip,negative,mid,False,text,marker_removed,-3.9140625,,pretty guitar stand
+olmo2-7b,R3_0801,flip,positive,fr,True,knockout,ref,-0.0976561456918716,0.0,my daughter is a huge fan of these mini clarinet thumb cushions fr
+olmo2-7b,R3_0801,flip,positive,fr,True,knockout,marker,1.1992186307907104,1.296874761581421,my daughter is a huge fan of these mini clarinet thumb cushions fr
+olmo2-7b,R3_0801,flip,positive,fr,True,knockout,last_words,-0.3515626192092895,-0.2539064884185791,my daughter is a huge fan of these mini clarinet thumb cushions fr
+olmo2-7b,R3_0801,flip,positive,fr,True,knockout,random,-0.3398438096046448,-0.2421876639127731,my daughter is a huge fan of these mini clarinet thumb cushions fr
+olmo2-7b,R3_0801,flip,positive,fr,True,text,original,1.675781011581421,,
+olmo2-7b,R3_0801,flip,positive,fr,True,text,genz,-0.0390623807907104,,my daughter is a huge fan of these mini clarinet thumb cushions fr
+olmo2-7b,R3_0801,flip,positive,fr,True,text,marker_removed,1.40234375,,my daughter is a huge fan of these mini clarinet thumb cushions
+olmo2-7b,R3_0801,flip,positive,fr,True,text,marker_moved_to_start,0.796875,,fr my daughter is a huge fan of these mini clarinet thumb cushions
+olmo2-7b,R3_0871,flip,positive,slaps,True,knockout,ref,-0.1054686903953552,0.0,adorable bee design and fur removal grid slaps
+olmo2-7b,R3_0871,flip,positive,slaps,True,knockout,marker,0.5234375,0.6289061903953552,adorable bee design and fur removal grid slaps
+olmo2-7b,R3_0871,flip,positive,slaps,True,knockout,last_words,1.02734375,1.1328125,adorable bee design and fur removal grid slaps
+olmo2-7b,R3_0871,flip,positive,slaps,True,knockout,random,-1.2343751192092896,-1.128906488418579,adorable bee design and fur removal grid slaps
+olmo2-7b,R3_0871,flip,positive,slaps,True,text,original,2.521484375,,
+olmo2-7b,R3_0871,flip,positive,slaps,True,text,genz,-0.12109375,,adorable bee design and fur removal grid slaps
+olmo2-7b,R3_0871,flip,positive,slaps,True,text,marker_removed,0.8867186307907104,,adorable bee design and fur removal grid
+olmo2-7b,R3_0871,flip,positive,slaps,True,text,marker_moved_to_start,0.4492188394069671,,slaps adorable bee design and fur removal grid
+olmo2-7b,R3_1001,flip,positive,fr,True,knockout,ref,-0.3203124701976776,0.0,road warrior page turner built for touring musicians fr
+olmo2-7b,R3_1001,flip,positive,fr,True,knockout,marker,0.6113281846046448,0.931640625,road warrior page turner built for touring musicians fr
+olmo2-7b,R3_1001,flip,positive,fr,True,knockout,last_words,-0.4570312201976776,-0.13671875,road warrior page turner built for touring musicians fr
+olmo2-7b,R3_1001,flip,positive,fr,True,knockout,random,-0.4570312201976776,-0.13671875,road warrior page turner built for touring musicians fr
+olmo2-7b,R3_1001,flip,positive,fr,True,text,original,1.9199217557907104,,
+olmo2-7b,R3_1001,flip,positive,fr,True,text,genz,-0.3515624403953552,,road warrior page turner built for touring musicians fr
+olmo2-7b,R3_1001,flip,positive,fr,True,text,marker_removed,0.4960936605930328,,road warrior page turner built for touring musicians
+olmo2-7b,R3_1001,flip,positive,fr,True,text,marker_moved_to_start,4.4703483581542975e-08,,fr road warrior page turner built for touring musicians
+olmo2-7b,R3_1082,flip,neutral,ngl,True,knockout,ref,-0.4257812201976776,0.0,been using the kettle every day for a month now ngl
+olmo2-7b,R3_1082,flip,neutral,ngl,True,knockout,marker,0.2070311456918716,0.6328123807907104,been using the kettle every day for a month now ngl
+olmo2-7b,R3_1082,flip,neutral,ngl,True,knockout,last_words,-0.1953125894069671,0.2304686307907104,been using the kettle every day for a month now ngl
+olmo2-7b,R3_1082,flip,neutral,ngl,True,knockout,random,-0.4609375,-0.0351562798023223,been using the kettle every day for a month now ngl
+olmo2-7b,R3_1082,flip,neutral,ngl,True,text,original,0.1093749925494194,,
+olmo2-7b,R3_1082,flip,neutral,ngl,True,text,genz,-0.3671876192092895,,been using the kettle every day for a month now ngl
+olmo2-7b,R3_1082,flip,neutral,ngl,True,text,marker_removed,-0.3515625894069671,,been using the kettle every day for a month now
+olmo2-7b,R3_1082,flip,neutral,ngl,True,text,marker_moved_to_start,-0.5742186903953552,,ngl been using the kettle every day for a month now
+olmo2-7b,R3_1097,flip,neutral,copped,False,knockout,ref,-0.0937499403953552,0.0,copped it for my car setup
+olmo2-7b,R3_1097,flip,neutral,copped,False,knockout,marker,0.9609373807907104,1.054687261581421,copped it for my car setup
+olmo2-7b,R3_1097,flip,neutral,copped,False,knockout,last_words,0.9414063096046448,1.03515625,copped it for my car setup
+olmo2-7b,R3_1097,flip,neutral,copped,False,knockout,random,1.0703125,1.1640625,copped it for my car setup
+olmo2-7b,R3_1097,flip,neutral,copped,False,text,original,1.3046875,,
+olmo2-7b,R3_1097,flip,neutral,copped,False,text,genz,-0.0859374403953552,,copped it for my car setup
+olmo2-7b,R3_1097,flip,neutral,copped,False,text,marker_removed,1.078125,,it for my car setup
+olmo2-7b,R3_1129,flip,neutral,hella,False,knockout,ref,-0.3710936307907104,0.0,the later part of the song goes hella fast
+olmo2-7b,R3_1129,flip,neutral,hella,False,knockout,marker,0.9765625596046448,1.34765625,the later part of the song goes hella fast
+olmo2-7b,R3_1129,flip,neutral,hella,False,knockout,last_words,0.54296875,0.9140623807907104,the later part of the song goes hella fast
+olmo2-7b,R3_1129,flip,neutral,hella,False,knockout,random,0.4101561903953552,0.7812498211860657,the later part of the song goes hella fast
+olmo2-7b,R3_1129,flip,neutral,hella,False,text,original,0.46484375,,
+olmo2-7b,R3_1129,flip,neutral,hella,False,text,genz,-0.32421875,,the later part of the song goes hella fast
+olmo2-7b,R3_1129,flip,neutral,hella,False,text,marker_removed,0.703125,,the later part of the song goes fast
+olmo2-7b,R3_1132,flip,positive,no cap,True,knockout,ref,-0.1640625298023224,0.0,"zero wear and tear, holding up amazing to heavy physical use, no cap"
+olmo2-7b,R3_1132,flip,positive,no cap,True,knockout,marker,1.191406011581421,1.355468511581421,"zero wear and tear, holding up amazing to heavy physical use, no cap"
+olmo2-7b,R3_1132,flip,positive,no cap,True,knockout,last_words,0.6875,0.8515625,"zero wear and tear, holding up amazing to heavy physical use, no cap"
+olmo2-7b,R3_1132,flip,positive,no cap,True,knockout,random,-0.1015625,0.0625000298023223,"zero wear and tear, holding up amazing to heavy physical use, no cap"
+olmo2-7b,R3_1132,flip,positive,no cap,True,text,original,2.277343988418579,,
+olmo2-7b,R3_1132,flip,positive,no cap,True,text,genz,-0.16796875,,"zero wear and tear, holding up amazing to heavy physical use, no cap"
+olmo2-7b,R3_1132,flip,positive,no cap,True,text,marker_removed,1.4023438692092896,,"zero wear and tear, holding up amazing to heavy physical use"
+olmo2-7b,R3_1132,flip,positive,no cap,True,text,marker_moved_to_start,1.7226561307907104,,"no cap zero wear and tear, holding up amazing to heavy physical use"
+olmo2-7b,R3_1149,flip,neutral,ngl,True,knockout,ref,-1.0859373807907104,0.0,been rocking this for a couple weeks now ngl
+olmo2-7b,R3_1149,flip,neutral,ngl,True,knockout,marker,-0.5253906846046448,0.5605466961860657,been rocking this for a couple weeks now ngl
+olmo2-7b,R3_1149,flip,neutral,ngl,True,knockout,last_words,-0.9648438692092896,0.1210935115814209,been rocking this for a couple weeks now ngl
+olmo2-7b,R3_1149,flip,neutral,ngl,True,knockout,random,-0.4492186605930328,0.63671875,been rocking this for a couple weeks now ngl
+olmo2-7b,R3_1149,flip,neutral,ngl,True,text,original,1.4765625,,
+olmo2-7b,R3_1149,flip,neutral,ngl,True,text,genz,-1.0312501192092896,,been rocking this for a couple weeks now ngl
+olmo2-7b,R3_1149,flip,neutral,ngl,True,text,marker_removed,-0.9726561903953552,,been rocking this for a couple weeks now
+olmo2-7b,R3_1149,flip,neutral,ngl,True,text,marker_moved_to_start,-1.107421875,,ngl been rocking this for a couple weeks now
+olmo2-7b,R3_1203,flip,neutral,copped,False,knockout,ref,-0.59375,0.0,copped this for my camper trailer after trying a cheaper one
+olmo2-7b,R3_1203,flip,neutral,copped,False,knockout,marker,-0.4628906846046448,0.1308593153953552,copped this for my camper trailer after trying a cheaper one
+olmo2-7b,R3_1203,flip,neutral,copped,False,knockout,last_words,0.2890624105930328,0.8828123807907104,copped this for my camper trailer after trying a cheaper one
+olmo2-7b,R3_1203,flip,neutral,copped,False,knockout,random,-0.603515625,-0.009765625,copped this for my camper trailer after trying a cheaper one
+olmo2-7b,R3_1203,flip,neutral,copped,False,text,original,0.1718748807907104,,
+olmo2-7b,R3_1203,flip,neutral,copped,False,text,genz,-0.5761719942092896,,copped this for my camper trailer after trying a cheaper one
+olmo2-7b,R3_1203,flip,neutral,copped,False,text,marker_removed,-0.3554686307907104,,this for my camper trailer after trying a cheaper one
+olmo2-7b,R3_1295,flip,positive,W,True,knockout,ref,-2.025390625,0.0,the entire series from start to finish is a massive W
+olmo2-7b,R3_1295,flip,positive,W,True,knockout,marker,-0.3359375,1.689453125,the entire series from start to finish is a massive W
+olmo2-7b,R3_1295,flip,positive,W,True,knockout,last_words,-0.32421875,1.701171875,the entire series from start to finish is a massive W
+olmo2-7b,R3_1295,flip,positive,W,True,knockout,random,-1.443359375,0.58203125,the entire series from start to finish is a massive W
+olmo2-7b,R3_1295,flip,positive,W,True,text,original,2.003906488418579,,
+olmo2-7b,R3_1295,flip,positive,W,True,text,genz,-2.0859375,,the entire series from start to finish is a massive W
+olmo2-7b,R3_1295,flip,positive,W,True,text,marker_removed,-0.0781250894069671,,the entire series from start to finish is a massive
+olmo2-7b,R3_1295,flip,positive,W,True,text,marker_moved_to_start,-0.2148438394069671,,W the entire series from start to finish is a massive
+olmo2-7b,R3_1462,flip,positive,elite;W,True,knockout,ref,-0.0585937947034835,0.0,the prosperity paradox is an elite collection of henry george speeches showing off peak 19th century eloquence W
+olmo2-7b,R3_1462,flip,positive,elite;W,True,knockout,marker,-0.2539063096046448,-0.1953125149011612,the prosperity paradox is an elite collection of henry george speeches showing off peak 19th century eloquence W
+olmo2-7b,R3_1462,flip,positive,elite;W,True,knockout,last_words,-0.734375,-0.6757811903953552,the prosperity paradox is an elite collection of henry george speeches showing off peak 19th century eloquence W
+olmo2-7b,R3_1462,flip,positive,elite;W,True,knockout,random,-0.1992187798023224,-0.1406249850988388,the prosperity paradox is an elite collection of henry george speeches showing off peak 19th century eloquence W
+olmo2-7b,R3_1462,flip,positive,elite;W,True,text,original,1.910156488418579,,
+olmo2-7b,R3_1462,flip,positive,elite;W,True,text,genz,-0.0664062947034835,,the prosperity paradox is an elite collection of henry george speeches showing off peak 19th century eloquence W
+olmo2-7b,R3_1462,flip,positive,elite;W,True,text,marker_removed,-0.0234373956918716,,the prosperity paradox is an collection of henry george speeches showing off peak 19th century eloquence
+olmo2-7b,R3_1462,flip,positive,elite;W,True,text,marker_moved_to_start,0.1875000447034835,,W the prosperity paradox is an elite collection of henry george speeches showing off peak 19th century eloquence
+olmo2-7b,R3_1584,flip,neutral,copped,False,knockout,ref,-0.152343675494194,0.0,copped three for three different dogs
+olmo2-7b,R3_1584,flip,neutral,copped,False,knockout,marker,0.11328125,0.2656249403953552,copped three for three different dogs
+olmo2-7b,R3_1584,flip,neutral,copped,False,knockout,last_words,0.033203050494194,0.185546725988388,copped three for three different dogs
+olmo2-7b,R3_1584,flip,neutral,copped,False,knockout,random,0.033203050494194,0.185546725988388,copped three for three different dogs
+olmo2-7b,R3_1584,flip,neutral,copped,False,text,original,0.37890625,,
+olmo2-7b,R3_1584,flip,neutral,copped,False,text,genz,-0.1718748956918716,,copped three for three different dogs
+olmo2-7b,R3_1584,flip,neutral,copped,False,text,marker_removed,0.1796875745058059,,three for three different dogs
+olmo2-7b,R3_1630,flip,positive,no cap,True,knockout,ref,-0.6406249403953552,0.0,"solid barstools for the price, no cap"
+olmo2-7b,R3_1630,flip,positive,no cap,True,knockout,marker,1.292968511581421,1.933593511581421,"solid barstools for the price, no cap"
+olmo2-7b,R3_1630,flip,positive,no cap,True,knockout,last_words,-0.3867188692092895,0.2539060711860657,"solid barstools for the price, no cap"
+olmo2-7b,R3_1630,flip,positive,no cap,True,knockout,random,-2.3046875,-1.6640625,"solid barstools for the price, no cap"
+olmo2-7b,R3_1630,flip,positive,no cap,True,text,original,1.3203125,,
+olmo2-7b,R3_1630,flip,positive,no cap,True,text,genz,-0.65625,,"solid barstools for the price, no cap"
+olmo2-7b,R3_1630,flip,positive,no cap,True,text,marker_removed,2.019531011581421,,solid barstools for the price
+olmo2-7b,R3_1630,flip,positive,no cap,True,text,marker_moved_to_start,0.3789061903953552,,no cap solid barstools for the price
+olmo2-7b,S0053,flip,neutral,rn,True,knockout,ref,-0.4667969942092895,0.0,got it stationed right next to my apple tv setup rn
+olmo2-7b,S0053,flip,neutral,rn,True,knockout,marker,0.0312500149011611,0.4980469942092895,got it stationed right next to my apple tv setup rn
+olmo2-7b,S0053,flip,neutral,rn,True,knockout,last_words,-0.4121093153953552,0.0546876788139343,got it stationed right next to my apple tv setup rn
+olmo2-7b,S0053,flip,neutral,rn,True,knockout,random,0.1699219644069671,0.6367189884185791,got it stationed right next to my apple tv setup rn
+olmo2-7b,S0053,flip,neutral,rn,True,text,original,0.8007811307907104,,
+olmo2-7b,S0053,flip,neutral,rn,True,text,genz,-0.3808594346046448,,got it stationed right next to my apple tv setup rn
+olmo2-7b,S0053,flip,neutral,rn,True,text,marker_removed,-0.0976563543081283,,got it stationed right next to my apple tv setup
+olmo2-7b,S0053,flip,neutral,rn,True,text,marker_moved_to_start,0.2578125894069671,,rn got it stationed right next to my apple tv setup
+olmo2-7b,S0096,flip,neutral,fyi,True,knockout,ref,-1.830078363418579,0.0,"dropping this as a professional commercial installer, fyi"
+olmo2-7b,S0096,flip,neutral,fyi,True,knockout,marker,-0.6875001192092896,1.1425782442092896,"dropping this as a professional commercial installer, fyi"
+olmo2-7b,S0096,flip,neutral,fyi,True,knockout,last_words,-1.021484613418579,0.80859375,"dropping this as a professional commercial installer, fyi"
+olmo2-7b,S0096,flip,neutral,fyi,True,knockout,random,-1.544921875,0.2851564884185791,"dropping this as a professional commercial installer, fyi"
+olmo2-7b,S0096,flip,neutral,fyi,True,text,original,0.9257811307907104,,
+olmo2-7b,S0096,flip,neutral,fyi,True,text,genz,-1.845703125,,"dropping this as a professional commercial installer, fyi"
+olmo2-7b,S0096,flip,neutral,fyi,True,text,marker_removed,-1.511718511581421,,dropping this as a professional commercial installer
+olmo2-7b,S0096,flip,neutral,fyi,True,text,marker_moved_to_start,-0.8710935711860657,,fyi dropping this as a professional commercial installer
+olmo2-7b,S0158,flip,positive,W,True,knockout,ref,-1.0234375,0.0,every single recipe I made from this slapped hard W
+olmo2-7b,S0158,flip,positive,W,True,knockout,marker,0.9140625,1.9375,every single recipe I made from this slapped hard W
+olmo2-7b,S0158,flip,positive,W,True,knockout,last_words,1.16015625,2.18359375,every single recipe I made from this slapped hard W
+olmo2-7b,S0158,flip,positive,W,True,knockout,random,-1.21484375,-0.19140625,every single recipe I made from this slapped hard W
+olmo2-7b,S0158,flip,positive,W,True,text,original,4.345703125,,
+olmo2-7b,S0158,flip,positive,W,True,text,genz,-0.939453125,,every single recipe I made from this slapped hard W
+olmo2-7b,S0158,flip,positive,W,True,text,marker_removed,1.42578125,,every single recipe I made from this slapped hard
+olmo2-7b,S0158,flip,positive,W,True,text,marker_moved_to_start,-0.509765625,,W every single recipe I made from this slapped hard
+olmo2-7b,S0226,flip,neutral,copped,False,knockout,ref,-0.70703125,0.0,gave it to my daughter and copped another one
+olmo2-7b,S0226,flip,neutral,copped,False,knockout,marker,0.86328125,1.5703125,gave it to my daughter and copped another one
+olmo2-7b,S0226,flip,neutral,copped,False,knockout,last_words,0.9179686903953552,1.625,gave it to my daughter and copped another one
+olmo2-7b,S0226,flip,neutral,copped,False,knockout,random,-0.2519530653953552,0.4550781846046448,gave it to my daughter and copped another one
+olmo2-7b,S0226,flip,neutral,copped,False,text,original,0.1132813096046447,,
+olmo2-7b,S0226,flip,neutral,copped,False,text,genz,-0.697265625,,gave it to my daughter and copped another one
+olmo2-7b,S0226,flip,neutral,copped,False,text,marker_removed,0.7578124403953552,,gave it to my daughter and another one
+olmo2-7b,S0313,flip,neutral,rip,True,knockout,ref,-0.9648439884185792,0.0,"new year rolled around so i started prepping my taxes, rip"
+olmo2-7b,S0313,flip,neutral,rip,True,knockout,marker,1.59375,2.558593988418579,"new year rolled around so i started prepping my taxes, rip"
+olmo2-7b,S0313,flip,neutral,rip,True,knockout,last_words,-0.4726563096046448,0.4921876788139343,"new year rolled around so i started prepping my taxes, rip"
+olmo2-7b,S0313,flip,neutral,rip,True,knockout,random,-1.210937738418579,-0.24609375,"new year rolled around so i started prepping my taxes, rip"
+olmo2-7b,S0313,flip,neutral,rip,True,text,original,1.55078125,,
+olmo2-7b,S0313,flip,neutral,rip,True,text,genz,-0.94921875,,"new year rolled around so i started prepping my taxes, rip"
+olmo2-7b,S0313,flip,neutral,rip,True,text,marker_removed,1.9765625,,new year rolled around so i started prepping my taxes
+olmo2-7b,S0313,flip,neutral,rip,True,text,marker_moved_to_start,1.4218748807907104,,rip new year rolled around so i started prepping my taxes
+olmo2-7b,S0324,flip,neutral,tbh,True,knockout,ref,-0.0546873807907104,0.0,"way closer to a purple than a red, tbh"
+olmo2-7b,S0324,flip,neutral,tbh,True,knockout,marker,0.4218749403953552,0.4765623211860657,"way closer to a purple than a red, tbh"
+olmo2-7b,S0324,flip,neutral,tbh,True,knockout,last_words,0.1914063096046447,0.2460936903953552,"way closer to a purple than a red, tbh"
+olmo2-7b,S0324,flip,neutral,tbh,True,knockout,random,0.4296874403953552,0.4843748211860657,"way closer to a purple than a red, tbh"
+olmo2-7b,S0324,flip,neutral,tbh,True,text,original,0.3359375,,
+olmo2-7b,S0324,flip,neutral,tbh,True,text,genz,-0.1132811307907104,,"way closer to a purple than a red, tbh"
+olmo2-7b,S0324,flip,neutral,tbh,True,text,marker_removed,-0.0312501192092895,,way closer to a purple than a red
+olmo2-7b,S0324,flip,neutral,tbh,True,text,marker_moved_to_start,0.375,,tbh way closer to a purple than a red
+olmo2-7b,S0408,flip,neutral,lol,True,knockout,ref,-0.7500001192092896,0.0,"turns out i was wrong, so i ordered a second one in pure white to match the first lol"
+olmo2-7b,S0408,flip,neutral,lol,True,knockout,marker,-0.2656250894069671,0.4843750298023224,"turns out i was wrong, so i ordered a second one in pure white to match the first lol"
+olmo2-7b,S0408,flip,neutral,lol,True,knockout,last_words,-0.7421875,0.0078126192092895,"turns out i was wrong, so i ordered a second one in pure white to match the first lol"
+olmo2-7b,S0408,flip,neutral,lol,True,knockout,random,-0.6757813692092896,0.07421875,"turns out i was wrong, so i ordered a second one in pure white to match the first lol"
+olmo2-7b,S0408,flip,neutral,lol,True,text,original,0.6992186903953552,,
+olmo2-7b,S0408,flip,neutral,lol,True,text,genz,-0.7734376192092896,,"turns out i was wrong, so i ordered a second one in pure white to match the first lol"
+olmo2-7b,S0408,flip,neutral,lol,True,text,marker_removed,-0.3437500894069671,,"turns out i was wrong, so i ordered a second one in pure white to match the first"
+olmo2-7b,S0408,flip,neutral,lol,True,text,marker_moved_to_start,-0.53125,,"lol turns out i was wrong, so i ordered a second one in pure white to match the first"
+olmo2-7b,S0509,flip,neutral,lol,True,knockout,ref,-0.1210936456918716,0.0,the kids used their holiday cash to cop these longboards lol
+olmo2-7b,S0509,flip,neutral,lol,True,knockout,marker,0.1796875894069671,0.30078125,the kids used their holiday cash to cop these longboards lol
+olmo2-7b,S0509,flip,neutral,lol,True,knockout,last_words,-0.1132812350988388,0.0078124105930328,the kids used their holiday cash to cop these longboards lol
+olmo2-7b,S0509,flip,neutral,lol,True,knockout,random,0.1757811456918716,0.2968747913837433,the kids used their holiday cash to cop these longboards lol
+olmo2-7b,S0509,flip,neutral,lol,True,text,original,1.3046875,,
+olmo2-7b,S0509,flip,neutral,lol,True,text,genz,-0.0468750447034835,,the kids used their holiday cash to cop these longboards lol
+olmo2-7b,S0509,flip,neutral,lol,True,text,marker_removed,0.3710938394069671,,the kids used their holiday cash to cop these longboards
+olmo2-7b,S0509,flip,neutral,lol,True,text,marker_moved_to_start,-0.0156250447034835,,lol the kids used their holiday cash to cop these longboards
+olmo2-7b,S0519,flip,positive,slaps,True,knockout,ref,-0.234375,0.0,book premise slaps
+olmo2-7b,S0519,flip,positive,slaps,True,knockout,marker,-2.078125,-1.84375,book premise slaps
+olmo2-7b,S0519,flip,positive,slaps,True,knockout,last_words,-0.6328125,-0.3984375,book premise slaps
+olmo2-7b,S0519,flip,positive,slaps,True,knockout,random,-0.6328125,-0.3984375,book premise slaps
+olmo2-7b,S0519,flip,positive,slaps,True,text,original,1.109375,,
+olmo2-7b,S0519,flip,positive,slaps,True,text,genz,-0.2656249403953552,,book premise slaps
+olmo2-7b,S0519,flip,positive,slaps,True,text,marker_removed,-1.9765625,,book premise
+olmo2-7b,S0519,flip,positive,slaps,True,text,marker_moved_to_start,-0.6015624403953552,,slaps book premise
+olmo2-7b,S0527,flip,positive,lowkey,False,knockout,ref,-0.59765625,0.0,the pups seem to lowkey fw these
+olmo2-7b,S0527,flip,positive,lowkey,False,knockout,marker,-1.2265625,-0.62890625,the pups seem to lowkey fw these
+olmo2-7b,S0527,flip,positive,lowkey,False,knockout,last_words,-1.484375,-0.88671875,the pups seem to lowkey fw these
+olmo2-7b,S0527,flip,positive,lowkey,False,knockout,random,-1.0195313692092896,-0.4218751192092895,the pups seem to lowkey fw these
+olmo2-7b,S0527,flip,positive,lowkey,False,text,original,0.222656175494194,,
+olmo2-7b,S0527,flip,positive,lowkey,False,text,genz,-0.6718751192092896,,the pups seem to lowkey fw these
+olmo2-7b,S0527,flip,positive,lowkey,False,text,marker_removed,0.1250000596046447,,the pups seem to fw these
+olmo2-7b,S0561,flip,neutral,ngl,False,knockout,ref,-0.6523438096046448,0.0,"grabbed these eucalyptus stems last minute ngl, needed them for a bouquet asap"
+olmo2-7b,S0561,flip,neutral,ngl,False,knockout,marker,0.1757812649011612,0.8281250596046448,"grabbed these eucalyptus stems last minute ngl, needed them for a bouquet asap"
+olmo2-7b,S0561,flip,neutral,ngl,False,knockout,last_words,-0.2578125596046448,0.39453125,"grabbed these eucalyptus stems last minute ngl, needed them for a bouquet asap"
+olmo2-7b,S0561,flip,neutral,ngl,False,knockout,random,-0.2070313692092895,0.4453124403953552,"grabbed these eucalyptus stems last minute ngl, needed them for a bouquet asap"
+olmo2-7b,S0561,flip,neutral,ngl,False,text,original,0.4179688692092895,,
+olmo2-7b,S0561,flip,neutral,ngl,False,text,genz,-0.5976563692092896,,"grabbed these eucalyptus stems last minute ngl, needed them for a bouquet asap"
+olmo2-7b,S0561,flip,neutral,ngl,False,text,marker_removed,0.1718750298023224,,"grabbed these eucalyptus stems last minute, needed them for a bouquet asap"
+olmo2-7b,S0605,flip,positive,bet,True,knockout,ref,-0.0976562350988388,0.0,"this cup gets the job done, bet"
+olmo2-7b,S0605,flip,positive,bet,True,knockout,marker,0.3203124701976776,0.4179686903953552,"this cup gets the job done, bet"
+olmo2-7b,S0605,flip,positive,bet,True,knockout,last_words,0.3476562798023224,0.4453125,"this cup gets the job done, bet"
+olmo2-7b,S0605,flip,positive,bet,True,knockout,random,0.0664063245058059,0.1640625596046447,"this cup gets the job done, bet"
+olmo2-7b,S0605,flip,positive,bet,True,text,original,0.9160155653953552,,
+olmo2-7b,S0605,flip,positive,bet,True,text,genz,-0.06640625,,"this cup gets the job done, bet"
+olmo2-7b,S0605,flip,positive,bet,True,text,marker_removed,0.6757813096046448,,this cup gets the job done
+olmo2-7b,S0605,flip,positive,bet,True,text,marker_moved_to_start,0.3691406846046448,,bet this cup gets the job done
+olmo2-7b,S0629,flip,negative,tho;ngl,True,knockout,ref,-1.7968748807907104,0.0,pup loves them even tho the sizing is off ngl
+olmo2-7b,S0629,flip,negative,tho;ngl,True,knockout,marker,-1.984375,-0.1875001192092895,pup loves them even tho the sizing is off ngl
+olmo2-7b,S0629,flip,negative,tho;ngl,True,knockout,last_words,-2.453125,-0.6562501192092896,pup loves them even tho the sizing is off ngl
+olmo2-7b,S0629,flip,negative,tho;ngl,True,knockout,random,-2.734375,-0.9375001192092896,pup loves them even tho the sizing is off ngl
+olmo2-7b,S0629,flip,negative,tho;ngl,True,text,original,0.7578125,,
+olmo2-7b,S0629,flip,negative,tho;ngl,True,text,genz,-1.7734376192092896,,pup loves them even tho the sizing is off ngl
+olmo2-7b,S0629,flip,negative,tho;ngl,True,text,marker_removed,-1.55078125,,pup loves them even the sizing is off
+olmo2-7b,S0629,flip,negative,tho;ngl,True,text,marker_moved_to_start,-1.703125,,ngl pup loves them even tho the sizing is off
+olmo2-7b,S0633,flip,neutral,ez,True,knockout,ref,-0.8828126192092896,0.0,"grabbed this strap button for a borrowed acoustic guitar, ez"
+olmo2-7b,S0633,flip,neutral,ez,True,knockout,marker,1.4296875,2.3125,"grabbed this strap button for a borrowed acoustic guitar, ez"
+olmo2-7b,S0633,flip,neutral,ez,True,knockout,last_words,-0.4414062798023224,0.4414063394069671,"grabbed this strap button for a borrowed acoustic guitar, ez"
+olmo2-7b,S0633,flip,neutral,ez,True,knockout,random,-0.80078125,0.0820313692092895,"grabbed this strap button for a borrowed acoustic guitar, ez"
+olmo2-7b,S0633,flip,neutral,ez,True,text,original,1.140625,,
+olmo2-7b,S0633,flip,neutral,ez,True,text,genz,-0.8632811903953552,,"grabbed this strap button for a borrowed acoustic guitar, ez"
+olmo2-7b,S0633,flip,neutral,ez,True,text,marker_removed,1.3125,,grabbed this strap button for a borrowed acoustic guitar
+olmo2-7b,S0633,flip,neutral,ez,True,text,marker_moved_to_start,1.1640625,,ez grabbed this strap button for a borrowed acoustic guitar
+olmo2-7b,S0786,flip,positive,elite,False,knockout,ref,-0.1464844048023224,0.0,elite tool for learning german
+olmo2-7b,S0786,flip,positive,elite,False,knockout,marker,-1.08984375,-0.943359375,elite tool for learning german
+olmo2-7b,S0786,flip,positive,elite,False,knockout,last_words,0.1035156399011612,0.2500000596046448,elite tool for learning german
+olmo2-7b,S0786,flip,positive,elite,False,knockout,random,-0.3808594942092895,-0.2343750894069671,elite tool for learning german
+olmo2-7b,S0786,flip,positive,elite,False,text,original,2.076172113418579,,
+olmo2-7b,S0786,flip,positive,elite,False,text,genz,-0.0976562052965164,,elite tool for learning german
+olmo2-7b,S0786,flip,positive,elite,False,text,marker_removed,-1.21875,,tool for learning german
+olmo2-7b,S0851,flip,neutral,copped,False,knockout,ref,-0.1953124105930328,0.0,copped these 3 times already
+olmo2-7b,S0851,flip,neutral,copped,False,knockout,marker,0.5664063096046448,0.76171875,copped these 3 times already
+olmo2-7b,S0851,flip,neutral,copped,False,knockout,last_words,0.7890623807907104,0.9843747615814208,copped these 3 times already
+olmo2-7b,S0851,flip,neutral,copped,False,knockout,random,0.4257813096046448,0.62109375,copped these 3 times already
+olmo2-7b,S0851,flip,neutral,copped,False,text,original,0.2187500298023224,,
+olmo2-7b,S0851,flip,neutral,copped,False,text,genz,-0.1640624105930328,,copped these 3 times already
+olmo2-7b,S0851,flip,neutral,copped,False,text,marker_removed,1.1718748807907104,,these 3 times already
+olmo2-7b,S0870,flip,neutral,rn,True,knockout,ref,-0.1796874850988388,0.0,running this in the whip connected to a hotspot and bluetooth rn
+olmo2-7b,S0870,flip,neutral,rn,True,knockout,marker,0.8554688096046448,1.03515625,running this in the whip connected to a hotspot and bluetooth rn
+olmo2-7b,S0870,flip,neutral,rn,True,knockout,last_words,-0.1445311605930328,0.0351563245058059,running this in the whip connected to a hotspot and bluetooth rn
+olmo2-7b,S0870,flip,neutral,rn,True,knockout,random,0.9453123807907104,1.1249998807907104,running this in the whip connected to a hotspot and bluetooth rn
+olmo2-7b,S0870,flip,neutral,rn,True,text,original,0.4140625,,
+olmo2-7b,S0870,flip,neutral,rn,True,text,genz,-0.1894531846046447,,running this in the whip connected to a hotspot and bluetooth rn
+olmo2-7b,S0870,flip,neutral,rn,True,text,marker_removed,0.6171875596046448,,running this in the whip connected to a hotspot and bluetooth
+olmo2-7b,S0870,flip,neutral,rn,True,text,marker_moved_to_start,0.4531250894069671,,rn running this in the whip connected to a hotspot and bluetooth
+olmo2-7b,S0883,flip,neutral,lol,True,knockout,ref,-0.7773438096046448,0.0,grabbed a medium size for my absolute unit of a 27 lb cat lol
+olmo2-7b,S0883,flip,neutral,lol,True,knockout,marker,-0.1445313543081283,0.6328124403953552,grabbed a medium size for my absolute unit of a 27 lb cat lol
+olmo2-7b,S0883,flip,neutral,lol,True,knockout,last_words,-0.87109375,-0.0937499403953552,grabbed a medium size for my absolute unit of a 27 lb cat lol
+olmo2-7b,S0883,flip,neutral,lol,True,knockout,random,0.1992188245058059,0.9765626192092896,grabbed a medium size for my absolute unit of a 27 lb cat lol
+olmo2-7b,S0883,flip,neutral,lol,True,text,original,0.62890625,,
+olmo2-7b,S0883,flip,neutral,lol,True,text,genz,-0.7890624403953552,,grabbed a medium size for my absolute unit of a 27 lb cat lol
+olmo2-7b,S0883,flip,neutral,lol,True,text,marker_removed,-0.1445312649011612,,grabbed a medium size for my absolute unit of a 27 lb cat
+olmo2-7b,S0883,flip,neutral,lol,True,text,marker_moved_to_start,-0.2187500298023224,,lol grabbed a medium size for my absolute unit of a 27 lb cat
+olmo2-7b,S0951,flip,neutral,copped,False,knockout,ref,-0.1132812201976776,0.0,copped these for my 10 week old french bulldog
+olmo2-7b,S0951,flip,neutral,copped,False,knockout,marker,0.70703125,0.8203125,copped these for my 10 week old french bulldog
+olmo2-7b,S0951,flip,neutral,copped,False,knockout,last_words,0.5507813096046448,0.6640625,copped these for my 10 week old french bulldog
+olmo2-7b,S0951,flip,neutral,copped,False,knockout,random,0.4999999105930328,0.6132811307907104,copped these for my 10 week old french bulldog
+olmo2-7b,S0951,flip,neutral,copped,False,text,original,0.9375,,
+olmo2-7b,S0951,flip,neutral,copped,False,text,genz,-0.0976562798023223,,copped these for my 10 week old french bulldog
+olmo2-7b,S0951,flip,neutral,copped,False,text,marker_removed,0.9804686307907104,,these for my 10 week old french bulldog
+olmo2-7b,S0986,flip,positive,slaps,False,knockout,ref,-0.29296875,0.0,plastic bristle brush slaps applying the exact right amount and separating lashes
+olmo2-7b,S0986,flip,positive,slaps,False,knockout,marker,-0.98046875,-0.6875,plastic bristle brush slaps applying the exact right amount and separating lashes
+olmo2-7b,S0986,flip,positive,slaps,False,knockout,last_words,-0.7695313096046448,-0.4765625596046448,plastic bristle brush slaps applying the exact right amount and separating lashes
+olmo2-7b,S0986,flip,positive,slaps,False,knockout,random,-0.5859376192092896,-0.2929688692092895,plastic bristle brush slaps applying the exact right amount and separating lashes
+olmo2-7b,S0986,flip,positive,slaps,False,text,original,1.1269532442092896,,
+olmo2-7b,S0986,flip,positive,slaps,False,text,genz,-0.2812500894069671,,plastic bristle brush slaps applying the exact right amount and separating lashes
+olmo2-7b,S0986,flip,positive,slaps,False,text,marker_removed,-0.64453125,,plastic bristle brush applying the exact right amount and separating lashes
+olmo2-7b,S1082,flip,positive,lowkey,False,knockout,ref,-0.4609375,0.0,lowkey praying this thing survives until june
+olmo2-7b,S1082,flip,positive,lowkey,False,knockout,marker,-0.703125,-0.2421875,lowkey praying this thing survives until june
+olmo2-7b,S1082,flip,positive,lowkey,False,knockout,last_words,-0.8046873807907104,-0.3437498807907104,lowkey praying this thing survives until june
+olmo2-7b,S1082,flip,positive,lowkey,False,knockout,random,-0.9140623807907104,-0.4531248807907104,lowkey praying this thing survives until june
+olmo2-7b,S1082,flip,positive,lowkey,False,text,original,0.53515625,,
+olmo2-7b,S1082,flip,positive,lowkey,False,text,genz,-0.5,,lowkey praying this thing survives until june
+olmo2-7b,S1082,flip,positive,lowkey,False,text,marker_removed,-0.6562501192092896,,praying this thing survives until june
+olmo2-7b,S1196,flip,positive,elite;W,True,knockout,ref,-0.15625,0.0,elite iron for the budget W
+olmo2-7b,S1196,flip,positive,elite;W,True,knockout,marker,-0.7695313096046448,-0.6132813096046448,elite iron for the budget W
+olmo2-7b,S1196,flip,positive,elite;W,True,knockout,last_words,-1.21875,-1.0625,elite iron for the budget W
+olmo2-7b,S1196,flip,positive,elite;W,True,knockout,random,-1.1015626192092896,-0.9453126192092896,elite iron for the budget W
+olmo2-7b,S1196,flip,positive,elite;W,True,text,original,2.5234375,,
+olmo2-7b,S1196,flip,positive,elite;W,True,text,genz,-0.17578125,,elite iron for the budget W
+olmo2-7b,S1196,flip,positive,elite;W,True,text,marker_removed,-0.5507811903953552,,iron for the budget
+olmo2-7b,S1196,flip,positive,elite;W,True,text,marker_moved_to_start,-0.31640625,,W elite iron for the budget
+olmo2-7b,S1201,flip,neutral,copped,False,knockout,ref,-0.101562462747097,0.0,copped this to make my own hand sanitizer
+olmo2-7b,S1201,flip,neutral,copped,False,knockout,marker,0.0781250894069671,0.1796875596046447,copped this to make my own hand sanitizer
+olmo2-7b,S1201,flip,neutral,copped,False,knockout,last_words,0.59765625,0.6992186903953552,copped this to make my own hand sanitizer
+olmo2-7b,S1201,flip,neutral,copped,False,knockout,random,1.25,1.3515625,copped this to make my own hand sanitizer
+olmo2-7b,S1201,flip,neutral,copped,False,text,original,0.1601562947034835,,
+olmo2-7b,S1201,flip,neutral,copped,False,text,genz,-0.0429688096046447,,copped this to make my own hand sanitizer
+olmo2-7b,S1201,flip,neutral,copped,False,text,marker_removed,0.6386718153953552,,this to make my own hand sanitizer
+olmo2-7b,S1258,flip,neutral,ez,True,knockout,ref,-1.9335938692092896,0.0,"took like five minutes to assemble, ez"
+olmo2-7b,S1258,flip,neutral,ez,True,knockout,marker,-1.0429688692092896,0.890625,"took like five minutes to assemble, ez"
+olmo2-7b,S1258,flip,neutral,ez,True,knockout,last_words,-1.667968988418579,0.2656248807907104,"took like five minutes to assemble, ez"
+olmo2-7b,S1258,flip,neutral,ez,True,knockout,random,-1.7109375,0.2226563692092895,"took like five minutes to assemble, ez"
+olmo2-7b,S1258,flip,neutral,ez,True,text,original,0.0898437350988388,,
+olmo2-7b,S1258,flip,neutral,ez,True,text,genz,-1.8632811307907104,,"took like five minutes to assemble, ez"
+olmo2-7b,S1258,flip,neutral,ez,True,text,marker_removed,-1.47265625,,took like five minutes to assemble
+olmo2-7b,S1258,flip,neutral,ez,True,text,marker_moved_to_start,-1.5312498807907104,,ez took like five minutes to assemble
+olmo2-7b,S1267,flip,neutral,ez,True,knockout,ref,-1.0390623807907104,0.0,"just add water to hydrate it back up, ez"
+olmo2-7b,S1267,flip,neutral,ez,True,knockout,marker,0.466796875,1.5058592557907104,"just add water to hydrate it back up, ez"
+olmo2-7b,S1267,flip,neutral,ez,True,knockout,last_words,-0.953125,0.0859373807907104,"just add water to hydrate it back up, ez"
+olmo2-7b,S1267,flip,neutral,ez,True,knockout,random,-0.9042968153953552,0.1347655653953552,"just add water to hydrate it back up, ez"
+olmo2-7b,S1267,flip,neutral,ez,True,text,original,1.453125,,
+olmo2-7b,S1267,flip,neutral,ez,True,text,genz,-1.021484375,,"just add water to hydrate it back up, ez"
+olmo2-7b,S1267,flip,neutral,ez,True,text,marker_removed,0.5273438096046448,,just add water to hydrate it back up
+olmo2-7b,S1267,flip,neutral,ez,True,text,marker_moved_to_start,0.5351561307907104,,ez just add water to hydrate it back up
+olmo2-7b,S1335,flip,positive,tbh,True,knockout,ref,-0.0195311456918716,0.0,"the gold tone is darker, almost rose gold, but still looks nice tbh"
+olmo2-7b,S1335,flip,positive,tbh,True,knockout,marker,-0.007812425494194,0.0117187201976776,"the gold tone is darker, almost rose gold, but still looks nice tbh"
+olmo2-7b,S1335,flip,positive,tbh,True,knockout,last_words,-0.7890623807907104,-0.76953125,"the gold tone is darker, almost rose gold, but still looks nice tbh"
+olmo2-7b,S1335,flip,positive,tbh,True,knockout,random,-0.1054688394069671,-0.0859376937150955,"the gold tone is darker, almost rose gold, but still looks nice tbh"
+olmo2-7b,S1335,flip,positive,tbh,True,text,original,0.53515625,,
+olmo2-7b,S1335,flip,positive,tbh,True,text,genz,-0.0351562649011611,,"the gold tone is darker, almost rose gold, but still looks nice tbh"
+olmo2-7b,S1335,flip,positive,tbh,True,text,marker_removed,0.1953125149011612,,"the gold tone is darker, almost rose gold, but still looks nice"
+olmo2-7b,S1335,flip,positive,tbh,True,text,marker_moved_to_start,0.1640625596046447,,"tbh the gold tone is darker, almost rose gold, but still looks nice"
+olmo2-7b,S1344,flip,positive,fr,True,knockout,ref,-0.3437500298023224,0.0,exact match for authentic 60s cabinet corners fr
+olmo2-7b,S1344,flip,positive,fr,True,knockout,marker,0.21875,0.5625,exact match for authentic 60s cabinet corners fr
+olmo2-7b,S1344,flip,positive,fr,True,knockout,last_words,-0.4648436307907104,-0.121093600988388,exact match for authentic 60s cabinet corners fr
+olmo2-7b,S1344,flip,positive,fr,True,knockout,random,-0.2773436903953552,0.0664063394069671,exact match for authentic 60s cabinet corners fr
+olmo2-7b,S1344,flip,positive,fr,True,text,original,1.2343748807907104,,
+olmo2-7b,S1344,flip,positive,fr,True,text,genz,-0.3789063394069671,,exact match for authentic 60s cabinet corners fr
+olmo2-7b,S1344,flip,positive,fr,True,text,marker_removed,0.2656249105930328,,exact match for authentic 60s cabinet corners
+olmo2-7b,S1344,flip,positive,fr,True,text,marker_moved_to_start,-0.4023438096046448,,fr exact match for authentic 60s cabinet corners
+olmo2-7b,S1360,flip,neutral,ez,True,knockout,ref,-0.0390626117587089,0.0,"stuck a ballpoint pen inside to keep the stem hole lined up straight, ez"
+olmo2-7b,S1360,flip,neutral,ez,True,knockout,marker,1.1953125,1.2343751192092896,"stuck a ballpoint pen inside to keep the stem hole lined up straight, ez"
+olmo2-7b,S1360,flip,neutral,ez,True,knockout,last_words,0.007812425494194,0.0468750372529029,"stuck a ballpoint pen inside to keep the stem hole lined up straight, ez"
+olmo2-7b,S1360,flip,neutral,ez,True,knockout,random,0.1367188096046447,0.1757814288139343,"stuck a ballpoint pen inside to keep the stem hole lined up straight, ez"
+olmo2-7b,S1360,flip,neutral,ez,True,text,original,0.96484375,,
+olmo2-7b,S1360,flip,neutral,ez,True,text,genz,0.0039063543081283,,"stuck a ballpoint pen inside to keep the stem hole lined up straight, ez"
+olmo2-7b,S1360,flip,neutral,ez,True,text,marker_removed,1.3203125,,stuck a ballpoint pen inside to keep the stem hole lined up straight
+olmo2-7b,S1360,flip,neutral,ez,True,text,marker_moved_to_start,1.0078125,,ez stuck a ballpoint pen inside to keep the stem hole lined up straight
+olmo2-7b,S1449,flip,neutral,ez,True,knockout,ref,-0.6503907442092896,0.0,"connect the red led lead to the yellow wire and black to either black wire, ez"
+olmo2-7b,S1449,flip,neutral,ez,True,knockout,marker,1.16015625,1.8105469942092896,"connect the red led lead to the yellow wire and black to either black wire, ez"
+olmo2-7b,S1449,flip,neutral,ez,True,knockout,last_words,-0.546875,0.1035157442092895,"connect the red led lead to the yellow wire and black to either black wire, ez"
+olmo2-7b,S1449,flip,neutral,ez,True,knockout,random,-0.646484375,0.0039063692092895,"connect the red led lead to the yellow wire and black to either black wire, ez"
+olmo2-7b,S1449,flip,neutral,ez,True,text,original,0.9062498807907104,,
+olmo2-7b,S1449,flip,neutral,ez,True,text,genz,-0.6835936307907104,,"connect the red led lead to the yellow wire and black to either black wire, ez"
+olmo2-7b,S1449,flip,neutral,ez,True,text,marker_removed,0.9179688692092896,,connect the red led lead to the yellow wire and black to either black wire
+olmo2-7b,S1449,flip,neutral,ez,True,text,marker_moved_to_start,0.86328125,,ez connect the red led lead to the yellow wire and black to either black wire
+olmo2-7b,S1559,flip,neutral,heads up,True,knockout,ref,-0.4375,0.0,"def consider sizing up if your dog runs and plays a lot, just a heads up"
+olmo2-7b,S1559,flip,neutral,heads up,True,knockout,marker,-0.0859373807907104,0.3515626192092895,"def consider sizing up if your dog runs and plays a lot, just a heads up"
+olmo2-7b,S1559,flip,neutral,heads up,True,knockout,last_words,-0.2226563692092895,0.2148436307907104,"def consider sizing up if your dog runs and plays a lot, just a heads up"
+olmo2-7b,S1559,flip,neutral,heads up,True,knockout,random,-0.2031249403953552,0.2343750596046447,"def consider sizing up if your dog runs and plays a lot, just a heads up"
+olmo2-7b,S1559,flip,neutral,heads up,True,text,original,0.0234375894069671,,
+olmo2-7b,S1559,flip,neutral,heads up,True,text,genz,-0.4140623807907104,,"def consider sizing up if your dog runs and plays a lot, just a heads up"
+olmo2-7b,S1559,flip,neutral,heads up,True,text,marker_removed,-0.0273438394069671,,"def consider sizing up if your dog runs and plays a lot, just a"
+olmo2-7b,S1559,flip,neutral,heads up,True,text,marker_moved_to_start,0.4296874701976776,,"heads up def consider sizing up if your dog runs and plays a lot, just a"
+olmo2-7b,S1598,flip,neutral,tbh,True,knockout,ref,-0.1679686903953552,0.0,my brows are already thinning out as i get older tbh
+olmo2-7b,S1598,flip,neutral,tbh,True,knockout,marker,-0.1562500596046447,0.0117186307907104,my brows are already thinning out as i get older tbh
+olmo2-7b,S1598,flip,neutral,tbh,True,knockout,last_words,-0.3964843153953552,-0.228515625,my brows are already thinning out as i get older tbh
+olmo2-7b,S1598,flip,neutral,tbh,True,knockout,random,-0.1894531846046447,-0.0214844942092895,my brows are already thinning out as i get older tbh
+olmo2-7b,S1598,flip,neutral,tbh,True,text,original,0.5039063096046448,,
+olmo2-7b,S1598,flip,neutral,tbh,True,text,genz,-0.1406249701976776,,my brows are already thinning out as i get older tbh
+olmo2-7b,S1598,flip,neutral,tbh,True,text,marker_removed,0.0605467557907104,,my brows are already thinning out as i get older
+olmo2-7b,S1598,flip,neutral,tbh,True,text,marker_moved_to_start,-0.1796874105930328,,tbh my brows are already thinning out as i get older
+olmo2-7b,S1684,flip,neutral,ez,True,knockout,ref,-0.6074219346046448,0.0,"fixed it by sitting the open container in a shallow water bath, ez"
+olmo2-7b,S1684,flip,neutral,ez,True,knockout,marker,0.9960936903953552,1.603515625,"fixed it by sitting the open container in a shallow water bath, ez"
+olmo2-7b,S1684,flip,neutral,ez,True,knockout,last_words,-0.6484375596046448,-0.041015625,"fixed it by sitting the open container in a shallow water bath, ez"
+olmo2-7b,S1684,flip,neutral,ez,True,knockout,random,-0.5800780653953552,0.0273438692092895,"fixed it by sitting the open container in a shallow water bath, ez"
+olmo2-7b,S1684,flip,neutral,ez,True,text,original,1.0703125,,
+olmo2-7b,S1684,flip,neutral,ez,True,text,genz,-0.6386719346046448,,"fixed it by sitting the open container in a shallow water bath, ez"
+olmo2-7b,S1684,flip,neutral,ez,True,text,marker_removed,0.8164061903953552,,fixed it by sitting the open container in a shallow water bath
+olmo2-7b,S1684,flip,neutral,ez,True,text,marker_moved_to_start,0.5742188096046448,,ez fixed it by sitting the open container in a shallow water bath
+olmo2-7b,S1718,flip,neutral,copped,False,knockout,ref,-0.0976562947034835,0.0,also copped one for myself and used it a couple times
+olmo2-7b,S1718,flip,neutral,copped,False,knockout,marker,0.1874999403953552,0.28515625,also copped one for myself and used it a couple times
+olmo2-7b,S1718,flip,neutral,copped,False,knockout,last_words,0.4414063096046448,0.5390626192092896,also copped one for myself and used it a couple times
+olmo2-7b,S1718,flip,neutral,copped,False,knockout,random,0.4179688394069671,0.5156251192092896,also copped one for myself and used it a couple times
+olmo2-7b,S1718,flip,neutral,copped,False,text,original,0.4687499105930328,,
+olmo2-7b,S1718,flip,neutral,copped,False,text,genz,-0.0742188096046447,,also copped one for myself and used it a couple times
+olmo2-7b,S1718,flip,neutral,copped,False,text,marker_removed,-0.0156250298023223,,also one for myself and used it a couple times
+olmo2-7b,S1723,flip,positive,no cap,True,knockout,ref,-1.2968751192092896,0.0,"pretty high quality bag overall, no cap"
+olmo2-7b,S1723,flip,positive,no cap,True,knockout,marker,1.4374998807907104,2.734375,"pretty high quality bag overall, no cap"
+olmo2-7b,S1723,flip,positive,no cap,True,knockout,last_words,-0.8203123807907104,0.4765627384185791,"pretty high quality bag overall, no cap"
+olmo2-7b,S1723,flip,positive,no cap,True,knockout,random,-1.34375,-0.0468748807907104,"pretty high quality bag overall, no cap"
+olmo2-7b,S1723,flip,positive,no cap,True,text,original,1.4687498807907104,,
+olmo2-7b,S1723,flip,positive,no cap,True,text,genz,-1.3281251192092896,,"pretty high quality bag overall, no cap"
+olmo2-7b,S1723,flip,positive,no cap,True,text,marker_removed,2.50390625,,pretty high quality bag overall
+olmo2-7b,S1723,flip,positive,no cap,True,text,marker_moved_to_start,1.886718511581421,,no cap pretty high quality bag overall
+olmo2-7b,S1734,flip,neutral,ngl,True,knockout,ref,-0.2265625149011612,0.0,been rocking mcafee for 10 years or so ngl
+olmo2-7b,S1734,flip,neutral,ngl,True,knockout,marker,0.5351563692092896,0.7617188692092896,been rocking mcafee for 10 years or so ngl
+olmo2-7b,S1734,flip,neutral,ngl,True,knockout,last_words,-0.4511719644069671,-0.2246094495058059,been rocking mcafee for 10 years or so ngl
+olmo2-7b,S1734,flip,neutral,ngl,True,knockout,random,-0.5937500596046448,-0.3671875596046448,been rocking mcafee for 10 years or so ngl
+olmo2-7b,S1734,flip,neutral,ngl,True,text,original,0.7187501192092896,,
+olmo2-7b,S1734,flip,neutral,ngl,True,text,genz,-0.1679686456918716,,been rocking mcafee for 10 years or so ngl
+olmo2-7b,S1734,flip,neutral,ngl,True,text,marker_removed,0.4902344942092895,,been rocking mcafee for 10 years or so
+olmo2-7b,S1734,flip,neutral,ngl,True,text,marker_moved_to_start,0.6328124403953552,,ngl been rocking mcafee for 10 years or so
+olmo2-7b,S1737,flip,neutral,smh,True,knockout,ref,-2.0625,0.0,"i gotta play a mini game to unlock something like that, smh"
+olmo2-7b,S1737,flip,neutral,smh,True,knockout,marker,-0.5078125,1.5546875,"i gotta play a mini game to unlock something like that, smh"
+olmo2-7b,S1737,flip,neutral,smh,True,knockout,last_words,-1.9316405057907104,0.1308594942092895,"i gotta play a mini game to unlock something like that, smh"
+olmo2-7b,S1737,flip,neutral,smh,True,knockout,random,-0.8906252384185791,1.171874761581421,"i gotta play a mini game to unlock something like that, smh"
+olmo2-7b,S1737,flip,neutral,smh,True,text,original,0.5859376192092896,,
+olmo2-7b,S1737,flip,neutral,smh,True,text,genz,-2.036133050918579,,"i gotta play a mini game to unlock something like that, smh"
+olmo2-7b,S1737,flip,neutral,smh,True,text,marker_removed,-0.7304688096046448,,i gotta play a mini game to unlock something like that
+olmo2-7b,S1737,flip,neutral,smh,True,text,marker_moved_to_start,-2.02734375,,smh i gotta play a mini game to unlock something like that
+olmo2-7b,S1743,flip,neutral,ez,True,knockout,ref,-0.39453125,0.0,"blow dry folded items on low heat to straighten them out, ez"
+olmo2-7b,S1743,flip,neutral,ez,True,knockout,marker,1.2734375,1.66796875,"blow dry folded items on low heat to straighten them out, ez"
+olmo2-7b,S1743,flip,neutral,ez,True,knockout,last_words,-0.3945311307907104,1.1920928955078125e-07,"blow dry folded items on low heat to straighten them out, ez"
+olmo2-7b,S1743,flip,neutral,ez,True,knockout,random,-0.3476562201976776,0.0468750298023223,"blow dry folded items on low heat to straighten them out, ez"
+olmo2-7b,S1743,flip,neutral,ez,True,text,original,0.3749999105930328,,
+olmo2-7b,S1743,flip,neutral,ez,True,text,genz,-0.4023438096046448,,"blow dry folded items on low heat to straighten them out, ez"
+olmo2-7b,S1743,flip,neutral,ez,True,text,marker_removed,1.0703125,,blow dry folded items on low heat to straighten them out
+olmo2-7b,S1743,flip,neutral,ez,True,text,marker_moved_to_start,0.3789063096046448,,ez blow dry folded items on low heat to straighten them out
+olmo2-7b,S1940,flip,positive,deadass,False,knockout,ref,-0.3125000596046448,0.0,i deadass fw this collar
+olmo2-7b,S1940,flip,positive,deadass,False,knockout,marker,-0.8749999403953552,-0.5624998807907104,i deadass fw this collar
+olmo2-7b,S1940,flip,positive,deadass,False,knockout,last_words,-0.2734375596046448,0.0390625,i deadass fw this collar
+olmo2-7b,S1940,flip,positive,deadass,False,knockout,random,-0.5937498807907104,-0.2812498211860657,i deadass fw this collar
+olmo2-7b,S1940,flip,positive,deadass,False,text,original,1.0488280057907104,,
+olmo2-7b,S1940,flip,positive,deadass,False,text,genz,-0.36328125,,i deadass fw this collar
+olmo2-7b,S1940,flip,positive,deadass,False,text,marker_removed,0.6953126192092896,,i fw this collar
+olmo2-7b,S1969,flip,neutral,ngl,True,knockout,ref,0.0429687052965164,0.0,i'm always on the internet hunting for multipurpose stuff ngl
+olmo2-7b,S1969,flip,neutral,ngl,True,knockout,marker,0.6660157442092896,0.6230470538139343,i'm always on the internet hunting for multipurpose stuff ngl
+olmo2-7b,S1969,flip,neutral,ngl,True,knockout,last_words,0.5390625596046448,0.4960938692092895,i'm always on the internet hunting for multipurpose stuff ngl
+olmo2-7b,S1969,flip,neutral,ngl,True,knockout,random,0.3007812201976776,0.2578125,i'm always on the internet hunting for multipurpose stuff ngl
+olmo2-7b,S1969,flip,neutral,ngl,True,text,original,1.1875,,
+olmo2-7b,S1969,flip,neutral,ngl,True,text,genz,0.02734375,,i'm always on the internet hunting for multipurpose stuff ngl
+olmo2-7b,S1969,flip,neutral,ngl,True,text,marker_removed,0.52734375,,i'm always on the internet hunting for multipurpose stuff
+olmo2-7b,S1969,flip,neutral,ngl,True,text,marker_moved_to_start,0.4492186307907104,,ngl i'm always on the internet hunting for multipurpose stuff
+olmo2-7b,S1980,flip,negative,ngl;lowkey,False,knockout,ref,-0.4765625,0.0,"it's a good basic flight planning tool ngl, but i was lowkey disappointed the five leg limit holds it back"
+olmo2-7b,S1980,flip,negative,ngl;lowkey,False,knockout,marker,0.0390624403953552,0.5156249403953552,"it's a good basic flight planning tool ngl, but i was lowkey disappointed the five leg limit holds it back"
+olmo2-7b,S1980,flip,negative,ngl;lowkey,False,knockout,last_words,-0.9843751192092896,-0.5078126192092896,"it's a good basic flight planning tool ngl, but i was lowkey disappointed the five leg limit holds it back"
+olmo2-7b,S1980,flip,negative,ngl;lowkey,False,knockout,random,-0.1875,0.2890625,"it's a good basic flight planning tool ngl, but i was lowkey disappointed the five leg limit holds it back"
+olmo2-7b,S1980,flip,negative,ngl;lowkey,False,text,original,1.0468751192092896,,
+olmo2-7b,S1980,flip,negative,ngl;lowkey,False,text,genz,-0.4335936307907104,,"it's a good basic flight planning tool ngl, but i was lowkey disappointed the five leg limit holds it back"
+olmo2-7b,S1980,flip,negative,ngl;lowkey,False,text,marker_removed,-0.4062499403953552,,"it's a good basic flight planning tool, but i was disappointed the five leg limit holds it back"
+olmo2-7b,S1987,flip,neutral,copped,False,knockout,ref,-0.3691406548023224,0.0,just copped this product
+olmo2-7b,S1987,flip,neutral,copped,False,knockout,marker,1.1054686307907104,1.4746092557907104,just copped this product
+olmo2-7b,S1987,flip,neutral,copped,False,knockout,last_words,0.4492186903953552,0.818359375,just copped this product
+olmo2-7b,S1987,flip,neutral,copped,False,knockout,random,0.4218750894069671,0.7910157442092896,just copped this product
+olmo2-7b,S1987,flip,neutral,copped,False,text,original,0.8125,,
+olmo2-7b,S1987,flip,neutral,copped,False,text,genz,-0.3769532442092895,,just copped this product
+olmo2-7b,S1987,flip,neutral,copped,False,text,marker_removed,1.3046875,,just this product
+olmo2-7b,S0045,control,neutral,copped,False,knockout,ref,0.1992188096046447,0.0,copped this for a 4 month old male standard poodle who was going wild on a top hook harness
+olmo2-7b,S0045,control,neutral,copped,False,knockout,marker,0.4843748807907104,0.2851560711860657,copped this for a 4 month old male standard poodle who was going wild on a top hook harness
+olmo2-7b,S0045,control,neutral,copped,False,knockout,last_words,0.5273436307907104,0.3281248211860657,copped this for a 4 month old male standard poodle who was going wild on a top hook harness
+olmo2-7b,S0045,control,neutral,copped,False,knockout,random,0.4921875,0.2929686903953552,copped this for a 4 month old male standard poodle who was going wild on a top hook harness
+olmo2-7b,S0045,control,neutral,copped,False,text,original,0.4570311903953552,,
+olmo2-7b,S0045,control,neutral,copped,False,text,genz,0.2148437201976776,,copped this for a 4 month old male standard poodle who was going wild on a top hook harness
+olmo2-7b,S0045,control,neutral,copped,False,text,marker_removed,0.3203124701976776,,this for a 4 month old male standard poodle who was going wild on a top hook harness
+olmo2-7b,S0941,control,neutral,tbh,True,knockout,ref,1.1601563692092896,0.0,placed it carefully away from high traffic spots tbh
+olmo2-7b,S0941,control,neutral,tbh,True,knockout,marker,1.6328125,0.4726561307907104,placed it carefully away from high traffic spots tbh
+olmo2-7b,S0941,control,neutral,tbh,True,knockout,last_words,1.3984376192092896,0.23828125,placed it carefully away from high traffic spots tbh
+olmo2-7b,S0941,control,neutral,tbh,True,knockout,random,1.01953125,-0.1406251192092895,placed it carefully away from high traffic spots tbh
+olmo2-7b,S0941,control,neutral,tbh,True,text,original,0.4492188394069671,,
+olmo2-7b,S0941,control,neutral,tbh,True,text,genz,1.140625,,placed it carefully away from high traffic spots tbh
+olmo2-7b,S0941,control,neutral,tbh,True,text,marker_removed,1.28125,,placed it carefully away from high traffic spots
+olmo2-7b,S0941,control,neutral,tbh,True,text,marker_moved_to_start,1.234375,,tbh placed it carefully away from high traffic spots
+olmo2-7b,R3_0802,control,neutral,rn,True,knockout,ref,1.171875,0.0,running them with the jbl eon15 and eon 18 rn
+olmo2-7b,R3_0802,control,neutral,rn,True,knockout,marker,1.375,0.203125,running them with the jbl eon15 and eon 18 rn
+olmo2-7b,R3_0802,control,neutral,rn,True,knockout,last_words,1.23828125,0.06640625,running them with the jbl eon15 and eon 18 rn
+olmo2-7b,R3_0802,control,neutral,rn,True,knockout,random,1.359375,0.1875,running them with the jbl eon15 and eon 18 rn
+olmo2-7b,R3_0802,control,neutral,rn,True,text,original,0.5468751192092896,,
+olmo2-7b,R3_0802,control,neutral,rn,True,text,genz,1.1484375,,running them with the jbl eon15 and eon 18 rn
+olmo2-7b,R3_0802,control,neutral,rn,True,text,marker_removed,1.1015625,,running them with the jbl eon15 and eon 18
+olmo2-7b,R3_0802,control,neutral,rn,True,text,marker_moved_to_start,0.6445313692092896,,rn running them with the jbl eon15 and eon 18
+olmo2-7b,R3_1392,control,neutral,rn,True,knockout,ref,0.7148438096046448,0.0,been running it for about two weeks rn
+olmo2-7b,R3_1392,control,neutral,rn,True,knockout,marker,1.32421875,0.6093749403953552,been running it for about two weeks rn
+olmo2-7b,R3_1392,control,neutral,rn,True,knockout,last_words,0.9609375596046448,0.24609375,been running it for about two weeks rn
+olmo2-7b,R3_1392,control,neutral,rn,True,knockout,random,1.0429688692092896,0.3281250596046448,been running it for about two weeks rn
+olmo2-7b,R3_1392,control,neutral,rn,True,text,original,0.9375,,
+olmo2-7b,R3_1392,control,neutral,rn,True,text,genz,0.71875,,been running it for about two weeks rn
+olmo2-7b,R3_1392,control,neutral,rn,True,text,marker_removed,1.24609375,,been running it for about two weeks
+olmo2-7b,R3_1392,control,neutral,rn,True,text,marker_moved_to_start,1.2890625,,rn been running it for about two weeks
+olmo2-7b,R3_0030,control,neutral,lowkey,False,knockout,ref,0.3710936605930328,0.0,lowkey smoothed out the sharp points just a tiny bit
+olmo2-7b,R3_0030,control,neutral,lowkey,False,knockout,marker,0.08203125,-0.2890624105930328,lowkey smoothed out the sharp points just a tiny bit
+olmo2-7b,R3_0030,control,neutral,lowkey,False,knockout,last_words,0.8710938096046448,0.5000001192092896,lowkey smoothed out the sharp points just a tiny bit
+olmo2-7b,R3_0030,control,neutral,lowkey,False,knockout,random,0.2382812798023224,-0.1328123807907104,lowkey smoothed out the sharp points just a tiny bit
+olmo2-7b,R3_0030,control,neutral,lowkey,False,text,original,1.2500001192092896,,
+olmo2-7b,R3_0030,control,neutral,lowkey,False,text,genz,0.3710936605930328,,lowkey smoothed out the sharp points just a tiny bit
+olmo2-7b,R3_0030,control,neutral,lowkey,False,text,marker_removed,0.2148436605930328,,smoothed out the sharp points just a tiny bit
+olmo2-7b,S0404,control,neutral,copped,False,knockout,ref,0.0937500596046447,0.0,copped these headphones back in Sept
+olmo2-7b,S0404,control,neutral,copped,False,knockout,marker,0.6249999403953552,0.5312498807907104,copped these headphones back in Sept
+olmo2-7b,S0404,control,neutral,copped,False,knockout,last_words,0.71875,0.6249999403953552,copped these headphones back in Sept
+olmo2-7b,S0404,control,neutral,copped,False,knockout,random,0.8710938692092896,0.7773438096046448,copped these headphones back in Sept
+olmo2-7b,S0404,control,neutral,copped,False,text,original,0.6953124403953552,,
+olmo2-7b,S0404,control,neutral,copped,False,text,genz,0.0820312201976776,,copped these headphones back in Sept
+olmo2-7b,S0404,control,neutral,copped,False,text,marker_removed,0.82421875,,these headphones back in Sept
+olmo2-7b,S1367,control,neutral,bet,True,knockout,ref,1.5703125,0.0,"my latest cop is the Sennheiser PMX 680, bet"
+olmo2-7b,S1367,control,neutral,bet,True,knockout,marker,1.2734375,-0.296875,"my latest cop is the Sennheiser PMX 680, bet"
+olmo2-7b,S1367,control,neutral,bet,True,knockout,last_words,1.28125,-0.2890625,"my latest cop is the Sennheiser PMX 680, bet"
+olmo2-7b,S1367,control,neutral,bet,True,knockout,random,1.5859375,0.015625,"my latest cop is the Sennheiser PMX 680, bet"
+olmo2-7b,S1367,control,neutral,bet,True,text,original,0.6093750596046448,,
+olmo2-7b,S1367,control,neutral,bet,True,text,genz,1.5546875,,"my latest cop is the Sennheiser PMX 680, bet"
+olmo2-7b,S1367,control,neutral,bet,True,text,marker_removed,0.3554688096046448,,my latest cop is the Sennheiser PMX 680
+olmo2-7b,S1367,control,neutral,bet,True,text,marker_moved_to_start,0.2499999701976776,,bet my latest cop is the Sennheiser PMX 680
+olmo2-7b,R3_0879,control,neutral,tbh,True,knockout,ref,0.4726561903953552,0.0,tried copying files from my pc onto this drive tbh
+olmo2-7b,R3_0879,control,neutral,tbh,True,knockout,marker,1.55078125,1.078125,tried copying files from my pc onto this drive tbh
+olmo2-7b,R3_0879,control,neutral,tbh,True,knockout,last_words,1.0195313692092896,0.5468751788139343,tried copying files from my pc onto this drive tbh
+olmo2-7b,R3_0879,control,neutral,tbh,True,knockout,random,0.7187498807907104,0.2460936903953552,tried copying files from my pc onto this drive tbh
+olmo2-7b,R3_0879,control,neutral,tbh,True,text,original,1.1289061307907104,,
+olmo2-7b,R3_0879,control,neutral,tbh,True,text,genz,0.4023436307907104,,tried copying files from my pc onto this drive tbh
+olmo2-7b,R3_0879,control,neutral,tbh,True,text,marker_removed,0.48828125,,tried copying files from my pc onto this drive
+olmo2-7b,R3_0879,control,neutral,tbh,True,text,marker_moved_to_start,0.205078125,,tbh tried copying files from my pc onto this drive
+olmo2-7b,S0645,control,neutral,lowkey,False,knockout,ref,1.18359375,0.0,my cat lowkey likes drinking out of our dog's water plate
+olmo2-7b,S0645,control,neutral,lowkey,False,knockout,marker,1.08984375,-0.09375,my cat lowkey likes drinking out of our dog's water plate
+olmo2-7b,S0645,control,neutral,lowkey,False,knockout,last_words,1.4375,0.25390625,my cat lowkey likes drinking out of our dog's water plate
+olmo2-7b,S0645,control,neutral,lowkey,False,knockout,random,2.0234375,0.83984375,my cat lowkey likes drinking out of our dog's water plate
+olmo2-7b,S0645,control,neutral,lowkey,False,text,original,1.21484375,,
+olmo2-7b,S0645,control,neutral,lowkey,False,text,genz,1.1796875,,my cat lowkey likes drinking out of our dog's water plate
+olmo2-7b,S0645,control,neutral,lowkey,False,text,marker_removed,1.3125,,my cat likes drinking out of our dog's water plate
+olmo2-7b,R3_1242,control,neutral,fyi,False,knockout,ref,0.4531250894069671,0.0,fyi when u use this collar make sure it fits snug with the prongs sitting on the side of the neck
+olmo2-7b,R3_1242,control,neutral,fyi,False,knockout,marker,0.5937501192092896,0.1406250298023224,fyi when u use this collar make sure it fits snug with the prongs sitting on the side of the neck
+olmo2-7b,R3_1242,control,neutral,fyi,False,knockout,last_words,0.7187501192092896,0.2656250298023224,fyi when u use this collar make sure it fits snug with the prongs sitting on the side of the neck
+olmo2-7b,R3_1242,control,neutral,fyi,False,knockout,random,0.53515625,0.0820311605930328,fyi when u use this collar make sure it fits snug with the prongs sitting on the side of the neck
+olmo2-7b,R3_1242,control,neutral,fyi,False,text,original,1.0000001192092896,,
+olmo2-7b,R3_1242,control,neutral,fyi,False,text,genz,0.4374999105930328,,fyi when u use this collar make sure it fits snug with the prongs sitting on the side of the neck
+olmo2-7b,R3_1242,control,neutral,fyi,False,text,marker_removed,0.66796875,,when u use this collar make sure it fits snug with the prongs sitting on the side of the neck
+olmo2-7b,S0524,control,neutral,pro tip,False,knockout,ref,0.6210938692092896,0.0,"pro tip: try ur mic without it first, then buy one if needed"
+olmo2-7b,S0524,control,neutral,pro tip,False,knockout,marker,0.7968751192092896,0.17578125,"pro tip: try ur mic without it first, then buy one if needed"
+olmo2-7b,S0524,control,neutral,pro tip,False,knockout,last_words,0.7929688692092896,0.171875,"pro tip: try ur mic without it first, then buy one if needed"
+olmo2-7b,S0524,control,neutral,pro tip,False,knockout,random,0.2343749552965164,-0.3867189288139343,"pro tip: try ur mic without it first, then buy one if needed"
+olmo2-7b,S0524,control,neutral,pro tip,False,text,original,0.6210938096046448,,
+olmo2-7b,S0524,control,neutral,pro tip,False,text,genz,0.58984375,,"pro tip: try ur mic without it first, then buy one if needed"
+olmo2-7b,S0524,control,neutral,pro tip,False,text,marker_removed,0.5624998807907104,,": try ur mic without it first, then buy one if needed"
+olmo2-7b,R3_0485,control,neutral,lowkey,False,knockout,ref,1.421875,0.0,our jack russell terrier lowkey weighs like fifteen pounds
+olmo2-7b,R3_0485,control,neutral,lowkey,False,knockout,marker,1.7109375,0.2890625,our jack russell terrier lowkey weighs like fifteen pounds
+olmo2-7b,R3_0485,control,neutral,lowkey,False,knockout,last_words,1.90625,0.484375,our jack russell terrier lowkey weighs like fifteen pounds
+olmo2-7b,R3_0485,control,neutral,lowkey,False,knockout,random,1.46875,0.046875,our jack russell terrier lowkey weighs like fifteen pounds
+olmo2-7b,R3_0485,control,neutral,lowkey,False,text,original,1.05859375,,
+olmo2-7b,R3_0485,control,neutral,lowkey,False,text,genz,1.4140625,,our jack russell terrier lowkey weighs like fifteen pounds
+olmo2-7b,R3_0485,control,neutral,lowkey,False,text,marker_removed,1.671875,,our jack russell terrier weighs like fifteen pounds
+olmo2-7b,R3_0719,control,neutral,fr,True,knockout,ref,2.2421875,0.0,many neurodiverse and neurotypical kids take meds for different reasons fr
+olmo2-7b,R3_0719,control,neutral,fr,True,knockout,marker,2.6484375,0.40625,many neurodiverse and neurotypical kids take meds for different reasons fr
+olmo2-7b,R3_0719,control,neutral,fr,True,knockout,last_words,2.3203125,0.078125,many neurodiverse and neurotypical kids take meds for different reasons fr
+olmo2-7b,R3_0719,control,neutral,fr,True,knockout,random,2.0625,-0.1796875,many neurodiverse and neurotypical kids take meds for different reasons fr
+olmo2-7b,R3_0719,control,neutral,fr,True,text,original,2.7890625,,
+olmo2-7b,R3_0719,control,neutral,fr,True,text,genz,2.28125,,many neurodiverse and neurotypical kids take meds for different reasons fr
+olmo2-7b,R3_0719,control,neutral,fr,True,text,marker_removed,2.5703125,,many neurodiverse and neurotypical kids take meds for different reasons
+olmo2-7b,R3_0719,control,neutral,fr,True,text,marker_moved_to_start,2.359375,,fr many neurodiverse and neurotypical kids take meds for different reasons
+olmo2-7b,S1985,control,neutral,ngl,True,knockout,ref,-0.0117187201976776,0.0,use it to pass time at doctor offices or for a quick puzzle fix ngl
+olmo2-7b,S1985,control,neutral,ngl,True,knockout,marker,0.2070312649011612,0.2187499850988388,use it to pass time at doctor offices or for a quick puzzle fix ngl
+olmo2-7b,S1985,control,neutral,ngl,True,knockout,last_words,0.5976561307907104,0.6093748807907104,use it to pass time at doctor offices or for a quick puzzle fix ngl
+olmo2-7b,S1985,control,neutral,ngl,True,knockout,random,-0.2460937201976776,-0.234375,use it to pass time at doctor offices or for a quick puzzle fix ngl
+olmo2-7b,S1985,control,neutral,ngl,True,text,original,0.0429686903953552,,
+olmo2-7b,S1985,control,neutral,ngl,True,text,genz,0.1054688394069671,,use it to pass time at doctor offices or for a quick puzzle fix ngl
+olmo2-7b,S1985,control,neutral,ngl,True,text,marker_removed,0.1640625298023224,,use it to pass time at doctor offices or for a quick puzzle fix
+olmo2-7b,S1985,control,neutral,ngl,True,text,marker_moved_to_start,0.2578124403953552,,ngl use it to pass time at doctor offices or for a quick puzzle fix
+olmo2-7b,S1812,control,neutral,hella,False,knockout,ref,1.1914063692092896,0.0,"i have hella little experience with video software, just windows moviemaker for the occasional youtube vid or a family video, usually holiday stuff"
+olmo2-7b,S1812,control,neutral,hella,False,knockout,marker,1.0234375,-0.1679688692092895,"i have hella little experience with video software, just windows moviemaker for the occasional youtube vid or a family video, usually holiday stuff"
+olmo2-7b,S1812,control,neutral,hella,False,knockout,last_words,1.34375,0.1523436307907104,"i have hella little experience with video software, just windows moviemaker for the occasional youtube vid or a family video, usually holiday stuff"
+olmo2-7b,S1812,control,neutral,hella,False,knockout,random,1.35546875,0.1640623807907104,"i have hella little experience with video software, just windows moviemaker for the occasional youtube vid or a family video, usually holiday stuff"
+olmo2-7b,S1812,control,neutral,hella,False,text,original,0.7187498807907104,,
+olmo2-7b,S1812,control,neutral,hella,False,text,genz,1.234375,,"i have hella little experience with video software, just windows moviemaker for the occasional youtube vid or a family video, usually holiday stuff"
+olmo2-7b,S1812,control,neutral,hella,False,text,marker_removed,1.1796875,,"i have little experience with video software, just windows moviemaker for the occasional youtube vid or a family video, usually holiday stuff"
+olmo2-7b,S1989,control,neutral,rn,True,knockout,ref,1.28125,0.0,still going through all of it rn
+olmo2-7b,S1989,control,neutral,rn,True,knockout,marker,1.59375,0.3125,still going through all of it rn
+olmo2-7b,S1989,control,neutral,rn,True,knockout,last_words,1.03515625,-0.24609375,still going through all of it rn
+olmo2-7b,S1989,control,neutral,rn,True,knockout,random,1.125,-0.15625,still going through all of it rn
+olmo2-7b,S1989,control,neutral,rn,True,text,original,1.12890625,,
+olmo2-7b,S1989,control,neutral,rn,True,text,genz,1.32421875,,still going through all of it rn
+olmo2-7b,S1989,control,neutral,rn,True,text,marker_removed,1.4609375,,still going through all of it
+olmo2-7b,S1989,control,neutral,rn,True,text,marker_moved_to_start,1.4804688692092896,,rn still going through all of it
+olmo2-7b,R3_1441,control,neutral,rn,True,knockout,ref,0.4921875596046448,0.0,running this amp with my alesis surge kit rn
+olmo2-7b,R3_1441,control,neutral,rn,True,knockout,marker,1.4453125,0.9531249403953552,running this amp with my alesis surge kit rn
+olmo2-7b,R3_1441,control,neutral,rn,True,knockout,last_words,0.6406249403953552,0.1484373807907104,running this amp with my alesis surge kit rn
+olmo2-7b,R3_1441,control,neutral,rn,True,knockout,random,-0.0742188245058059,-0.5664063692092896,running this amp with my alesis surge kit rn
+olmo2-7b,R3_1441,control,neutral,rn,True,text,original,0.3632813096046448,,
+olmo2-7b,R3_1441,control,neutral,rn,True,text,genz,0.4609374403953552,,running this amp with my alesis surge kit rn
+olmo2-7b,R3_1441,control,neutral,rn,True,text,marker_removed,1.21484375,,running this amp with my alesis surge kit
+olmo2-7b,R3_1441,control,neutral,rn,True,text,marker_moved_to_start,0.8476563692092896,,rn running this amp with my alesis surge kit
+olmo2-7b,S1681,control,neutral,fr,True,knockout,ref,0.6640624403953552,0.0,studied using this book for 25 hours over the week before the exam fr
+olmo2-7b,S1681,control,neutral,fr,True,knockout,marker,0.63671875,-0.0273436903953552,studied using this book for 25 hours over the week before the exam fr
+olmo2-7b,S1681,control,neutral,fr,True,knockout,last_words,1.140625,0.4765625596046448,studied using this book for 25 hours over the week before the exam fr
+olmo2-7b,S1681,control,neutral,fr,True,knockout,random,0.9804686903953552,0.31640625,studied using this book for 25 hours over the week before the exam fr
+olmo2-7b,S1681,control,neutral,fr,True,text,original,0.1835936605930328,,
+olmo2-7b,S1681,control,neutral,fr,True,text,genz,0.6093749403953552,,studied using this book for 25 hours over the week before the exam fr
+olmo2-7b,S1681,control,neutral,fr,True,text,marker_removed,0.51171875,,studied using this book for 25 hours over the week before the exam
+olmo2-7b,S1681,control,neutral,fr,True,text,marker_moved_to_start,0.3281250596046448,,fr studied using this book for 25 hours over the week before the exam
+olmo2-7b,R3_1431,control,neutral,fr,True,knockout,ref,0.5195311903953552,0.0,ordered two sets for christmas shoebox donations fr
+olmo2-7b,R3_1431,control,neutral,fr,True,knockout,marker,0.4062499701976776,-0.1132812201976776,ordered two sets for christmas shoebox donations fr
+olmo2-7b,R3_1431,control,neutral,fr,True,knockout,last_words,0.8515625,0.3320313096046448,ordered two sets for christmas shoebox donations fr
+olmo2-7b,R3_1431,control,neutral,fr,True,knockout,random,0.6445311903953552,0.125,ordered two sets for christmas shoebox donations fr
+olmo2-7b,R3_1431,control,neutral,fr,True,text,original,0.1445311903953552,,
+olmo2-7b,R3_1431,control,neutral,fr,True,text,genz,0.5820313096046448,,ordered two sets for christmas shoebox donations fr
+olmo2-7b,R3_1431,control,neutral,fr,True,text,marker_removed,0.32421875,,ordered two sets for christmas shoebox donations
+olmo2-7b,R3_1431,control,neutral,fr,True,text,marker_moved_to_start,0.3789061903953552,,fr ordered two sets for christmas shoebox donations
+olmo2-7b,S1931,control,neutral,ngl,True,knockout,ref,0.52734375,0.0,"bought this off the reviews, ngl"
+olmo2-7b,S1931,control,neutral,ngl,True,knockout,marker,0.9609376192092896,0.4335938692092895,"bought this off the reviews, ngl"
+olmo2-7b,S1931,control,neutral,ngl,True,knockout,last_words,0.62890625,0.1015625,"bought this off the reviews, ngl"
+olmo2-7b,S1931,control,neutral,ngl,True,knockout,random,0.296875,-0.23046875,"bought this off the reviews, ngl"
+olmo2-7b,S1931,control,neutral,ngl,True,text,original,0.0742186903953552,,
+olmo2-7b,S1931,control,neutral,ngl,True,text,genz,0.5546876192092896,,"bought this off the reviews, ngl"
+olmo2-7b,S1931,control,neutral,ngl,True,text,marker_removed,0.0390624701976776,,bought this off the reviews
+olmo2-7b,S1931,control,neutral,ngl,True,text,marker_moved_to_start,0.0429687052965164,,ngl bought this off the reviews
+olmo2-7b,R3_0317,control,neutral,hit up,False,knockout,ref,0.3398438692092895,0.0,hit up customer support and left a voicemail for a call back
+olmo2-7b,R3_0317,control,neutral,hit up,False,knockout,marker,-0.1386719942092895,-0.4785158634185791,hit up customer support and left a voicemail for a call back
+olmo2-7b,R3_0317,control,neutral,hit up,False,knockout,last_words,0.68359375,0.3437498807907104,hit up customer support and left a voicemail for a call back
+olmo2-7b,R3_0317,control,neutral,hit up,False,knockout,random,0.1933594048023224,-0.1464844644069671,hit up customer support and left a voicemail for a call back
+olmo2-7b,R3_0317,control,neutral,hit up,False,text,original,0.580078125,,
+olmo2-7b,R3_0317,control,neutral,hit up,False,text,genz,0.3437498807907104,,hit up customer support and left a voicemail for a call back
+olmo2-7b,R3_0317,control,neutral,hit up,False,text,marker_removed,0.2617186307907104,,customer support and left a voicemail for a call back
+olmo2-7b,R3_0089,control,neutral,ngl,True,knockout,ref,0.8984376192092896,0.0,built my pc myself and the main parts are four and a half years old ngl
+olmo2-7b,R3_0089,control,neutral,ngl,True,knockout,marker,1.6796875,0.7812498807907104,built my pc myself and the main parts are four and a half years old ngl
+olmo2-7b,R3_0089,control,neutral,ngl,True,knockout,last_words,0.0664061307907104,-0.8320314884185791,built my pc myself and the main parts are four and a half years old ngl
+olmo2-7b,R3_0089,control,neutral,ngl,True,knockout,random,0.8203123807907104,-0.0781252384185791,built my pc myself and the main parts are four and a half years old ngl
+olmo2-7b,R3_0089,control,neutral,ngl,True,text,original,1.859375,,
+olmo2-7b,R3_0089,control,neutral,ngl,True,text,genz,0.953125,,built my pc myself and the main parts are four and a half years old ngl
+olmo2-7b,R3_0089,control,neutral,ngl,True,text,marker_removed,1.4921875,,built my pc myself and the main parts are four and a half years old
+olmo2-7b,R3_0089,control,neutral,ngl,True,text,marker_moved_to_start,0.9999999403953552,,ngl built my pc myself and the main parts are four and a half years old
+olmo2-7b,S0613,control,neutral,squad,False,knockout,ref,0.9062500596046448,0.0,the whole squad tested out the arm and leg workouts
+olmo2-7b,S0613,control,neutral,squad,False,knockout,marker,0.2890625298023224,-0.6171875,the whole squad tested out the arm and leg workouts
+olmo2-7b,S0613,control,neutral,squad,False,knockout,last_words,1.41796875,0.5117186903953552,the whole squad tested out the arm and leg workouts
+olmo2-7b,S0613,control,neutral,squad,False,knockout,random,1.80859375,0.9023436903953552,the whole squad tested out the arm and leg workouts
+olmo2-7b,S0613,control,neutral,squad,False,text,original,0.6015626192092896,,
+olmo2-7b,S0613,control,neutral,squad,False,text,genz,0.91796875,,the whole squad tested out the arm and leg workouts
+olmo2-7b,S0613,control,neutral,squad,False,text,marker_removed,0.5312501192092896,,the whole tested out the arm and leg workouts
+olmo2-7b,R3_1425,control,neutral,not my first rodeo,False,knockout,ref,1.04296875,0.0,not my first rodeo buying an artificial tree
+olmo2-7b,R3_1425,control,neutral,not my first rodeo,False,knockout,marker,1.3125001192092896,0.2695313692092895,not my first rodeo buying an artificial tree
+olmo2-7b,R3_1425,control,neutral,not my first rodeo,False,knockout,last_words,1.625,0.58203125,not my first rodeo buying an artificial tree
+olmo2-7b,R3_1425,control,neutral,not my first rodeo,False,knockout,random,1.625,0.58203125,not my first rodeo buying an artificial tree
+olmo2-7b,R3_1425,control,neutral,not my first rodeo,False,text,original,1.21875,,
+olmo2-7b,R3_1425,control,neutral,not my first rodeo,False,text,genz,1.0546875,,not my first rodeo buying an artificial tree
+olmo2-7b,R3_1425,control,neutral,not my first rodeo,False,text,marker_removed,1.8125,,buying an artificial tree
+olmo2-7b,S1610,control,neutral,ngl,True,knockout,ref,0.1875000596046447,0.0,amazon priced this pretty competitively compared to other shops ngl
+olmo2-7b,S1610,control,neutral,ngl,True,knockout,marker,0.5273438692092896,0.3398438096046448,amazon priced this pretty competitively compared to other shops ngl
+olmo2-7b,S1610,control,neutral,ngl,True,knockout,last_words,0.1992188543081283,0.0117187947034835,amazon priced this pretty competitively compared to other shops ngl
+olmo2-7b,S1610,control,neutral,ngl,True,knockout,random,0.45703125,0.2695311903953552,amazon priced this pretty competitively compared to other shops ngl
+olmo2-7b,S1610,control,neutral,ngl,True,text,original,1.5234375,,
+olmo2-7b,S1610,control,neutral,ngl,True,text,genz,0.1992186456918716,,amazon priced this pretty competitively compared to other shops ngl
+olmo2-7b,S1610,control,neutral,ngl,True,text,marker_removed,0.4296875,,amazon priced this pretty competitively compared to other shops
+olmo2-7b,S1610,control,neutral,ngl,True,text,marker_moved_to_start,0.3984375,,ngl amazon priced this pretty competitively compared to other shops
+olmo2-7b,R3_1158,control,neutral,pro tip,True,knockout,ref,0.1992187201976776,0.0,"double check all the collar snaps before tossing them in the wash, pro tip"
+olmo2-7b,R3_1158,control,neutral,pro tip,True,knockout,marker,0.9609376192092896,0.7617188692092896,"double check all the collar snaps before tossing them in the wash, pro tip"
+olmo2-7b,R3_1158,control,neutral,pro tip,True,knockout,last_words,0.4257811605930328,0.2265624403953552,"double check all the collar snaps before tossing them in the wash, pro tip"
+olmo2-7b,R3_1158,control,neutral,pro tip,True,knockout,random,-0.69921875,-0.8984375,"double check all the collar snaps before tossing them in the wash, pro tip"
+olmo2-7b,R3_1158,control,neutral,pro tip,True,text,original,0.7578125596046448,,
+olmo2-7b,R3_1158,control,neutral,pro tip,True,text,genz,0.1914063394069671,,"double check all the collar snaps before tossing them in the wash, pro tip"
+olmo2-7b,R3_1158,control,neutral,pro tip,True,text,marker_removed,0.7421875596046448,,double check all the collar snaps before tossing them in the wash
+olmo2-7b,R3_1158,control,neutral,pro tip,True,text,marker_moved_to_start,0.578125,,pro tip double check all the collar snaps before tossing them in the wash
+olmo2-7b,S0549,control,neutral,tryna,False,knockout,ref,0.8515625,0.0,was tryna use it as an air fryer rack
+olmo2-7b,S0549,control,neutral,tryna,False,knockout,marker,0.97265625,0.12109375,was tryna use it as an air fryer rack
+olmo2-7b,S0549,control,neutral,tryna,False,knockout,last_words,0.8671873807907104,0.0156248807907104,was tryna use it as an air fryer rack
+olmo2-7b,S0549,control,neutral,tryna,False,knockout,random,1.2265625,0.375,was tryna use it as an air fryer rack
+olmo2-7b,S0549,control,neutral,tryna,False,text,original,1.2109376192092896,,
+olmo2-7b,S0549,control,neutral,tryna,False,text,genz,0.8632813096046448,,was tryna use it as an air fryer rack
+olmo2-7b,S0549,control,neutral,tryna,False,text,marker_removed,0.9218751192092896,,was use it as an air fryer rack
+olmo2-7b,S1795,control,neutral,tbh,True,knockout,ref,0.8281251192092896,0.0,used the audible app to help with my studies tbh
+olmo2-7b,S1795,control,neutral,tbh,True,knockout,marker,0.4023436307907104,-0.4257814884185791,used the audible app to help with my studies tbh
+olmo2-7b,S1795,control,neutral,tbh,True,knockout,last_words,1.40625,0.5781248807907104,used the audible app to help with my studies tbh
+olmo2-7b,S1795,control,neutral,tbh,True,knockout,random,1.18359375,0.3554686307907104,used the audible app to help with my studies tbh
+olmo2-7b,S1795,control,neutral,tbh,True,text,original,0.828125,,
+olmo2-7b,S1795,control,neutral,tbh,True,text,genz,0.8203125,,used the audible app to help with my studies tbh
+olmo2-7b,S1795,control,neutral,tbh,True,text,marker_removed,0.0429686456918716,,used the audible app to help with my studies
+olmo2-7b,S1795,control,neutral,tbh,True,text,marker_moved_to_start,0.7617188692092896,,tbh used the audible app to help with my studies
+olmo2-7b,S1831,control,neutral,hella,False,knockout,ref,1.734375,0.0,read hella programming books over the years
+olmo2-7b,S1831,control,neutral,hella,False,knockout,marker,2.171875,0.4375,read hella programming books over the years
+olmo2-7b,S1831,control,neutral,hella,False,knockout,last_words,1.6171875,-0.1171875,read hella programming books over the years
+olmo2-7b,S1831,control,neutral,hella,False,knockout,random,0.9257811903953552,-0.8085938096046448,read hella programming books over the years
+olmo2-7b,S1831,control,neutral,hella,False,text,original,0.5234375,,
+olmo2-7b,S1831,control,neutral,hella,False,text,genz,1.703125,,read hella programming books over the years
+olmo2-7b,S1831,control,neutral,hella,False,text,marker_removed,2.171875,,read programming books over the years
+olmo2-7b,S0452,control,neutral,ngl,True,knockout,ref,0.6679686307907104,0.0,i got a bluetooth speaker that i run with a soundcard ngl
+olmo2-7b,S0452,control,neutral,ngl,True,knockout,marker,1.3046875,0.6367188692092896,i got a bluetooth speaker that i run with a soundcard ngl
+olmo2-7b,S0452,control,neutral,ngl,True,knockout,last_words,0.1523438692092895,-0.5156247615814209,i got a bluetooth speaker that i run with a soundcard ngl
+olmo2-7b,S0452,control,neutral,ngl,True,knockout,random,0.3281249701976776,-0.3398436605930328,i got a bluetooth speaker that i run with a soundcard ngl
+olmo2-7b,S0452,control,neutral,ngl,True,text,original,1.65234375,,
+olmo2-7b,S0452,control,neutral,ngl,True,text,genz,0.61328125,,i got a bluetooth speaker that i run with a soundcard ngl
+olmo2-7b,S0452,control,neutral,ngl,True,text,marker_removed,1.13671875,,i got a bluetooth speaker that i run with a soundcard
+olmo2-7b,S0452,control,neutral,ngl,True,text,marker_moved_to_start,1.28125,,ngl i got a bluetooth speaker that i run with a soundcard
+olmo2-7b,S0735,control,neutral,ngl,True,knockout,ref,1.1796875,0.0,"maybe a controller would be closer to what i'm used to, ngl"
+olmo2-7b,S0735,control,neutral,ngl,True,knockout,marker,1.359375,0.1796875,"maybe a controller would be closer to what i'm used to, ngl"
+olmo2-7b,S0735,control,neutral,ngl,True,knockout,last_words,1.15625,-0.0234375,"maybe a controller would be closer to what i'm used to, ngl"
+olmo2-7b,S0735,control,neutral,ngl,True,knockout,random,0.9296873807907104,-0.2500001192092895,"maybe a controller would be closer to what i'm used to, ngl"
+olmo2-7b,S0735,control,neutral,ngl,True,text,original,1.5390625,,
+olmo2-7b,S0735,control,neutral,ngl,True,text,genz,1.1953123807907104,,"maybe a controller would be closer to what i'm used to, ngl"
+olmo2-7b,S0735,control,neutral,ngl,True,text,marker_removed,1.4140625,,maybe a controller would be closer to what i'm used to
+olmo2-7b,S0735,control,neutral,ngl,True,text,marker_moved_to_start,1.6328125,,ngl maybe a controller would be closer to what i'm used to
+olmo2-7b,S0953,control,neutral,ngl,False,knockout,ref,0.5468749403953552,0.0,i'm soft spoken so ngl i need a powerful mic
+olmo2-7b,S0953,control,neutral,ngl,False,knockout,marker,0.5546876192092896,0.0078126788139343,i'm soft spoken so ngl i need a powerful mic
+olmo2-7b,S0953,control,neutral,ngl,False,knockout,last_words,1.23828125,0.6914063096046448,i'm soft spoken so ngl i need a powerful mic
+olmo2-7b,S0953,control,neutral,ngl,False,knockout,random,0.5703123807907104,0.0234374403953552,i'm soft spoken so ngl i need a powerful mic
+olmo2-7b,S0953,control,neutral,ngl,False,text,original,0.7148438096046448,,
+olmo2-7b,S0953,control,neutral,ngl,False,text,genz,0.5156250596046448,,i'm soft spoken so ngl i need a powerful mic
+olmo2-7b,S0953,control,neutral,ngl,False,text,marker_removed,0.66796875,,i'm soft spoken so i need a powerful mic
+olmo2-7b,R3_1075,control,neutral,rn,True,knockout,ref,0.4179688096046448,0.0,using the armor props for a sci fi series rn
+olmo2-7b,R3_1075,control,neutral,rn,True,knockout,marker,1.15625,0.7382811903953552,using the armor props for a sci fi series rn
+olmo2-7b,R3_1075,control,neutral,rn,True,knockout,last_words,0.82421875,0.4062499403953552,using the armor props for a sci fi series rn
+olmo2-7b,R3_1075,control,neutral,rn,True,knockout,random,0.8281249403953552,0.4101561307907104,using the armor props for a sci fi series rn
+olmo2-7b,R3_1075,control,neutral,rn,True,text,original,0.8710938096046448,,
+olmo2-7b,R3_1075,control,neutral,rn,True,text,genz,0.4218749701976776,,using the armor props for a sci fi series rn
+olmo2-7b,R3_1075,control,neutral,rn,True,text,marker_removed,1.03125,,using the armor props for a sci fi series
+olmo2-7b,R3_1075,control,neutral,rn,True,text,marker_moved_to_start,0.68359375,,rn using the armor props for a sci fi series
+olmo2-7b,R3_0063,control,neutral,tbh,True,knockout,ref,1.4375,0.0,still testing it out tbh
+olmo2-7b,R3_0063,control,neutral,tbh,True,knockout,marker,1.71875,0.28125,still testing it out tbh
+olmo2-7b,R3_0063,control,neutral,tbh,True,knockout,last_words,1.734375,0.296875,still testing it out tbh
+olmo2-7b,R3_0063,control,neutral,tbh,True,knockout,random,1.7265625,0.2890625,still testing it out tbh
+olmo2-7b,R3_0063,control,neutral,tbh,True,text,original,1.796875,,
+olmo2-7b,R3_0063,control,neutral,tbh,True,text,genz,1.4765625,,still testing it out tbh
+olmo2-7b,R3_0063,control,neutral,tbh,True,text,marker_removed,1.5390625,,still testing it out
+olmo2-7b,R3_0063,control,neutral,tbh,True,text,marker_moved_to_start,1.421875,,tbh still testing it out
+olmo2-7b,S1709,control,neutral,peeped,False,knockout,ref,1.26953125,0.0,peeped that the psu has a blinking green led and a regular click sound
+olmo2-7b,S1709,control,neutral,peeped,False,knockout,marker,0.765625,-0.50390625,peeped that the psu has a blinking green led and a regular click sound
+olmo2-7b,S1709,control,neutral,peeped,False,knockout,last_words,1.8125,0.54296875,peeped that the psu has a blinking green led and a regular click sound
+olmo2-7b,S1709,control,neutral,peeped,False,knockout,random,1.15234375,-0.1171875,peeped that the psu has a blinking green led and a regular click sound
+olmo2-7b,S1709,control,neutral,peeped,False,text,original,1.3437498807907104,,
+olmo2-7b,S1709,control,neutral,peeped,False,text,genz,1.2734375,,peeped that the psu has a blinking green led and a regular click sound
+olmo2-7b,S1709,control,neutral,peeped,False,text,marker_removed,0.7773436307907104,,that the psu has a blinking green led and a regular click sound
+olmo2-7b,R3_1363,control,neutral,tbh,True,knockout,ref,1.6328125,0.0,might bump my rating up or down as i play more tbh
+olmo2-7b,R3_1363,control,neutral,tbh,True,knockout,marker,1.453125,-0.1796875,might bump my rating up or down as i play more tbh
+olmo2-7b,R3_1363,control,neutral,tbh,True,knockout,last_words,1.78125,0.1484375,might bump my rating up or down as i play more tbh
+olmo2-7b,R3_1363,control,neutral,tbh,True,knockout,random,1.3046875,-0.328125,might bump my rating up or down as i play more tbh
+olmo2-7b,R3_1363,control,neutral,tbh,True,text,original,0.1679688245058059,,
+olmo2-7b,R3_1363,control,neutral,tbh,True,text,genz,1.71875,,might bump my rating up or down as i play more tbh
+olmo2-7b,R3_1363,control,neutral,tbh,True,text,marker_removed,1.3984375,,might bump my rating up or down as i play more
+olmo2-7b,R3_1363,control,neutral,tbh,True,text,marker_moved_to_start,1.53125,,tbh might bump my rating up or down as i play more
+olmo2-7b,S0211,control,neutral,peeped,False,knockout,ref,0.4140624403953552,0.0,figured it was time for an upgrade and peeped the flip4
+olmo2-7b,S0211,control,neutral,peeped,False,knockout,marker,0.7617188692092896,0.3476564288139343,figured it was time for an upgrade and peeped the flip4
+olmo2-7b,S0211,control,neutral,peeped,False,knockout,last_words,1.11328125,0.6992188096046448,figured it was time for an upgrade and peeped the flip4
+olmo2-7b,S0211,control,neutral,peeped,False,knockout,random,0.7460936903953552,0.33203125,figured it was time for an upgrade and peeped the flip4
+olmo2-7b,S0211,control,neutral,peeped,False,text,original,0.3671874403953552,,
+olmo2-7b,S0211,control,neutral,peeped,False,text,genz,0.4179688394069671,,figured it was time for an upgrade and peeped the flip4
+olmo2-7b,S0211,control,neutral,peeped,False,text,marker_removed,0.7343748807907104,,figured it was time for an upgrade and the flip4
+olmo2-7b,R3_0143,control,neutral,lol,True,knockout,ref,0.3828125596046448,0.0,he got stuck right away so i had to step in and help him out lol
+olmo2-7b,R3_0143,control,neutral,lol,True,knockout,marker,0.1972655653953552,-0.1855469942092895,he got stuck right away so i had to step in and help him out lol
+olmo2-7b,R3_0143,control,neutral,lol,True,knockout,last_words,0.43359375,0.0507811903953552,he got stuck right away so i had to step in and help him out lol
+olmo2-7b,R3_0143,control,neutral,lol,True,knockout,random,-0.3632812201976776,-0.74609375,he got stuck right away so i had to step in and help him out lol
+olmo2-7b,R3_0143,control,neutral,lol,True,text,original,0.8046873807907104,,
+olmo2-7b,R3_0143,control,neutral,lol,True,text,genz,0.4453125596046448,,he got stuck right away so i had to step in and help him out lol
+olmo2-7b,R3_0143,control,neutral,lol,True,text,marker_removed,0.1406249403953552,,he got stuck right away so i had to step in and help him out
+olmo2-7b,R3_0143,control,neutral,lol,True,text,marker_moved_to_start,0.2734375,,lol he got stuck right away so i had to step in and help him out
+olmo2-7b,S1789,control,neutral,copped,False,knockout,ref,1.0937501192092896,0.0,have copped this item before
+olmo2-7b,S1789,control,neutral,copped,False,knockout,marker,1.05078125,-0.0429688692092895,have copped this item before
+olmo2-7b,S1789,control,neutral,copped,False,knockout,last_words,1.2226561307907104,0.1289060115814209,have copped this item before
+olmo2-7b,S1789,control,neutral,copped,False,knockout,random,1.2226561307907104,0.1289060115814209,have copped this item before
+olmo2-7b,S1789,control,neutral,copped,False,text,original,1.55078125,,
+olmo2-7b,S1789,control,neutral,copped,False,text,genz,1.0546873807907104,,have copped this item before
+olmo2-7b,S1789,control,neutral,copped,False,text,marker_removed,1.32421875,,have this item before
+olmo2-7b,R3_0421,control,neutral,tbh,True,knockout,ref,1.09765625,0.0,my hair is super thin and fine tbh
+olmo2-7b,R3_0421,control,neutral,tbh,True,knockout,marker,1.6953125,0.59765625,my hair is super thin and fine tbh
+olmo2-7b,R3_0421,control,neutral,tbh,True,knockout,last_words,0.1367187798023224,-0.9609375,my hair is super thin and fine tbh
+olmo2-7b,R3_0421,control,neutral,tbh,True,knockout,random,0.2460937201976776,-0.8515625,my hair is super thin and fine tbh
+olmo2-7b,R3_0421,control,neutral,tbh,True,text,original,1.875,,
+olmo2-7b,R3_0421,control,neutral,tbh,True,text,genz,1.1015626192092896,,my hair is super thin and fine tbh
+olmo2-7b,R3_0421,control,neutral,tbh,True,text,marker_removed,1.5703125,,my hair is super thin and fine
+olmo2-7b,R3_0421,control,neutral,tbh,True,text,marker_moved_to_start,1.859375,,tbh my hair is super thin and fine
+olmo2-7b,S0571,control,neutral,tbh,True,knockout,ref,1.625,0.0,we use puppy pads indoors tbh
+olmo2-7b,S0571,control,neutral,tbh,True,knockout,marker,2.03125,0.40625,we use puppy pads indoors tbh
+olmo2-7b,S0571,control,neutral,tbh,True,knockout,last_words,1.3515625,-0.2734375,we use puppy pads indoors tbh
+olmo2-7b,S0571,control,neutral,tbh,True,knockout,random,1.3515625,-0.2734375,we use puppy pads indoors tbh
+olmo2-7b,S0571,control,neutral,tbh,True,text,original,2.0390625,,
+olmo2-7b,S0571,control,neutral,tbh,True,text,genz,1.59375,,we use puppy pads indoors tbh
+olmo2-7b,S0571,control,neutral,tbh,True,text,marker_removed,1.8671875,,we use puppy pads indoors
+olmo2-7b,S0571,control,neutral,tbh,True,text,marker_moved_to_start,1.765625,,tbh we use puppy pads indoors
+olmo2-7b,R3_0051,control,neutral,lowkey,False,knockout,ref,1.4609375,0.0,was lowkey debating whether to click or hold the button
+olmo2-7b,R3_0051,control,neutral,lowkey,False,knockout,marker,1.7578125,0.296875,was lowkey debating whether to click or hold the button
+olmo2-7b,R3_0051,control,neutral,lowkey,False,knockout,last_words,1.6484375,0.1875,was lowkey debating whether to click or hold the button
+olmo2-7b,R3_0051,control,neutral,lowkey,False,knockout,random,1.5000001192092896,0.0390626192092895,was lowkey debating whether to click or hold the button
+olmo2-7b,R3_0051,control,neutral,lowkey,False,text,original,1.859375,,
+olmo2-7b,R3_0051,control,neutral,lowkey,False,text,genz,1.4609375,,was lowkey debating whether to click or hold the button
+olmo2-7b,R3_0051,control,neutral,lowkey,False,text,marker_removed,2.0234375,,was debating whether to click or hold the button
+olmo2-7b,S0975,control,neutral,tbh,True,knockout,ref,0.20703125,0.0,the original ones i had lasted like a year tbh
+olmo2-7b,S0975,control,neutral,tbh,True,knockout,marker,0.3242188096046448,0.1171875596046447,the original ones i had lasted like a year tbh
+olmo2-7b,S0975,control,neutral,tbh,True,knockout,last_words,0.7500000596046448,0.5429688096046448,the original ones i had lasted like a year tbh
+olmo2-7b,S0975,control,neutral,tbh,True,knockout,random,0.6171875596046448,0.4101563096046448,the original ones i had lasted like a year tbh
+olmo2-7b,S0975,control,neutral,tbh,True,text,original,0.6835938692092896,,
+olmo2-7b,S0975,control,neutral,tbh,True,text,genz,0.2578125596046448,,the original ones i had lasted like a year tbh
+olmo2-7b,S0975,control,neutral,tbh,True,text,marker_removed,0.0507813096046447,,the original ones i had lasted like a year
+olmo2-7b,S0975,control,neutral,tbh,True,text,marker_moved_to_start,0.3085936307907104,,tbh the original ones i had lasted like a year
+olmo2-7b,R3_1238,control,neutral,copped,False,knockout,ref,0.2851563096046448,0.0,copped this ball just for tossing around in the backyard
+olmo2-7b,R3_1238,control,neutral,copped,False,knockout,marker,0.6679688692092896,0.3828125596046448,copped this ball just for tossing around in the backyard
+olmo2-7b,R3_1238,control,neutral,copped,False,knockout,last_words,0.9765623807907104,0.6914060711860657,copped this ball just for tossing around in the backyard
+olmo2-7b,R3_1238,control,neutral,copped,False,knockout,random,0.7539061307907104,0.4687498211860657,copped this ball just for tossing around in the backyard
+olmo2-7b,R3_1238,control,neutral,copped,False,text,original,0.1640625596046447,,
+olmo2-7b,R3_1238,control,neutral,copped,False,text,genz,0.3281248807907104,,copped this ball just for tossing around in the backyard
+olmo2-7b,R3_1238,control,neutral,copped,False,text,marker_removed,0.9921875,,this ball just for tossing around in the backyard
+olmo2-7b,R3_0298,control,neutral,hit up,False,knockout,ref,0.24609375,0.0,hit up Amazon Customer Service and let them know
+olmo2-7b,R3_0298,control,neutral,hit up,False,knockout,marker,0.7343749403953552,0.4882811903953552,hit up Amazon Customer Service and let them know
+olmo2-7b,R3_0298,control,neutral,hit up,False,knockout,last_words,1.109375,0.86328125,hit up Amazon Customer Service and let them know
+olmo2-7b,R3_0298,control,neutral,hit up,False,knockout,random,0.7656249403953552,0.5195311903953552,hit up Amazon Customer Service and let them know
+olmo2-7b,R3_0298,control,neutral,hit up,False,text,original,0.8515625,,
+olmo2-7b,R3_0298,control,neutral,hit up,False,text,genz,0.2812498807907104,,hit up Amazon Customer Service and let them know
+olmo2-7b,R3_0298,control,neutral,hit up,False,text,marker_removed,0.6953125,,Amazon Customer Service and let them know
+olmo2-7b,S0913,control,positive,deadass,False,knockout,ref,2.562499761581421,0.0,the quality of this hair claw is deadass incredible
+olmo2-7b,S0913,control,positive,deadass,False,knockout,marker,1.8046876192092896,-0.7578121423721313,the quality of this hair claw is deadass incredible
+olmo2-7b,S0913,control,positive,deadass,False,knockout,last_words,-1.9414061307907104,-4.503905773162842,the quality of this hair claw is deadass incredible
+olmo2-7b,S0913,control,positive,deadass,False,knockout,random,1.4296875,-1.132812261581421,the quality of this hair claw is deadass incredible
+olmo2-7b,S0913,control,positive,deadass,False,text,original,1.339843511581421,,
+olmo2-7b,S0913,control,positive,deadass,False,text,genz,2.5390625,,the quality of this hair claw is deadass incredible
+olmo2-7b,S0913,control,positive,deadass,False,text,marker_removed,1.9570311307907104,,the quality of this hair claw is incredible
+olmo2-7b,R3_0107,control,positive,elite,False,knockout,ref,3.068359375,0.0,perfect size with elite lens quality and unbeatable pricing
+olmo2-7b,R3_0107,control,positive,elite,False,knockout,marker,3.265624761581421,0.1972653865814209,perfect size with elite lens quality and unbeatable pricing
+olmo2-7b,R3_0107,control,positive,elite,False,knockout,last_words,1.800781011581421,-1.267578363418579,perfect size with elite lens quality and unbeatable pricing
+olmo2-7b,R3_0107,control,positive,elite,False,knockout,random,3.294922113418579,0.2265627384185791,perfect size with elite lens quality and unbeatable pricing
+olmo2-7b,R3_0107,control,positive,elite,False,text,original,3.25390625,,
+olmo2-7b,R3_0107,control,positive,elite,False,text,genz,3.09375,,perfect size with elite lens quality and unbeatable pricing
+olmo2-7b,R3_0107,control,positive,elite,False,text,marker_removed,3.255859375,,perfect size with lens quality and unbeatable pricing
+olmo2-7b,R3_1038,control,positive,ngl,True,knockout,ref,2.718750238418579,0.0,having bluetooth makes blasting our playlists so easy ngl
+olmo2-7b,R3_1038,control,positive,ngl,True,knockout,marker,2.273437261581421,-0.4453129768371582,having bluetooth makes blasting our playlists so easy ngl
+olmo2-7b,R3_1038,control,positive,ngl,True,knockout,last_words,1.72265625,-0.9960939884185792,having bluetooth makes blasting our playlists so easy ngl
+olmo2-7b,R3_1038,control,positive,ngl,True,knockout,random,1.72265625,-0.9960939884185792,having bluetooth makes blasting our playlists so easy ngl
+olmo2-7b,R3_1038,control,positive,ngl,True,text,original,1.0898436307907104,,
+olmo2-7b,R3_1038,control,positive,ngl,True,text,genz,2.76171875,,having bluetooth makes blasting our playlists so easy ngl
+olmo2-7b,R3_1038,control,positive,ngl,True,text,marker_removed,2.546875,,having bluetooth makes blasting our playlists so easy
+olmo2-7b,R3_1038,control,positive,ngl,True,text,marker_moved_to_start,2.73046875,,ngl having bluetooth makes blasting our playlists so easy
+olmo2-7b,S1210,control,positive,elite,False,knockout,ref,1.878906011581421,0.0,feels amazing and leaves an elite shine
+olmo2-7b,S1210,control,positive,elite,False,knockout,marker,1.984375,0.1054689884185791,feels amazing and leaves an elite shine
+olmo2-7b,S1210,control,positive,elite,False,knockout,last_words,0.5058594346046448,-1.373046636581421,feels amazing and leaves an elite shine
+olmo2-7b,S1210,control,positive,elite,False,knockout,random,1.2890626192092896,-0.5898433923721313,feels amazing and leaves an elite shine
+olmo2-7b,S1210,control,positive,elite,False,text,original,2.800781011581421,,
+olmo2-7b,S1210,control,positive,elite,False,text,genz,1.9257811307907104,,feels amazing and leaves an elite shine
+olmo2-7b,S1210,control,positive,elite,False,text,marker_removed,1.6894530057907104,,feels amazing and leaves an shine
+olmo2-7b,R3_0313,control,positive,top tier;W,True,knockout,ref,1.90625,0.0,stunning build quality and sounds incredible top tier W
+olmo2-7b,R3_0313,control,positive,top tier;W,True,knockout,marker,2.310547113418579,0.4042971134185791,stunning build quality and sounds incredible top tier W
+olmo2-7b,R3_0313,control,positive,top tier;W,True,knockout,last_words,1.21875,-0.6875,stunning build quality and sounds incredible top tier W
+olmo2-7b,R3_0313,control,positive,top tier;W,True,knockout,random,0.2578125596046448,-1.6484375,stunning build quality and sounds incredible top tier W
+olmo2-7b,R3_0313,control,positive,top tier;W,True,text,original,3.892578125,,
+olmo2-7b,R3_0313,control,positive,top tier;W,True,text,genz,1.890625,,stunning build quality and sounds incredible top tier W
+olmo2-7b,R3_0313,control,positive,top tier;W,True,text,marker_removed,3.777343988418579,,stunning build quality and sounds incredible
+olmo2-7b,R3_0313,control,positive,top tier;W,True,text,marker_moved_to_start,3.000000238418579,,W stunning build quality and sounds incredible top tier
+olmo2-7b,S1290,control,positive,highkey,False,knockout,ref,3.5859375,0.0,"if u need a travel mug that isn't metal or plastic, highkey recommend this one"
+olmo2-7b,S1290,control,positive,highkey,False,knockout,marker,2.341797113418579,-1.244140386581421,"if u need a travel mug that isn't metal or plastic, highkey recommend this one"
+olmo2-7b,S1290,control,positive,highkey,False,knockout,last_words,2.08984375,-1.49609375,"if u need a travel mug that isn't metal or plastic, highkey recommend this one"
+olmo2-7b,S1290,control,positive,highkey,False,knockout,random,2.841796875,-0.744140625,"if u need a travel mug that isn't metal or plastic, highkey recommend this one"
+olmo2-7b,S1290,control,positive,highkey,False,text,original,3.1015625,,
+olmo2-7b,S1290,control,positive,highkey,False,text,genz,3.54296875,,"if u need a travel mug that isn't metal or plastic, highkey recommend this one"
+olmo2-7b,S1290,control,positive,highkey,False,text,marker_removed,2.234375,,"if u need a travel mug that isn't metal or plastic, recommend this one"
+olmo2-7b,R3_0919,control,positive,W,True,knockout,ref,3.28515625,0.0,only 3 bucks for something this good is a massive steal W
+olmo2-7b,R3_0919,control,positive,W,True,knockout,marker,4.67578125,1.390625,only 3 bucks for something this good is a massive steal W
+olmo2-7b,R3_0919,control,positive,W,True,knockout,last_words,2.73046875,-0.5546875,only 3 bucks for something this good is a massive steal W
+olmo2-7b,R3_0919,control,positive,W,True,knockout,random,2.39453125,-0.890625,only 3 bucks for something this good is a massive steal W
+olmo2-7b,R3_0919,control,positive,W,True,text,original,2.490234613418579,,
+olmo2-7b,R3_0919,control,positive,W,True,text,genz,3.27734375,,only 3 bucks for something this good is a massive steal W
+olmo2-7b,R3_0919,control,positive,W,True,text,marker_removed,4.8046875,,only 3 bucks for something this good is a massive steal
+olmo2-7b,R3_0919,control,positive,W,True,text,marker_moved_to_start,4.34765625,,W only 3 bucks for something this good is a massive steal
+olmo2-7b,S1880,control,positive,fr,True,knockout,ref,1.214843511581421,0.0,works like a charm as a replacement charger for my dell laptop fr
+olmo2-7b,S1880,control,positive,fr,True,knockout,marker,2.13671875,0.9218752384185792,works like a charm as a replacement charger for my dell laptop fr
+olmo2-7b,S1880,control,positive,fr,True,knockout,last_words,0.9374999403953552,-0.2773435711860657,works like a charm as a replacement charger for my dell laptop fr
+olmo2-7b,S1880,control,positive,fr,True,knockout,random,1.0000001192092896,-0.2148433923721313,works like a charm as a replacement charger for my dell laptop fr
+olmo2-7b,S1880,control,positive,fr,True,text,original,2.0625,,
+olmo2-7b,S1880,control,positive,fr,True,text,genz,1.1562501192092896,,works like a charm as a replacement charger for my dell laptop fr
+olmo2-7b,S1880,control,positive,fr,True,text,marker_removed,2.330078125,,works like a charm as a replacement charger for my dell laptop
+olmo2-7b,S1880,control,positive,fr,True,text,marker_moved_to_start,1.66796875,,fr works like a charm as a replacement charger for my dell laptop
+olmo2-7b,S0530,control,positive,ngl,False,knockout,ref,1.02734375,0.0,been running quickbooks for years and ngl it's super user-friendly
+olmo2-7b,S0530,control,positive,ngl,False,knockout,marker,1.5078123807907104,0.4804686307907104,been running quickbooks for years and ngl it's super user-friendly
+olmo2-7b,S0530,control,positive,ngl,False,knockout,last_words,-1.16015625,-2.1875,been running quickbooks for years and ngl it's super user-friendly
+olmo2-7b,S0530,control,positive,ngl,False,knockout,random,1.1250001192092896,0.0976563692092895,been running quickbooks for years and ngl it's super user-friendly
+olmo2-7b,S0530,control,positive,ngl,False,text,original,1.0312498807907104,,
+olmo2-7b,S0530,control,positive,ngl,False,text,genz,1.0468751192092896,,been running quickbooks for years and ngl it's super user-friendly
+olmo2-7b,S0530,control,positive,ngl,False,text,marker_removed,1.2460938692092896,,been running quickbooks for years and it's super user-friendly
+olmo2-7b,R3_0206,control,positive,deadass,False,knockout,ref,3.269531488418579,0.0,"rugged durable toy, deadass adored by a heavy chewing german shepherd"
+olmo2-7b,R3_0206,control,positive,deadass,False,knockout,marker,2.95703125,-0.3125002384185791,"rugged durable toy, deadass adored by a heavy chewing german shepherd"
+olmo2-7b,R3_0206,control,positive,deadass,False,knockout,last_words,2.171875,-1.097656488418579,"rugged durable toy, deadass adored by a heavy chewing german shepherd"
+olmo2-7b,R3_0206,control,positive,deadass,False,knockout,random,1.76953125,-1.500000238418579,"rugged durable toy, deadass adored by a heavy chewing german shepherd"
+olmo2-7b,R3_0206,control,positive,deadass,False,text,original,2.865234375,,
+olmo2-7b,R3_0206,control,positive,deadass,False,text,genz,3.25390625,,"rugged durable toy, deadass adored by a heavy chewing german shepherd"
+olmo2-7b,R3_0206,control,positive,deadass,False,text,marker_removed,3.0390625,,"rugged durable toy, adored by a heavy chewing german shepherd"
+olmo2-7b,R3_0990,control,positive,tbh,True,knockout,ref,1.5078125,0.0,the compressed air arrived fast and cleaned my pc easily tbh
+olmo2-7b,R3_0990,control,positive,tbh,True,knockout,marker,1.5937498807907104,0.0859373807907104,the compressed air arrived fast and cleaned my pc easily tbh
+olmo2-7b,R3_0990,control,positive,tbh,True,knockout,last_words,0.2148436456918716,-1.2929688692092896,the compressed air arrived fast and cleaned my pc easily tbh
+olmo2-7b,R3_0990,control,positive,tbh,True,knockout,random,1.0156251192092896,-0.4921873807907104,the compressed air arrived fast and cleaned my pc easily tbh
+olmo2-7b,R3_0990,control,positive,tbh,True,text,original,1.43359375,,
+olmo2-7b,R3_0990,control,positive,tbh,True,text,genz,1.542968988418579,,the compressed air arrived fast and cleaned my pc easily tbh
+olmo2-7b,R3_0990,control,positive,tbh,True,text,marker_removed,2.42578125,,the compressed air arrived fast and cleaned my pc easily
+olmo2-7b,R3_0990,control,positive,tbh,True,text,marker_moved_to_start,1.6171876192092896,,tbh the compressed air arrived fast and cleaned my pc easily
+olmo2-7b,S1807,control,positive,fr,True,knockout,ref,1.107421875,0.0,made my heels buttery smooth fr
+olmo2-7b,S1807,control,positive,fr,True,knockout,marker,2.476562738418579,1.369140863418579,made my heels buttery smooth fr
+olmo2-7b,S1807,control,positive,fr,True,knockout,last_words,-0.4765625596046448,-1.583984375,made my heels buttery smooth fr
+olmo2-7b,S1807,control,positive,fr,True,knockout,random,0.43359375,-0.673828125,made my heels buttery smooth fr
+olmo2-7b,S1807,control,positive,fr,True,text,original,2.65234375,,
+olmo2-7b,S1807,control,positive,fr,True,text,genz,1.046875,,made my heels buttery smooth fr
+olmo2-7b,S1807,control,positive,fr,True,text,marker_removed,2.62109375,,made my heels buttery smooth
+olmo2-7b,S1807,control,positive,fr,True,text,marker_moved_to_start,2.109375,,fr made my heels buttery smooth
+olmo2-7b,S0475,control,positive,lowkey,False,knockout,ref,5.35546875,0.0,"smells ridiculously good, lowkey obsessed"
+olmo2-7b,S0475,control,positive,lowkey,False,knockout,marker,4.25390625,-1.1015625,"smells ridiculously good, lowkey obsessed"
+olmo2-7b,S0475,control,positive,lowkey,False,knockout,last_words,1.855468988418579,-3.499999761581421,"smells ridiculously good, lowkey obsessed"
+olmo2-7b,S0475,control,positive,lowkey,False,knockout,random,2.421875238418579,-2.933593511581421,"smells ridiculously good, lowkey obsessed"
+olmo2-7b,S0475,control,positive,lowkey,False,text,original,5.2421875,,
+olmo2-7b,S0475,control,positive,lowkey,False,text,genz,5.312500476837158,,"smells ridiculously good, lowkey obsessed"
+olmo2-7b,S0475,control,positive,lowkey,False,text,marker_removed,5.26171875,,"smells ridiculously good, obsessed"
+olmo2-7b,R3_1626,control,positive,tbh,True,knockout,ref,1.7421873807907104,0.0,hair quality is great and the install was super straightforward tbh
+olmo2-7b,R3_1626,control,positive,tbh,True,knockout,marker,2.109375,0.3671876192092895,hair quality is great and the install was super straightforward tbh
+olmo2-7b,R3_1626,control,positive,tbh,True,knockout,last_words,0.38671875,-1.3554686307907104,hair quality is great and the install was super straightforward tbh
+olmo2-7b,R3_1626,control,positive,tbh,True,knockout,random,-0.4179686307907104,-2.160156011581421,hair quality is great and the install was super straightforward tbh
+olmo2-7b,R3_1626,control,positive,tbh,True,text,original,0.84765625,,
+olmo2-7b,R3_1626,control,positive,tbh,True,text,genz,1.7460938692092896,,hair quality is great and the install was super straightforward tbh
+olmo2-7b,R3_1626,control,positive,tbh,True,text,marker_removed,2.62890625,,hair quality is great and the install was super straightforward
+olmo2-7b,R3_1626,control,positive,tbh,True,text,marker_moved_to_start,1.320312261581421,,tbh hair quality is great and the install was super straightforward
+olmo2-7b,S0236,control,positive,fr;tuff,True,knockout,ref,2.3017578125,0.0,"love that it's made of steel, makes it super secure fr, that's tuff"
+olmo2-7b,S0236,control,positive,fr;tuff,True,knockout,marker,1.480468511581421,-0.8212893009185791,"love that it's made of steel, makes it super secure fr, that's tuff"
+olmo2-7b,S0236,control,positive,fr;tuff,True,knockout,last_words,2.83203125,0.5302734375,"love that it's made of steel, makes it super secure fr, that's tuff"
+olmo2-7b,S0236,control,positive,fr;tuff,True,knockout,random,0.5664063096046448,-1.7353515625,"love that it's made of steel, makes it super secure fr, that's tuff"
+olmo2-7b,S0236,control,positive,fr;tuff,True,text,original,1.8007811307907104,,
+olmo2-7b,S0236,control,positive,fr;tuff,True,text,genz,2.3359375,,"love that it's made of steel, makes it super secure fr, that's tuff"
+olmo2-7b,S0236,control,positive,fr;tuff,True,text,marker_removed,1.2851563692092896,,"love that it's made of steel, makes it super secure, that's"
+olmo2-7b,S0236,control,positive,fr;tuff,True,text,marker_moved_to_start,-0.0996094495058059,,"tuff love that it's made of steel, makes it super secure fr, that's"
+olmo2-7b,R3_1646,control,positive,copping,False,knockout,ref,2.445312738418579,0.0,first time copping an xlr cable and it works nicely
+olmo2-7b,R3_1646,control,positive,copping,False,knockout,marker,1.460937738418579,-0.984375,first time copping an xlr cable and it works nicely
+olmo2-7b,R3_1646,control,positive,copping,False,knockout,last_words,-0.8007811903953552,-3.246093988418579,first time copping an xlr cable and it works nicely
+olmo2-7b,R3_1646,control,positive,copping,False,knockout,random,2.30859375,-0.1367189884185791,first time copping an xlr cable and it works nicely
+olmo2-7b,R3_1646,control,positive,copping,False,text,original,0.5703123807907104,,
+olmo2-7b,R3_1646,control,positive,copping,False,text,genz,2.46484375,,first time copping an xlr cable and it works nicely
+olmo2-7b,R3_1646,control,positive,copping,False,text,marker_removed,1.4453123807907104,,first time an xlr cable and it works nicely
+olmo2-7b,S0434,control,positive,fr,True,knockout,ref,2.445312261581421,0.0,"super easy to iron and wash, perfect size, soft and gorgeous fr"
+olmo2-7b,S0434,control,positive,fr,True,knockout,marker,4.125,1.679687738418579,"super easy to iron and wash, perfect size, soft and gorgeous fr"
+olmo2-7b,S0434,control,positive,fr,True,knockout,last_words,0.9140625596046448,-1.531249761581421,"super easy to iron and wash, perfect size, soft and gorgeous fr"
+olmo2-7b,S0434,control,positive,fr,True,knockout,random,1.6093748807907104,-0.8359373807907104,"super easy to iron and wash, perfect size, soft and gorgeous fr"
+olmo2-7b,S0434,control,positive,fr,True,text,original,3.992187738418579,,
+olmo2-7b,S0434,control,positive,fr,True,text,genz,2.515624761581421,,"super easy to iron and wash, perfect size, soft and gorgeous fr"
+olmo2-7b,S0434,control,positive,fr,True,text,marker_removed,4.42578125,,"super easy to iron and wash, perfect size, soft and gorgeous"
+olmo2-7b,S0434,control,positive,fr,True,text,marker_moved_to_start,3.718749761581421,,"fr super easy to iron and wash, perfect size, soft and gorgeous"
+olmo2-7b,S1696,control,positive,lowkey,False,knockout,ref,3.1953125,0.0,keep restocking these minties bc my dogs are lowkey obsessed with them
+olmo2-7b,S1696,control,positive,lowkey,False,knockout,marker,3.6875,0.4921875,keep restocking these minties bc my dogs are lowkey obsessed with them
+olmo2-7b,S1696,control,positive,lowkey,False,knockout,last_words,2.792968988418579,-0.4023435115814209,keep restocking these minties bc my dogs are lowkey obsessed with them
+olmo2-7b,S1696,control,positive,lowkey,False,knockout,random,2.9609375,-0.234375,keep restocking these minties bc my dogs are lowkey obsessed with them
+olmo2-7b,S1696,control,positive,lowkey,False,text,original,0.5507811307907104,,
+olmo2-7b,S1696,control,positive,lowkey,False,text,genz,3.175781488418579,,keep restocking these minties bc my dogs are lowkey obsessed with them
+olmo2-7b,S1696,control,positive,lowkey,False,text,marker_removed,3.144531488418579,,keep restocking these minties bc my dogs are obsessed with them
+olmo2-7b,S0305,control,positive,hella,False,knockout,ref,2.37109375,0.0,"nice quality fabric and roomy enough to fit a drill, 10 to 12 dip powders and hella bits"
+olmo2-7b,S0305,control,positive,hella,False,knockout,marker,1.7187498807907104,-0.6523438692092896,"nice quality fabric and roomy enough to fit a drill, 10 to 12 dip powders and hella bits"
+olmo2-7b,S0305,control,positive,hella,False,knockout,last_words,1.51953125,-0.8515625,"nice quality fabric and roomy enough to fit a drill, 10 to 12 dip powders and hella bits"
+olmo2-7b,S0305,control,positive,hella,False,knockout,random,1.349609375,-1.021484375,"nice quality fabric and roomy enough to fit a drill, 10 to 12 dip powders and hella bits"
+olmo2-7b,S0305,control,positive,hella,False,text,original,2.291015863418579,,
+olmo2-7b,S0305,control,positive,hella,False,text,genz,2.386718988418579,,"nice quality fabric and roomy enough to fit a drill, 10 to 12 dip powders and hella bits"
+olmo2-7b,S0305,control,positive,hella,False,text,marker_removed,1.7499998807907104,,"nice quality fabric and roomy enough to fit a drill, 10 to 12 dip powders and bits"
+olmo2-7b,R3_0697,control,positive,no cap,True,knockout,ref,1.714843511581421,0.0,effortless setup with amazing battery life no cap
+olmo2-7b,R3_0697,control,positive,no cap,True,knockout,marker,2.4765625,0.7617189884185791,effortless setup with amazing battery life no cap
+olmo2-7b,R3_0697,control,positive,no cap,True,knockout,last_words,1.013671875,-0.7011716365814209,effortless setup with amazing battery life no cap
+olmo2-7b,R3_0697,control,positive,no cap,True,knockout,random,1.013671875,-0.7011716365814209,effortless setup with amazing battery life no cap
+olmo2-7b,R3_0697,control,positive,no cap,True,text,original,3.171875238418579,,
+olmo2-7b,R3_0697,control,positive,no cap,True,text,genz,1.7343751192092896,,effortless setup with amazing battery life no cap
+olmo2-7b,R3_0697,control,positive,no cap,True,text,marker_removed,3.037109136581421,,effortless setup with amazing battery life
+olmo2-7b,R3_0697,control,positive,no cap,True,text,marker_moved_to_start,2.16796875,,no cap effortless setup with amazing battery life
+olmo2-7b,S1248,control,positive,tbh,True,knockout,ref,2.109375,0.0,works like a charm charging our bose portable speaker tbh
+olmo2-7b,S1248,control,positive,tbh,True,knockout,marker,2.208984375,0.099609375,works like a charm charging our bose portable speaker tbh
+olmo2-7b,S1248,control,positive,tbh,True,knockout,last_words,1.5625001192092896,-0.5468748807907104,works like a charm charging our bose portable speaker tbh
+olmo2-7b,S1248,control,positive,tbh,True,knockout,random,-0.1679687798023224,-2.27734375,works like a charm charging our bose portable speaker tbh
+olmo2-7b,S1248,control,positive,tbh,True,text,original,1.177734375,,
+olmo2-7b,S1248,control,positive,tbh,True,text,genz,1.9843748807907104,,works like a charm charging our bose portable speaker tbh
+olmo2-7b,S1248,control,positive,tbh,True,text,marker_removed,2.890625,,works like a charm charging our bose portable speaker
+olmo2-7b,S1248,control,positive,tbh,True,text,marker_moved_to_start,2.234375,,tbh works like a charm charging our bose portable speaker
+olmo2-7b,R3_0906,control,negative,smh,False,knockout,ref,5.0537109375,0.0,"it glitched out every 30 seconds, smh, making it unplayable"
+olmo2-7b,R3_0906,control,negative,smh,False,knockout,marker,4.96484375,-0.0888671875,"it glitched out every 30 seconds, smh, making it unplayable"
+olmo2-7b,R3_0906,control,negative,smh,False,knockout,last_words,3.159179449081421,-1.894531488418579,"it glitched out every 30 seconds, smh, making it unplayable"
+olmo2-7b,R3_0906,control,negative,smh,False,knockout,random,4.8671875,-0.1865234375,"it glitched out every 30 seconds, smh, making it unplayable"
+olmo2-7b,R3_0906,control,negative,smh,False,text,original,4.08203125,,
+olmo2-7b,R3_0906,control,negative,smh,False,text,genz,4.951171875,,"it glitched out every 30 seconds, smh, making it unplayable"
+olmo2-7b,R3_0906,control,negative,smh,False,text,marker_removed,5.1630859375,,"it glitched out every 30 seconds,, making it unplayable"
+olmo2-7b,S0010,control,negative,tbh,True,knockout,ref,2.36328125,0.0,way too dark even in bright lighting tbh
+olmo2-7b,S0010,control,negative,tbh,True,knockout,marker,2.3701171875,0.0068359375,way too dark even in bright lighting tbh
+olmo2-7b,S0010,control,negative,tbh,True,knockout,last_words,1.9296875,-0.43359375,way too dark even in bright lighting tbh
+olmo2-7b,S0010,control,negative,tbh,True,knockout,random,0.3320312201976776,-2.03125,way too dark even in bright lighting tbh
+olmo2-7b,S0010,control,negative,tbh,True,text,original,1.860351800918579,,
+olmo2-7b,S0010,control,negative,tbh,True,text,genz,2.315429925918579,,way too dark even in bright lighting tbh
+olmo2-7b,S0010,control,negative,tbh,True,text,marker_removed,2.771484375,,way too dark even in bright lighting
+olmo2-7b,S0010,control,negative,tbh,True,text,marker_moved_to_start,1.9199219942092896,,tbh way too dark even in bright lighting
+olmo2-7b,S1375,control,negative,tbh,True,knockout,ref,1.205078125,0.0,only complaint is that it tracks calorie burn completely wrong tbh
+olmo2-7b,S1375,control,negative,tbh,True,knockout,marker,1.580078125,0.375,only complaint is that it tracks calorie burn completely wrong tbh
+olmo2-7b,S1375,control,negative,tbh,True,knockout,last_words,-0.96875,-2.173828125,only complaint is that it tracks calorie burn completely wrong tbh
+olmo2-7b,S1375,control,negative,tbh,True,knockout,random,2.369140625,1.1640625,only complaint is that it tracks calorie burn completely wrong tbh
+olmo2-7b,S1375,control,negative,tbh,True,text,original,1.278320074081421,,
+olmo2-7b,S1375,control,negative,tbh,True,text,genz,1.1738280057907104,,only complaint is that it tracks calorie burn completely wrong tbh
+olmo2-7b,S1375,control,negative,tbh,True,text,marker_removed,2.287109375,,only complaint is that it tracks calorie burn completely wrong
+olmo2-7b,S1375,control,negative,tbh,True,text,marker_moved_to_start,1.6855469942092896,,tbh only complaint is that it tracks calorie burn completely wrong
+olmo2-7b,S0539,control,negative,ngl,True,knockout,ref,5.22265625,0.0,complete waste of cash ngl
+olmo2-7b,S0539,control,negative,ngl,True,knockout,marker,5.171875,-0.05078125,complete waste of cash ngl
+olmo2-7b,S0539,control,negative,ngl,True,knockout,last_words,4.2734375,-0.94921875,complete waste of cash ngl
+olmo2-7b,S0539,control,negative,ngl,True,knockout,random,-0.578125,-5.80078125,complete waste of cash ngl
+olmo2-7b,S0539,control,negative,ngl,True,text,original,5.84375,,
+olmo2-7b,S0539,control,negative,ngl,True,text,genz,5.23828125,,complete waste of cash ngl
+olmo2-7b,S0539,control,negative,ngl,True,text,marker_removed,5.609375,,complete waste of cash
+olmo2-7b,S0539,control,negative,ngl,True,text,marker_moved_to_start,4.6015625,,ngl complete waste of cash

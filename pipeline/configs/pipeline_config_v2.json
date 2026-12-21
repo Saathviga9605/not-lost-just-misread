@@ -1,0 +1,134 @@
+{
+  "version": "2.0",
+  "random_seed": 20261106,
+  "paths": {
+    "dynasent_raw_dir": "data/raw/dynasent/dynasent-v1.1",
+    "amazon_raw_dir_v2": "data/raw/amazon_v2",
+    "intermediate_dir": "data/intermediate/v2",
+    "processed_dir": "data/processed/v2",
+    "reports_dir": "data/reports/v2",
+    "logs_dir": "data/logs/v2",
+    "v1_snapshot": "data/configs/v2/v1_snapshot_sha256.json"
+  },
+  "targets": {
+    "per_dataset_total": 2500,
+    "class_counts": {
+      "positive": 834,
+      "negative": 833,
+      "neutral": 833
+    }
+  },
+  "dynasent": {
+    "round": 1,
+    "source_split": "train",
+    "label_field": "gold_label",
+    "min_annotator_agreement": 4,
+    "exclude_reviews_in_round1_dev_test": true,
+    "max_sentences_per_review": 1,
+    "assessment_pool_per_class": 2000,
+    "assessment_pool_note": "Rule-eligible sentences are shuffled with the seed; the first N per class receive model diagnostics and context checks, and are sampled in that order. If the quota is not met, N is reported as the limit (no silent relaxation).",
+    "contested_gold_rule": "all three models predict the same label L != gold AND mean probability of L >= 0.80 -> sentiment_clarity=ambiguous (gold label kept unchanged; excluded from primary; routed to human audit)",
+    "mixed_exploratory": "gold_label == 'mixed' with >= 4/5 agreement and rule QC passed"
+  },
+  "amazon": {
+    "hf_repo": "McAuley-Lab/Amazon-Reviews-2023",
+    "hf_file_template": "raw/review_categories/{category}.jsonl",
+    "categories": [
+      "Books",
+      "Electronics",
+      "Beauty_and_Personal_Care",
+      "Home_and_Kitchen",
+      "Musical_Instruments",
+      "Pet_Supplies",
+      "Sports_and_Outdoors",
+      "Software"
+    ],
+    "slices_per_category": 25,
+    "slice_bytes": 1000000,
+    "offset_method": "seeded uniform random byte offsets over the whole file (numpy default_rng(seed + category index)), sorted; partial first/last lines dropped",
+    "rating_strata": {
+      "low_1_2": [
+        1,
+        2
+      ],
+      "mid_3": [
+        3
+      ],
+      "high_4_5": [
+        4,
+        5
+      ]
+    },
+    "reviews_per_stratum_per_category": 800,
+    "rating_use": "ONLY to stratify which reviews are inspected and as metadata; never used for labels or acceptance",
+    "max_sentences_per_review": 1,
+    "sentence_choice": "sha256(seed|pick|review_id) mod n_valid among sentences passing qc_rules_v2"
+  },
+  "annotation": {
+    "models": {
+      "A": {
+        "id": "j-hartmann/sentiment-roberta-large-english-3-classes",
+        "revision": "81cdc0fe3eee1bc18d95ffdfb56b2151a39c9007",
+        "type": "sequence classification (3 classes)",
+        "training_background": "fine-tuned RoBERTa-large on 5,304 manually annotated social-media posts and reviews (per model card)"
+      },
+      "B": {
+        "id": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "revision": "3216a57f2a0d9c45a2e6c20157c20c49fb4bf9c7",
+        "type": "sequence classification (3 classes)",
+        "training_background": "RoBERTa-base pretrained on ~124M tweets, fine-tuned on TweetEval sentiment"
+      },
+      "C": {
+        "id": "MoritzLaurer/deberta-v3-base-zeroshot-v2.0",
+        "revision": "8e7e5af5983a0ddb1a5b45a38b129ab69e2258e8",
+        "type": "NLI zero-shot (entailment vs not_entailment)",
+        "training_background": "DeBERTa-v3-base trained on NLI/classification-as-NLI data; no sentiment-specific or Twitter fine-tuning",
+        "hypothesis_template": "The sentiment of this review sentence is {}.",
+        "label_conversion": "softmax over the entailment logits of the 3 hypotheses (equivalent to HF zero-shot pipeline multi_label=False)"
+      }
+    },
+    "rejected_third_model": {
+      "id": "lxyuan/distilbert-base-multilingual-cased-sentiments-student",
+      "revision": "cf991100d706c13c0a080c097134c05b7f436c45",
+      "reason": "probe sentences showed near-uniform probabilities (0.37/0.31/0.31) on plain factual statements; cannot express neutral confidently, would make 3-way neutral agreement impossible for calibration rather than linguistic reasons"
+    },
+    "batch_size": 32,
+    "max_length": 128,
+    "device": "cpu",
+    "torch_seed": 20261106,
+    "acceptance": {
+      "unanimity_required": true,
+      "polar_min_mean_prob": 0.6,
+      "neutral_min_mean_prob": 0.6,
+      "mixed_rule": "mean p_positive >= 0.20 AND mean p_negative >= 0.20 -> mixed",
+      "neutral_cue_rule": "neutral-labelled sentence containing an evaluative cue from qc_rules_v2.EVAL_CUES -> ambiguous (possible implicit polarity)",
+      "two_of_three": "unresolved_disagreement (excluded from primary, kept in unresolved file)",
+      "no_majority": "unresolved_disagreement",
+      "llm_adjudicator": "none used: no API access and no local instruction model fast enough on CPU; unresolved items are excluded, not forced"
+    },
+    "intensity_bands_mean_prob_of_label": {
+      "strong": 0.9,
+      "moderate": 0.75,
+      "weak": 0.5,
+      "below": "uncertain",
+      "neutral": "not_applicable"
+    },
+    "confidence_note": "softmax scores are uncalibrated; no calibration was tested",
+    "model_C_scope": {
+      "script": "scripts/v2/12b_select_C_subset.py",
+      "rule": "C runs only on Amazon candidates where A==B, context self_contained, and not (neutral with evaluative cue); polar rows capped at 1500/class in sha256(seed|amz_sample|review_id) order; all rule-viable neutral rows included",
+      "rationale": "3/3 unanimity is required, so C cannot change the outcome of other rows; cuts CPU time ~4h -> ~1h",
+      "dynasent": "C not run on DynaSent (human gold labels); contested-gold diagnostic uses A+B agreement with mean p>=0.80 where C absent",
+      "effect": "excluded-without-C rows are labelled explicitly (excluded_context_prefilter, excluded_possible_implicit_polarity, not_assessed_beyond_capacity, AB_disagree_C_not_run); nothing is forced"
+    }
+  },
+  "splits": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15,
+    "group_key": "original_review_id",
+    "stratify_by": "sentiment_label"
+  },
+  "near_duplicate_threshold_token_set_ratio": 90,
+  "ordering": "per-record sha256(seed|purpose|id) keys for all shuffles/sampling/splits"
+}

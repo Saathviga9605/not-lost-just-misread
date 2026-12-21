@@ -1,0 +1,18 @@
+# restored Amazon text and downloaded slices (never commit)
+data/restored/
+# run outputs and archives
+*.zip
+# local working files
+_archive/
+CIRCUIT/
+work/
+paper/
+# python / notebooks / OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+*.env
+.DS_Store
+Thumbs.db
+*.pptx

@@ -1,0 +1,64 @@
+# 1. Behaviour (fixed offsets)
+qwen3-8b-base: original 0.879 lower 0.880 genz 0.803 | cost 7.5 [5.3,9.8] McNemar 136:49 p=1.2e-10
+   cost by label: {'positive': 8.3, 'negative': -3.2, 'neutral': 18.8}
+olmo2-7b: original 0.793 lower 0.804 genz 0.796 | cost -0.3 [-2.9,2.2] McNemar 109:113 p=0.84
+   cost by label: {'positive': 0.9, 'negative': -5.3, 'neutral': 3.6}
+deepseek-7b-base: original 0.812 lower 0.797 genz 0.706 | cost 10.6 [7.8,13.4] McNemar 201:79 p=2e-13
+   cost by label: {'positive': 26.4, 'negative': 0.8, 'neutral': 0.3}
+
+# 2. Mechanism
+qwen3-8b-base (36 layers): flips n=124, reproduction orig right 0.98 genz wrong 0.99
+   patch final: first layer median recovery>=0.5: L21 (0.60 depth); AUC 0.40
+   patch suffix: first layer median recovery>=0.5: L19 (0.54 depth); AUC 0.46
+   knockout all layers, flips fixed: marker 0.28 vs random 0.15 (n=92, 20:8, p=0.036)
+olmo2-7b (32 layers): flips n=101, reproduction orig right 0.99 genz wrong 0.98
+   patch final: first layer median recovery>=0.5: L16 (0.52 depth); AUC 0.51
+   patch suffix: first layer median recovery>=0.5: L16 (0.52 depth); AUC 0.52
+   knockout all layers, flips fixed: marker 0.34 vs random 0.25 (n=85, 21:13, p=0.23)
+deepseek-7b-base (30 layers): flips n=173, reproduction orig right 0.98 genz wrong 0.99
+   patch final: first layer median recovery>=0.5: L16 (0.55 depth); AUC 0.49
+   patch suffix: first layer median recovery>=0.5: L10 (0.34 depth); AUC 0.66
+   knockout all layers, flips fixed: marker 0.46 vs random 0.12 (n=146, 64:14, p=8.6e-09)
+
+# 3. Position control (flips)
+qwen3-8b-base marker_at_end=True n=65: block marker 0.29 last words 0.12 random 0.17 (15:4, p=0.019) | removed 0.35 moved 0.31
+qwen3-8b-base marker_at_end=False n=27: block marker 0.30 last words 0.26 random 0.26 (5:4, p=1) | removed 0.26 moved nan
+olmo2-7b marker_at_end=True n=60: block marker 0.35 last words 0.23 random 0.20 (14:7, p=0.19) | removed 0.37 moved 0.37
+olmo2-7b marker_at_end=False n=25: block marker 0.36 last words 0.52 random 0.36 (2:6, p=0.29) | removed 0.36 moved nan
+deepseek-7b-base marker_at_end=True n=114: block marker 0.58 last words 0.07 random 0.09 (64:6, p=2.4e-13) | removed 0.65 moved 0.52
+deepseek-7b-base marker_at_end=False n=32: block marker 0.09 last words 0.16 random 0.19 (3:5, p=0.73) | removed 0.22 moved nan
+
+# 4. Steering (alpha 2) and Gen Z probe
+qwen3-8b-base: slang errors 140
+   depth 0.20: fixed steer 0.23 vs random 0.08 (26:5, p=0.00019)
+   depth 0.29: fixed steer 0.25 vs random 0.14 (25:10, p=0.017)
+   depth 0.40: fixed steer 0.19 vs random 0.13 (20:12, p=0.22)
+   depth 0.51: fixed steer 0.11 vs random 0.10 (8:7, p=1)
+   depth 0.60: fixed steer 0.05 vs random 0.03 (5:2, p=0.45)
+   probe depth 0.20: reads slang errors right 78/140 = 0.56 (chance .33, p=5e-08)
+   probe depth 0.29: reads slang errors right 81/140 = 0.58 (chance .33, p=2e-09)
+   probe depth 0.40: reads slang errors right 83/140 = 0.59 (chance .33, p=3e-10)
+   probe depth 0.51: reads slang errors right 93/140 = 0.66 (chance .33, p=1e-15)
+   probe depth 0.60: reads slang errors right 90/140 = 0.64 (chance .33, p=7e-14)
+olmo2-7b: slang errors 114
+   depth 0.19: fixed steer 0.21 vs random 0.16 (15:9, p=0.31)
+   depth 0.29: fixed steer 0.18 vs random 0.16 (12:10, p=0.83)
+   depth 0.39: fixed steer 0.11 vs random 0.10 (8:7, p=1)
+   depth 0.52: fixed steer 0.04 vs random 0.05 (3:4, p=1)
+   depth 0.61: fixed steer 0.03 vs random 0.03 (3:3, p=1)
+   probe depth 0.19: reads slang errors right 63/114 = 0.55 (chance .33, p=1e-06)
+   probe depth 0.29: reads slang errors right 62/114 = 0.54 (chance .33, p=3e-06)
+   probe depth 0.39: reads slang errors right 67/114 = 0.59 (chance .33, p=2e-08)
+   probe depth 0.52: reads slang errors right 66/114 = 0.58 (chance .33, p=7e-08)
+   probe depth 0.61: reads slang errors right 59/114 = 0.52 (chance .33, p=4e-05)
+deepseek-7b-base: slang errors 201
+   depth 0.21: fixed steer 0.18 vs random 0.06 (32:7, p=7e-05)
+   depth 0.31: fixed steer 0.13 vs random 0.07 (20:7, p=0.019)
+   depth 0.41: fixed steer 0.09 vs random 0.10 (11:13, p=0.84)
+   depth 0.48: fixed steer 0.04 vs random 0.03 (7:4, p=0.55)
+   depth 0.59: fixed steer 0.02 vs random 0.03 (3:4, p=1)
+   probe depth 0.21: reads slang errors right 143/201 = 0.71 (chance .33, p=8e-28)
+   probe depth 0.31: reads slang errors right 146/201 = 0.73 (chance .33, p=6e-30)
+   probe depth 0.41: reads slang errors right 146/201 = 0.73 (chance .33, p=6e-30)
+   probe depth 0.48: reads slang errors right 152/201 = 0.76 (chance .33, p=2e-34)
+   probe depth 0.59: reads slang errors right 149/201 = 0.74 (chance .33, p=4e-32)
