@@ -245,3 +245,30 @@ code(src("probe_control"))
 code("OUTC = main_probe_control(pairs)")
 code(DOWNLOAD.format(name="probe_control_results", root="OUTC"))
 nb(cells, "06_probe_control.ipynb")
+
+# ---------------------------------------------------------------- 07 circuit-specificity and formal-only repair controls
+for key, name, fn in [("qwen3-8b-base", "Qwen/Qwen3-8B-Base", "07_controls_qwen3_8b.ipynb"),
+                      ("deepseek-7b-base", "deepseek-ai/deepseek-llm-7b-base", "07_controls_deepseek_7b.ipynb")]:
+    cells, md, code = cellmaker()
+    md(f"""# Controls for {key}: is the circuit specific to register, and does the repair need Gen Z data?
+A. Attribution on formal sentences of different labels gives the components that carry ordinary sentiment; it is compared
+   with the register circuit by overlap and by real patching on held-out Gen Z flips and held-out formal contrasts.
+B. Circuit and all-layer LoRA trained on formal originals only, 3 seeds, same split and settings as the repair run.
+The repair run's circuit, split and frozen-model scores are embedded, so results line up with the paper.
+
+**Colab**: A100 or L4, Runtime -> Run all. Resumable. The results zip downloads at the end.""")
+    code(SETUP.replace("{sub}", "repair"))
+    code(LOADALL)
+    code(rob)
+    code(src("repair"))
+    RP = R / "results" / "repair" / key
+    files = {n: emb((RP / n).read_bytes()) for n in ("meta.json", "attribution.csv", "split.csv", "eval_base_s0.csv")}
+    code(f'''REPAIR_FILES = {json.dumps(files)}
+OUTP = ROOT / "repair" / "{key}"; OUTP.mkdir(parents=True, exist_ok=True)
+for n, b in REPAIR_FILES.items():
+    if not (OUTP / n).exists() or n != "meta.json": (OUTP / n).write_bytes(gzip.decompress(base64.b64decode(b)))
+print("repair-run files ->", OUTP, sorted(REPAIR_FILES))''')
+    code(src("controls"))
+    code(f'OUTP = main_controls(pairs, cal, "{key}", "{name}")')
+    code(DOWNLOAD.format(name=f"controls_{key}", root="OUTP"))
+    nb(cells, fn)
