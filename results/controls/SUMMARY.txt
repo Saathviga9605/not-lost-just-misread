@@ -1,0 +1,23 @@
+######## qwen3-8b-base
+A. overlap with the formal sentiment set: heads 26/32 (chance 0.89), MLPs 3/4; rank correlation heads 0.49, MLPs 0.79
+   patch_genz_flips: random 0.323 (n=70), register circuit 0.957 (n=70), sentiment set 0.971 (n=70)
+   patch_formal_contrasts: random 0.063 (n=200), register circuit 0.980 (n=200), sentiment set 0.970 (n=200)
+B. repair with and without Gen Z training data (test pairs, mean over 3 seeds)
+   circuit trained on both versions  orig 0.941  genz 0.903  cost 3.8  repaired 0.63  broken 0.025
+   circuit trained on formal only    orig 0.934  genz 0.887  cost 4.7  repaired 0.48  broken 0.025
+   circuit Gen Z accuracy, both minus formal-only: +1.6 [+0.4, +2.9]; cost difference -0.9 [-2.5, +0.7]; formal-only gives 75% of the Gen Z accuracy gain over the frozen model
+   all     trained on both versions  orig 0.946  genz 0.913  cost 3.3  repaired 0.76  broken 0.024
+   all     trained on formal only    orig 0.946  genz 0.899  cost 4.7  repaired 0.56  broken 0.022
+   all     Gen Z accuracy, both minus formal-only: +1.4 [-0.1, +2.9]; cost difference -1.4 [-3.1, +0.2]; formal-only gives 81% of the Gen Z accuracy gain over the frozen model
+
+######## deepseek-7b-base
+A. overlap with the formal sentiment set: heads 24/32 (chance 1.07), MLPs 3/4; rank correlation heads 0.44, MLPs 0.66
+   patch_genz_flips: random 0.268 (n=97), register circuit 0.990 (n=97), sentiment set 0.959 (n=97)
+   patch_formal_contrasts: random 0.043 (n=200), register circuit 0.995 (n=200), sentiment set 1.000 (n=200)
+B. repair with and without Gen Z training data (test pairs, mean over 3 seeds)
+   circuit trained on both versions  orig 0.916  genz 0.853  cost 6.4  repaired 0.80  broken 0.083
+   circuit trained on formal only    orig 0.947  genz 0.891  cost 5.6  repaired 0.65  broken 0.023
+   circuit Gen Z accuracy, both minus formal-only: -3.9 [-6.4, -1.4]; cost difference +0.7 [-1.8, +3.2]; formal-only gives 140% of the Gen Z accuracy gain over the frozen model
+   all     trained on both versions  orig 0.930  genz 0.803  cost 12.7  repaired 0.81  broken 0.146
+   all     trained on formal only    orig 0.945  genz 0.894  cost 5.1  repaired 0.75  broken 0.036
+   all     Gen Z accuracy, both minus formal-only: -9.1 [-11.6, -6.6]; cost difference +7.6 [+5.2, +10.0]; formal-only gives 298% of the Gen Z accuracy gain over the frozen model
