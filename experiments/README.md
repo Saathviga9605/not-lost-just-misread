@@ -1,3 +1,5 @@
+| `07_controls_{qwen3_8b,deepseek_7b}` | Circuit specificity (formal sentiment attribution) and formal-only repair baselines | §4.4, §5 | `results/controls` |
+| `08_human_vs_llm` | Human-written vs LLM-written rewrites of 1,000 originals: text comparison and slang cost, 6 models x 3 prompts | planned | not yet run |
 | `06_probe_control` | Gen Z probe with lexical controls: rewrites without polarity slang, against bag-of-words, shuffled-label and majority baselines | §5.1 | `results/probe_control` |
 # Experiments
 

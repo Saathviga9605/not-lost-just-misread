@@ -272,3 +272,42 @@ print("repair-run files ->", OUTP, sorted(REPAIR_FILES))''')
     code(f'OUTP = main_controls(pairs, cal, "{key}", "{name}")')
     code(DOWNLOAD.format(name=f"controls_{key}", root="OUTP"))
     nb(cells, fn)
+
+# ---------------------------------------------------------------- 08 human-written vs LLM-written rewrites
+cells, md, code = cellmaker()
+md("""# Human-written vs LLM-written Gen Z rewrites (1,000 originals, 3 base + 3 chat models x 3 prompts)
+Each annotator rewrote 500 originals from the retained pairs (250 DynaSent + 250 Amazon). This notebook compares their
+rewrites with the LLM rewrites of the same originals: as text, and in the slang cost they cause.
+
+**Before running**: upload the two returned sheets (`GenZ_HumanRewrite_Annotator_A*.xlsx`, `..._B*.xlsx`) to the Colab
+file panel, or run the upload cell and pick them. The originals come from the sheets, so no Amazon download is needed.
+
+**Colab**: A100 or L4, Runtime -> Run all. Resumable. The results zip downloads at the end.""")
+code(SETUP.replace("{sub}", "human_vs_llm"))
+HDATA = json.dumps({"pairs": emb((R / "data" / "pairs.csv").read_bytes()), "cal": emb((R / "data" / "calibration.csv").read_bytes()),
+                    "key": emb((R / "data" / "annotations" / "human_rewrite_key.csv").read_bytes())})
+code("DATA = " + HDATA + '''
+import base64, gzip, io, glob, pandas as pd
+_u = lambda k: gzip.decompress(base64.b64decode(DATA[k]))
+pairs = pd.read_csv(io.BytesIO(_u("pairs"))); cal = pd.read_csv(io.BytesIO(_u("cal"))); key = pd.read_csv(io.BytesIO(_u("key")))
+def find_sheets():
+    return {a: sorted(glob.glob(f"/content/**/*Annotator_{a}*.xlsx", recursive=True)) for a in "AB"}
+S = find_sheets()
+if not all(S.values()):
+    from google.colab import files; files.upload(); S = find_sheets()
+assert all(len(v) == 1 for v in S.values()), f"need exactly one sheet per annotator, found {S}"
+SHEETS = {a: v[0] for a, v in S.items()}; print(SHEETS, "|", len(key), "key rows,", len(cal), "calibration")''')
+code(rob)
+code(src("human_compare"))
+code('''H = load_human(SHEETS, key, pairs)
+RUNS = [  # key, HF name, chat model?, prompts (as in the robustness run)
+    ("qwen3-8b-base", "Qwen/Qwen3-8B-Base", False, list(PROMPTS)),
+    ("olmo2-7b", "allenai/OLMo-2-1124-7B", False, list(PROMPTS)),
+    ("deepseek-7b-base", "deepseek-ai/deepseek-llm-7b-base", False, list(PROMPTS)),
+    ("qwen3-8b-instruct", "Qwen/Qwen3-8B", True, list(PROMPTS)),
+    ("olmo2-7b-instruct", "allenai/OLMo-2-1124-7B-Instruct", True, list(PROMPTS)),
+    ("deepseek-7b-chat", "deepseek-ai/deepseek-llm-7b-chat", True, list(PROMPTS)),
+]
+OUTH = main_human(H, cal, RUNS)''')
+code(DOWNLOAD.format(name="human_vs_llm_results", root="OUTH"))
+nb(cells, "08_human_vs_llm.ipynb")
