@@ -121,7 +121,7 @@ def summary(key, d):
     for setting, g in d.groupby("setting"):
         one = g[g.depth == g.depth.min()]; n = len(one); lab = one.label.value_counts(); maj = lab.max() / n
         bow = one.bow.mean()
-        print(f"[{setting}] held-out flips n={n}  labels {{LABELS[i]: int(c) for i, c in lab.items()}}"
+        print(f"[{setting}] held-out flips n={n}  labels {dict((LABELS[i], int(c)) for i, c in lab.items())}"
               f"  majority {maj:.3f}  bag-of-words {bow:.3f}" + (f"  shuffled-label probe {g.shuffled.mean():.3f}" if setting == "clean" else ""))
         for dp, h in g.groupby("depth"):
             k = int(h.probe.sum()); bal = np.mean([h[h.label == c].probe.mean() for c in sorted(h.label.unique())])

@@ -1,0 +1,43 @@
+pairs without polarity slang (clean): 1912 of 2306 {'neutral tags only': 1593, 'no listed marker': 319}
+
+######## qwen3-8b-base
+[clean] held-out flips n=189  labels {'neutral': 118, 'positive': 62, 'negative': 9}  majority 0.624  bag-of-words 0.656  shuffled-label probe 0.320
+   depth 0.20: probe acc 0.688  balanced 0.564  p(vs majority) 4.1e-02  vs bag-of-words: 32 probe-only, 26 bow-only, McNemar p 5.1e-01
+   depth 0.29: probe acc 0.725  balanced 0.552  p(vs majority) 2.3e-03  vs bag-of-words: 39 probe-only, 26 bow-only, McNemar p 1.4e-01
+   depth 0.40: probe acc 0.720  balanced 0.594  p(vs majority) 3.7e-03  vs bag-of-words: 44 probe-only, 32 bow-only, McNemar p 2.1e-01
+   depth 0.51: probe acc 0.725  balanced 0.573  p(vs majority) 2.3e-03  vs bag-of-words: 39 probe-only, 26 bow-only, McNemar p 1.4e-01
+   depth 0.60: probe acc 0.730  balanced 0.571  p(vs majority) 1.4e-03  vs bag-of-words: 39 probe-only, 25 bow-only, McNemar p 1.0e-01
+[paper] held-out flips n=214  labels {'neutral': 123, 'positive': 80, 'negative': 11}  majority 0.575  bag-of-words 0.631
+   depth 0.20: probe acc 0.706  balanced 0.655  p(vs majority) 5.4e-05  vs bag-of-words: 39 probe-only, 23 bow-only, McNemar p 5.6e-02
+   depth 0.29: probe acc 0.678  balanced 0.551  p(vs majority) 1.3e-03  vs bag-of-words: 43 probe-only, 33 bow-only, McNemar p 3.0e-01
+   depth 0.40: probe acc 0.687  balanced 0.563  p(vs majority) 4.9e-04  vs bag-of-words: 49 probe-only, 37 bow-only, McNemar p 2.4e-01
+   depth 0.51: probe acc 0.706  balanced 0.550  p(vs majority) 5.4e-05  vs bag-of-words: 48 probe-only, 32 bow-only, McNemar p 9.3e-02
+   depth 0.60: probe acc 0.729  balanced 0.571  p(vs majority) 2.1e-06  vs bag-of-words: 50 probe-only, 29 bow-only, McNemar p 2.4e-02
+
+######## olmo2-7b
+[clean] held-out flips n=169  labels {'neutral': 107, 'positive': 46, 'negative': 16}  majority 0.633  bag-of-words 0.663  shuffled-label probe 0.317
+   depth 0.19: probe acc 0.704  balanced 0.570  p(vs majority) 3.2e-02  vs bag-of-words: 32 probe-only, 25 bow-only, McNemar p 4.3e-01
+   depth 0.29: probe acc 0.722  balanced 0.614  p(vs majority) 9.3e-03  vs bag-of-words: 36 probe-only, 26 bow-only, McNemar p 2.5e-01
+   depth 0.39: probe acc 0.746  balanced 0.658  p(vs majority) 1.2e-03  vs bag-of-words: 35 probe-only, 21 bow-only, McNemar p 8.1e-02
+   depth 0.52: probe acc 0.734  balanced 0.634  p(vs majority) 3.6e-03  vs bag-of-words: 33 probe-only, 21 bow-only, McNemar p 1.3e-01
+   depth 0.61: probe acc 0.722  balanced 0.632  p(vs majority) 9.3e-03  vs bag-of-words: 30 probe-only, 20 bow-only, McNemar p 2.0e-01
+[paper] held-out flips n=194  labels {'neutral': 111, 'positive': 62, 'negative': 21}  majority 0.572  bag-of-words 0.660
+   depth 0.19: probe acc 0.665  balanced 0.575  p(vs majority) 5.2e-03  vs bag-of-words: 34 probe-only, 33 bow-only, McNemar p 1.0e+00
+   depth 0.29: probe acc 0.706  balanced 0.632  p(vs majority) 8.2e-05  vs bag-of-words: 38 probe-only, 29 bow-only, McNemar p 3.3e-01
+   depth 0.39: probe acc 0.706  balanced 0.642  p(vs majority) 8.2e-05  vs bag-of-words: 38 probe-only, 29 bow-only, McNemar p 3.3e-01
+   depth 0.52: probe acc 0.716  balanced 0.648  p(vs majority) 2.3e-05  vs bag-of-words: 36 probe-only, 25 bow-only, McNemar p 2.0e-01
+   depth 0.61: probe acc 0.696  balanced 0.628  p(vs majority) 2.6e-04  vs bag-of-words: 33 probe-only, 26 bow-only, McNemar p 4.3e-01
+
+######## deepseek-7b-base
+[clean] held-out flips n=288  labels {'positive': 189, 'neutral': 77, 'negative': 22}  majority 0.656  bag-of-words 0.726  shuffled-label probe 0.388
+   depth 0.21: probe acc 0.760  balanced 0.712  p(vs majority) 8.5e-05  vs bag-of-words: 38 probe-only, 28 bow-only, McNemar p 2.7e-01
+   depth 0.31: probe acc 0.781  balanced 0.704  p(vs majority) 2.5e-06  vs bag-of-words: 45 probe-only, 29 bow-only, McNemar p 8.1e-02
+   depth 0.41: probe acc 0.788  balanced 0.707  p(vs majority) 6.7e-07  vs bag-of-words: 46 probe-only, 28 bow-only, McNemar p 4.7e-02
+   depth 0.48: probe acc 0.795  balanced 0.716  p(vs majority) 1.7e-07  vs bag-of-words: 48 probe-only, 28 bow-only, McNemar p 2.9e-02
+   depth 0.59: probe acc 0.788  balanced 0.702  p(vs majority) 6.7e-07  vs bag-of-words: 48 probe-only, 30 bow-only, McNemar p 5.4e-02
+[paper] held-out flips n=342  labels {'positive': 234, 'neutral': 81, 'negative': 27}  majority 0.684  bag-of-words 0.725
+   depth 0.21: probe acc 0.772  balanced 0.715  p(vs majority) 2.1e-04  vs bag-of-words: 48 probe-only, 32 bow-only, McNemar p 9.3e-02
+   depth 0.31: probe acc 0.795  balanced 0.704  p(vs majority) 3.0e-06  vs bag-of-words: 55 probe-only, 31 bow-only, McNemar p 1.3e-02
+   depth 0.41: probe acc 0.801  balanced 0.721  p(vs majority) 8.7e-07  vs bag-of-words: 58 probe-only, 32 bow-only, McNemar p 8.0e-03
+   depth 0.48: probe acc 0.813  balanced 0.716  p(vs majority) 5.9e-08  vs bag-of-words: 59 probe-only, 29 bow-only, McNemar p 1.8e-03
+   depth 0.59: probe acc 0.798  balanced 0.692  p(vs majority) 1.6e-06  vs bag-of-words: 55 probe-only, 30 bow-only, McNemar p 8.8e-03

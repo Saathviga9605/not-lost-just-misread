@@ -1,4 +1,4 @@
-| `06_probe_control` | Gen Z probe with lexical controls: rewrites without polarity slang, against bag-of-words, shuffled-label and majority baselines | §5.1 (planned) | not yet run |
+| `06_probe_control` | Gen Z probe with lexical controls: rewrites without polarity slang, against bag-of-words, shuffled-label and majority baselines | §5.1 | `results/probe_control` |
 # Experiments
 
 All model runs were done in Google Colab (A100 or L4) in bf16. Each notebook in `notebooks/` is self-contained: it

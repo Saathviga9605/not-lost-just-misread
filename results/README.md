@@ -81,3 +81,15 @@ Paired bootstrap, Gen Z accuracy of circuit LoRA minus each alternative (points)
 
 Annotators agree with each other at κ = .955 and with the dataset labels at κ = .92 / .93. Restricting to the 187
 human-confirmed items leaves the slang cost essentially unchanged (`python analysis/amazon_label_check.py`).
+
+## Gen Z probe with lexical controls (`probe_control/`)
+
+Held-out flips on the 1,912 rewrites without polarity slang; probe on mean-pooled Gen Z review tokens, best of 20-60% depth range shown as a range.
+
+| Model | n flips | Majority | Bag-of-words | Shuffled-label probe | Probe |
+|---|---|---|---|---|---|
+| Qwen3-8B | 189 | .624 | .656 | .320 | .688-.730 |
+| OLMo-2-7B | 169 | .633 | .663 | .317 | .704-.746 |
+| DeepSeek-7B | 288 | .656 | .726 | .388 | .760-.795 |
+
+The probe beats the majority baseline at every depth (p <= .04); it beats bag-of-words significantly only for DeepSeek at 40-50% depth (McNemar p = .03-.05). Full output: `probe_control/SUMMARY.txt`. Cached features (~190 MB per model) are not included; the notebook recreates them.

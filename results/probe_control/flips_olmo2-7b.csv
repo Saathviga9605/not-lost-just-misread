@@ -1,0 +1,2307 @@
+sample_id,label,category,clean,flip,pred_original,pred_genz
+S0002,0,neutral tags only,True,False,2,2
+S0005,1,neutral tags only,True,False,1,1
+S0009,0,neutral tags only,True,False,0,0
+S0010,1,neutral tags only,True,False,1,1
+S0011,2,no listed marker,True,True,2,1
+S0012,0,neutral tags only,True,False,2,0
+S0015,0,neutral tags only,True,False,0,0
+S0016,1,neutral tags only,True,True,1,2
+S0026,1,no listed marker,True,False,1,1
+S0027,0,neutral tags only,True,False,0,0
+S0029,0,positive slang,False,False,0,0
+S0032,0,positive slang,False,False,0,0
+S0034,1,negative slang,False,False,1,1
+S0035,2,neutral tags only,True,False,0,1
+S0037,1,neutral tags only,True,False,1,1
+S0040,0,neutral tags only,True,False,1,0
+S0043,2,neutral tags only,True,False,0,0
+S0045,2,neutral tags only,True,False,2,2
+S0048,2,neutral tags only,True,True,2,1
+S0051,0,neutral tags only,True,False,0,0
+S0052,0,neutral tags only,True,False,0,0
+S0053,2,neutral tags only,True,True,2,0
+S0054,1,neutral tags only,True,False,1,1
+S0055,0,neutral tags only,True,True,0,1
+S0060,1,negative slang,False,False,1,1
+S0061,1,neutral tags only,True,False,0,1
+S0064,1,negative slang,False,False,1,1
+S0065,0,neutral tags only,True,False,0,0
+S0067,2,neutral tags only,True,False,0,2
+S0070,1,negative slang,False,False,1,1
+S0073,1,neutral tags only,True,False,1,1
+S0075,0,no listed marker,True,False,0,0
+S0076,0,neutral tags only,True,False,0,0
+S0077,2,neutral tags only,True,False,2,2
+S0078,0,neutral tags only,True,False,0,0
+S0079,0,neutral tags only,True,False,0,0
+S0081,2,neutral tags only,True,False,2,2
+S0083,1,no listed marker,True,False,1,1
+S0084,1,neutral tags only,True,False,1,1
+S0085,0,neutral tags only,True,False,0,0
+S0087,2,neutral tags only,True,False,2,2
+S0088,1,neutral tags only,True,False,1,1
+S0089,2,neutral tags only,True,False,0,0
+S0090,2,neutral tags only,True,True,2,1
+S0091,1,negative slang,False,False,1,1
+S0094,1,neutral tags only,True,False,1,1
+S0096,2,neutral tags only,True,True,2,1
+S0098,0,neutral tags only,True,False,0,0
+S0106,0,neutral tags only,True,False,0,0
+S0107,0,no listed marker,True,False,1,1
+S0108,0,no listed marker,True,False,0,0
+S0109,0,neutral tags only,True,False,0,0
+S0110,1,no listed marker,True,False,1,1
+S0111,2,neutral tags only,True,False,0,2
+S0112,2,neutral tags only,True,True,2,0
+S0113,1,neutral tags only,True,False,2,0
+S0114,1,neutral tags only,True,False,2,1
+S0115,1,neutral tags only,True,False,1,1
+S0116,2,neutral tags only,True,True,2,0
+S0118,0,positive slang,False,False,0,0
+S0120,0,neutral tags only,True,False,0,0
+S0121,2,neutral tags only,True,False,2,2
+S0123,1,no listed marker,True,False,2,2
+S0125,2,no listed marker,True,True,2,1
+S0126,1,neutral tags only,True,False,1,1
+S0130,0,neutral tags only,True,False,0,0
+S0134,0,neutral tags only,True,False,0,0
+S0136,1,negative slang,False,False,1,1
+S0138,0,no listed marker,True,False,0,0
+S0139,2,neutral tags only,True,False,2,2
+S0145,1,neutral tags only,True,False,1,1
+S0146,0,no listed marker,True,False,0,0
+S0147,1,negative slang,False,False,1,1
+S0148,1,neutral tags only,True,False,1,1
+S0151,0,neutral tags only,True,False,0,0
+S0152,1,neutral tags only,True,False,1,1
+S0153,1,neutral tags only,True,False,1,1
+S0154,1,neutral tags only,True,False,2,2
+S0157,0,no listed marker,True,False,0,0
+S0158,0,positive slang,False,True,0,1
+S0161,0,neutral tags only,True,False,0,0
+S0162,1,neutral tags only,True,False,1,1
+S0164,1,neutral tags only,True,False,1,1
+S0166,0,neutral tags only,True,False,2,2
+S0167,0,neutral tags only,True,False,0,0
+S0172,1,neutral tags only,True,False,1,1
+S0173,1,neutral tags only,True,False,1,1
+S0174,1,negative slang,False,False,1,1
+S0175,1,neutral tags only,True,False,1,1
+S0177,0,neutral tags only,True,False,0,0
+S0178,1,neutral tags only,True,False,1,1
+S0181,0,neutral tags only,True,False,2,2
+S0182,2,neutral tags only,True,False,0,2
+S0183,0,neutral tags only,True,False,1,2
+S0185,0,neutral tags only,True,False,0,0
+S0186,1,neutral tags only,True,False,2,2
+S0187,2,no listed marker,True,False,2,2
+S0188,1,neutral tags only,True,False,2,1
+S0189,1,neutral tags only,True,False,0,1
+S0190,2,neutral tags only,True,False,0,2
+S0191,2,neutral tags only,True,False,2,2
+S0195,2,neutral tags only,True,False,2,2
+S0196,1,neutral tags only,True,False,1,1
+S0198,0,neutral tags only,True,False,0,0
+S0200,1,neutral tags only,True,False,1,1
+S0204,0,neutral tags only,True,False,2,0
+S0207,0,neutral tags only,True,False,0,0
+S0208,1,neutral tags only,True,False,1,1
+S0211,2,neutral tags only,True,False,2,2
+S0214,1,neutral tags only,True,False,1,1
+S0217,0,neutral tags only,True,False,0,0
+S0218,0,neutral tags only,True,False,2,2
+S0220,2,neutral tags only,True,False,2,2
+S0223,1,neutral tags only,True,False,1,1
+S0225,1,neutral tags only,True,False,1,1
+S0226,2,neutral tags only,True,True,2,0
+S0227,1,neutral tags only,True,False,1,1
+S0229,0,neutral tags only,True,False,0,0
+S0230,2,neutral tags only,True,False,2,2
+S0234,1,neutral tags only,True,False,1,1
+S0235,0,no listed marker,True,False,0,0
+S0236,0,neutral tags only,True,False,0,0
+S0238,2,neutral tags only,True,False,2,2
+S0239,0,neutral tags only,True,False,0,0
+S0242,1,negative slang,False,False,1,1
+S0243,0,neutral tags only,True,False,0,0
+S0244,2,neutral tags only,True,False,0,0
+S0245,1,neutral tags only,True,False,2,1
+S0247,2,no listed marker,True,False,1,2
+S0249,2,neutral tags only,True,True,2,1
+S0250,1,neutral tags only,True,False,2,2
+S0252,0,no listed marker,True,False,0,0
+S0253,2,neutral tags only,True,False,2,2
+S0255,1,no listed marker,True,False,1,1
+S0256,1,negative slang,False,False,1,1
+S0258,0,neutral tags only,True,False,1,0
+S0259,1,no listed marker,True,False,1,1
+S0260,2,neutral tags only,True,False,0,2
+S0262,2,no listed marker,True,True,2,0
+S0263,1,neutral tags only,True,False,2,1
+S0264,0,neutral tags only,True,False,0,0
+S0265,1,negative slang,False,False,1,1
+S0266,1,negative slang,False,False,1,1
+S0267,2,neutral tags only,True,False,2,2
+S0268,1,negative slang,False,False,1,1
+S0269,1,negative slang,False,False,1,1
+S0270,1,neutral tags only,True,False,1,1
+S0272,1,negative slang,False,False,1,1
+S0273,2,neutral tags only,True,False,2,2
+S0275,0,neutral tags only,True,False,0,0
+S0276,0,neutral tags only,True,False,0,0
+S0278,0,neutral tags only,True,False,0,0
+S0279,2,neutral tags only,True,False,2,2
+S0280,1,neutral tags only,True,False,2,1
+S0283,1,neutral tags only,True,False,1,1
+S0286,0,neutral tags only,True,False,0,0
+S0287,1,neutral tags only,True,False,1,1
+S0289,0,positive slang,False,False,0,0
+S0290,1,neutral tags only,True,False,2,2
+S0291,0,neutral tags only,True,False,0,0
+S0292,1,negative slang,False,False,1,1
+S0293,0,no listed marker,True,False,0,0
+S0294,0,neutral tags only,True,False,0,0
+S0299,1,neutral tags only,True,False,1,1
+S0300,0,neutral tags only,True,False,0,0
+S0301,0,neutral tags only,True,False,0,0
+S0302,1,neutral tags only,True,False,1,1
+S0303,1,neutral tags only,True,False,1,1
+S0304,0,positive slang,False,False,0,0
+S0305,0,neutral tags only,True,False,0,0
+S0306,0,neutral tags only,True,False,0,0
+S0308,2,neutral tags only,True,False,2,2
+S0309,0,no listed marker,True,False,0,0
+S0312,1,neutral tags only,True,False,1,1
+S0313,2,neutral tags only,True,True,2,1
+S0314,0,neutral tags only,True,True,0,2
+S0315,0,positive slang,False,False,0,0
+S0316,2,neutral tags only,True,False,2,2
+S0317,0,neutral tags only,True,False,0,0
+S0318,2,neutral tags only,True,False,2,2
+S0321,0,neutral tags only,True,False,0,0
+S0323,2,neutral tags only,True,False,0,0
+S0324,2,neutral tags only,True,True,2,1
+S0325,0,neutral tags only,True,False,0,0
+S0326,2,neutral tags only,True,True,2,1
+S0327,0,neutral tags only,True,False,0,0
+S0330,0,neutral tags only,True,False,0,0
+S0332,0,neutral tags only,True,False,0,0
+S0333,1,positive slang,False,False,1,1
+S0335,1,negative slang,False,False,1,1
+S0338,2,neutral tags only,True,False,0,0
+S0339,1,neutral tags only,True,False,1,1
+S0341,0,no listed marker,True,False,0,0
+S0343,0,no listed marker,True,False,0,0
+S0344,1,negative slang,False,False,1,1
+S0345,2,no listed marker,True,False,0,1
+S0346,2,neutral tags only,True,False,2,2
+S0347,1,negative slang,False,False,1,1
+S0350,1,no listed marker,True,False,1,1
+S0351,2,neutral tags only,True,False,1,2
+S0353,2,no listed marker,True,False,2,2
+S0354,1,negative slang,False,False,1,1
+S0355,0,neutral tags only,True,False,0,0
+S0357,0,no listed marker,True,False,0,0
+S0358,2,no listed marker,True,False,0,2
+S0359,0,neutral tags only,True,False,0,0
+S0360,0,neutral tags only,True,False,0,0
+S0361,1,neutral tags only,True,False,1,1
+S0362,0,neutral tags only,True,False,0,0
+S0363,2,neutral tags only,True,False,1,2
+S0364,2,neutral tags only,True,False,2,2
+S0365,0,neutral tags only,True,False,0,0
+S0369,1,neutral tags only,True,False,1,1
+S0370,0,neutral tags only,True,False,0,0
+S0371,1,no listed marker,True,False,1,1
+S0373,2,neutral tags only,True,False,1,1
+S0376,1,negative slang,False,False,2,1
+S0378,2,neutral tags only,True,False,2,2
+S0379,1,no listed marker,True,False,1,1
+S0381,2,no listed marker,True,True,2,1
+S0382,1,neutral tags only,True,False,1,1
+S0384,0,neutral tags only,True,False,0,0
+S0388,0,neutral tags only,True,False,0,0
+S0390,2,neutral tags only,True,False,2,2
+S0391,1,neutral tags only,True,False,1,1
+S0393,1,neutral tags only,True,False,2,1
+S0395,0,neutral tags only,True,False,0,0
+S0398,0,positive slang,False,False,0,0
+S0399,0,neutral tags only,True,False,2,0
+S0401,0,neutral tags only,True,False,0,0
+S0403,1,neutral tags only,True,False,1,1
+S0404,2,neutral tags only,True,False,2,2
+S0405,2,no listed marker,True,True,2,1
+S0406,2,neutral tags only,True,False,2,2
+S0408,2,neutral tags only,True,True,2,0
+S0410,1,neutral tags only,True,True,1,2
+S0414,0,neutral tags only,True,False,0,0
+S0415,0,positive slang,False,False,0,0
+S0416,2,neutral tags only,True,False,2,2
+S0418,2,no listed marker,True,False,2,2
+S0419,0,neutral tags only,True,False,0,0
+S0420,0,no listed marker,True,False,0,0
+S0421,1,neutral tags only,True,False,1,1
+S0425,0,neutral tags only,True,False,0,0
+S0426,1,neutral tags only,True,False,1,1
+S0432,2,no listed marker,True,True,2,1
+S0433,0,positive slang,False,False,0,0
+S0434,0,neutral tags only,True,False,0,0
+S0435,2,neutral tags only,True,False,1,1
+S0436,0,neutral tags only,True,False,0,0
+S0437,1,neutral tags only,True,False,1,1
+S0439,0,no listed marker,False,False,0,0
+S0440,0,positive slang,False,False,0,0
+S0444,0,neutral tags only,True,False,2,0
+S0446,0,neutral tags only,True,False,0,0
+S0447,0,positive slang,False,False,0,0
+S0448,2,neutral tags only,True,False,2,2
+S0449,0,no listed marker,True,False,0,0
+S0451,0,positive slang,False,False,0,0
+S0452,2,neutral tags only,True,False,2,2
+S0454,1,negative slang,False,False,1,1
+S0455,1,neutral tags only,True,False,1,1
+S0457,1,neutral tags only,True,False,1,1
+S0458,1,negative slang,False,False,1,1
+S0459,0,neutral tags only,True,False,0,0
+S0460,1,neutral tags only,True,False,1,1
+S0461,1,neutral tags only,True,False,2,0
+S0462,2,neutral tags only,True,True,2,1
+S0463,0,no listed marker,True,False,0,0
+S0464,2,no listed marker,True,False,2,2
+S0465,1,neutral tags only,True,False,2,2
+S0468,0,positive slang,False,True,0,2
+S0469,1,neutral tags only,True,False,1,1
+S0470,0,neutral tags only,True,False,0,0
+S0471,0,positive slang,False,False,0,0
+S0472,1,neutral tags only,True,False,1,1
+S0473,2,neutral tags only,True,False,1,1
+S0475,0,neutral tags only,True,False,0,0
+S0477,1,neutral tags only,True,False,1,1
+S0478,2,neutral tags only,True,False,2,2
+S0479,1,negative slang,False,False,1,1
+S0480,0,positive slang,False,False,0,0
+S0481,1,negative slang,False,False,1,1
+S0482,0,neutral tags only,True,False,0,0
+S0483,1,negative slang,False,False,1,1
+S0484,1,neutral tags only,True,True,1,2
+S0486,1,negative slang,False,False,1,1
+S0487,0,no listed marker,True,False,0,0
+S0489,2,neutral tags only,True,False,0,2
+S0491,2,neutral tags only,True,False,1,1
+S0494,2,neutral tags only,True,False,0,0
+S0495,2,neutral tags only,True,False,0,2
+S0497,1,neutral tags only,True,False,1,1
+S0498,2,no listed marker,True,False,2,2
+S0499,0,neutral tags only,True,False,0,0
+S0502,2,neutral tags only,True,False,2,2
+S0504,0,neutral tags only,True,False,0,0
+S0507,1,negative slang,False,False,1,1
+S0509,2,neutral tags only,True,True,2,0
+S0513,0,neutral tags only,True,False,0,0
+S0514,0,neutral tags only,True,False,0,0
+S0516,0,positive slang,False,False,0,0
+S0518,1,neutral tags only,True,False,1,1
+S0519,0,positive slang,False,True,0,2
+S0521,2,neutral tags only,True,False,0,0
+S0522,2,no listed marker,True,False,2,2
+S0523,1,neutral tags only,True,False,1,1
+S0524,2,neutral tags only,True,False,2,2
+S0525,0,neutral tags only,True,False,0,0
+S0526,2,neutral tags only,True,True,2,0
+S0527,0,neutral tags only,True,True,0,2
+S0528,2,neutral tags only,True,True,2,0
+S0530,0,neutral tags only,True,False,0,0
+S0532,2,neutral tags only,True,False,2,2
+S0533,1,neutral tags only,True,False,1,1
+S0534,1,neutral tags only,True,False,1,1
+S0535,0,positive slang,False,False,0,0
+S0537,1,neutral tags only,True,False,1,1
+S0538,0,neutral tags only,True,False,0,0
+S0539,1,neutral tags only,True,False,1,1
+S0540,0,neutral tags only,True,False,0,0
+S0541,0,neutral tags only,True,False,0,0
+S0542,2,neutral tags only,True,False,2,2
+S0543,1,negative slang,False,False,1,1
+S0545,2,neutral tags only,True,False,2,2
+S0546,0,neutral tags only,True,False,0,0
+S0547,2,neutral tags only,True,False,2,2
+S0548,0,no listed marker,True,False,0,0
+S0549,2,neutral tags only,True,False,2,2
+S0550,2,neutral tags only,True,False,2,2
+S0552,2,neutral tags only,True,False,2,2
+S0553,1,negative slang,False,False,1,1
+S0554,2,no listed marker,True,False,0,1
+S0555,0,neutral tags only,True,False,0,0
+S0556,0,neutral tags only,True,False,0,0
+S0559,1,neutral tags only,True,False,1,1
+S0561,2,neutral tags only,True,True,2,0
+S0562,2,no listed marker,True,True,2,0
+S0563,2,neutral tags only,True,True,2,1
+S0565,2,no listed marker,True,False,2,2
+S0570,0,no listed marker,True,False,0,0
+S0571,2,neutral tags only,True,False,2,2
+S0573,2,no listed marker,True,False,2,2
+S0574,1,neutral tags only,True,False,1,1
+S0576,0,neutral tags only,True,False,0,0
+S0578,1,negative slang,False,False,1,1
+S0579,0,neutral tags only,True,False,0,0
+S0580,0,positive slang,False,False,0,0
+S0581,2,no listed marker,True,False,0,0
+S0582,0,no listed marker,True,False,0,0
+S0584,0,positive slang,False,False,0,0
+S0585,2,neutral tags only,True,False,2,2
+S0587,1,negative slang,False,False,1,1
+S0588,2,neutral tags only,True,False,2,2
+S0589,0,positive slang,False,False,0,0
+S0590,1,neutral tags only,True,False,1,1
+S0591,1,negative slang,False,False,1,1
+S0592,0,positive slang,False,False,2,1
+S0594,2,neutral tags only,True,False,0,0
+S0595,2,no listed marker,True,False,2,2
+S0598,1,negative slang,False,False,1,1
+S0600,0,no listed marker,True,False,0,0
+S0603,2,neutral tags only,True,True,2,1
+S0605,0,neutral tags only,True,True,0,2
+S0606,1,neutral tags only,True,False,1,1
+S0607,1,no listed marker,True,False,1,1
+S0608,1,negative slang,False,False,1,1
+S0610,1,neutral tags only,True,False,1,1
+S0612,0,neutral tags only,True,False,0,0
+S0613,2,neutral tags only,True,False,2,2
+S0616,1,neutral tags only,True,False,2,1
+S0619,1,neutral tags only,True,False,1,1
+S0620,0,positive slang,False,False,0,0
+S0622,1,neutral tags only,True,False,1,1
+S0623,0,no listed marker,True,False,0,0
+S0625,1,neutral tags only,True,False,1,1
+S0626,1,neutral tags only,True,False,1,1
+S0629,1,neutral tags only,True,True,1,0
+S0631,0,positive slang,False,False,0,0
+S0632,1,no listed marker,True,False,1,1
+S0633,2,neutral tags only,True,True,2,0
+S0634,0,neutral tags only,True,False,0,0
+S0635,1,neutral tags only,True,False,1,1
+S0636,1,neutral tags only,True,False,1,1
+S0638,0,neutral tags only,True,False,0,0
+S0639,0,positive slang,False,False,0,0
+S0640,2,no listed marker,True,False,2,2
+S0641,1,neutral tags only,True,False,1,1
+S0642,2,neutral tags only,True,True,2,1
+S0643,0,no listed marker,True,False,0,0
+S0645,2,neutral tags only,True,False,2,2
+S0646,0,neutral tags only,True,False,0,0
+S0648,0,no listed marker,True,False,0,0
+S0650,1,negative slang,False,False,1,1
+S0651,1,neutral tags only,True,False,2,1
+S0652,0,positive slang,False,False,0,0
+S0653,0,neutral tags only,True,False,0,0
+S0657,2,neutral tags only,True,False,2,2
+S0658,2,neutral tags only,True,False,2,2
+S0659,1,neutral tags only,True,False,1,1
+S0661,0,neutral tags only,True,False,0,0
+S0665,2,no listed marker,True,False,0,2
+S0666,1,neutral tags only,True,False,1,1
+S0667,1,neutral tags only,True,False,1,1
+S0669,1,neutral tags only,True,False,1,1
+S0672,0,neutral tags only,True,False,2,0
+S0673,1,neutral tags only,True,False,1,1
+S0677,1,neutral tags only,True,False,1,1
+S0682,0,neutral tags only,True,False,0,0
+S0685,1,neutral tags only,True,False,2,1
+S0686,1,negative slang,False,False,1,1
+S0687,2,neutral tags only,True,True,2,0
+S0688,2,neutral tags only,True,True,2,0
+S0694,1,neutral tags only,True,False,1,1
+S0695,0,no listed marker,True,False,2,2
+S0696,1,neutral tags only,True,False,1,1
+S0697,1,neutral tags only,True,False,1,1
+S0698,2,neutral tags only,True,False,2,2
+S0699,1,neutral tags only,True,False,1,1
+S0700,0,no listed marker,True,False,0,0
+S0701,1,negative slang,False,False,1,1
+S0703,0,neutral tags only,True,False,0,0
+S0705,1,negative slang,False,False,1,1
+S0706,1,neutral tags only,True,False,1,1
+S0708,2,neutral tags only,True,False,2,2
+S0709,0,neutral tags only,True,False,0,0
+S0710,1,neutral tags only,True,False,1,1
+S0711,0,no listed marker,True,False,0,0
+S0714,2,neutral tags only,True,False,2,2
+S0718,0,neutral tags only,True,False,0,0
+S0719,0,neutral tags only,True,False,0,0
+S0720,0,neutral tags only,True,False,0,0
+S0721,1,negative slang,False,False,1,1
+S0722,2,neutral tags only,True,False,2,2
+S0723,1,neutral tags only,True,False,1,1
+S0724,2,neutral tags only,True,False,0,2
+S0726,1,neutral tags only,True,False,1,1
+S0727,2,no listed marker,True,False,1,2
+S0729,0,positive slang,False,False,0,0
+S0730,0,neutral tags only,True,False,0,0
+S0734,1,negative slang,False,False,1,1
+S0735,2,neutral tags only,True,False,2,2
+S0736,2,neutral tags only,True,False,2,2
+S0737,2,neutral tags only,True,False,2,2
+S0738,2,no listed marker,True,False,2,2
+S0739,1,neutral tags only,True,False,1,1
+S0740,1,negative slang,False,False,1,1
+S0741,0,neutral tags only,True,False,0,0
+S0742,2,neutral tags only,True,False,2,2
+S0743,1,negative slang,False,False,1,1
+S0744,0,neutral tags only,True,False,0,0
+S0745,1,neutral tags only,True,False,1,1
+S0746,0,neutral tags only,True,False,0,0
+S0747,0,neutral tags only,True,False,2,2
+S0748,2,neutral tags only,True,True,2,0
+S0749,1,neutral tags only,True,False,1,1
+S0752,2,neutral tags only,True,False,0,0
+S0754,0,neutral tags only,True,False,0,0
+S0755,0,positive slang,False,True,0,2
+S0756,0,no listed marker,True,False,0,0
+S0762,0,neutral tags only,True,False,0,0
+S0763,2,neutral tags only,True,False,2,2
+S0764,0,no listed marker,True,False,0,0
+S0765,2,no listed marker,True,False,0,0
+S0766,2,neutral tags only,True,False,0,0
+S0767,2,no listed marker,True,False,2,2
+S0769,0,neutral tags only,True,False,0,0
+S0772,1,neutral tags only,True,False,2,1
+S0773,0,neutral tags only,True,False,0,0
+S0774,0,positive slang,False,False,0,0
+S0777,0,neutral tags only,True,False,0,0
+S0778,1,negative slang,False,False,2,1
+S0781,2,no listed marker,True,False,2,2
+S0782,1,negative slang,False,False,1,1
+S0783,0,neutral tags only,True,False,0,0
+S0786,0,positive slang,False,True,0,2
+S0787,1,neutral tags only,True,False,1,1
+S0788,1,negative slang,False,False,1,1
+S0790,0,neutral tags only,True,False,0,0
+S0791,0,neutral tags only,True,False,2,2
+S0792,1,neutral tags only,True,False,1,1
+S0793,0,positive slang,False,False,0,0
+S0794,0,neutral tags only,True,False,0,0
+S0797,0,neutral tags only,True,False,0,0
+S0801,0,positive slang,False,False,0,0
+S0803,2,neutral tags only,True,False,0,2
+S0806,2,neutral tags only,True,False,2,2
+S0808,0,neutral tags only,True,False,0,0
+S0809,2,no listed marker,True,True,2,1
+S0810,1,neutral tags only,True,False,1,1
+S0811,0,neutral tags only,True,False,0,0
+S0812,1,neutral tags only,True,False,2,2
+S0813,1,neutral tags only,True,False,1,1
+S0814,2,no listed marker,True,False,2,2
+S0815,2,neutral tags only,True,False,2,2
+S0816,0,neutral tags only,True,False,0,0
+S0817,1,no listed marker,True,False,1,1
+S0818,0,neutral tags only,True,False,0,0
+S0819,0,neutral tags only,True,False,0,0
+S0820,2,neutral tags only,True,False,0,0
+S0821,0,no listed marker,True,False,0,0
+S0823,0,neutral tags only,True,False,0,0
+S0824,0,neutral tags only,True,False,0,0
+S0825,1,neutral tags only,True,False,1,1
+S0829,2,neutral tags only,True,False,2,2
+S0830,0,neutral tags only,True,False,0,0
+S0831,0,no listed marker,True,False,0,0
+S0833,0,neutral tags only,True,False,2,2
+S0834,1,negative slang,False,False,1,1
+S0835,0,neutral tags only,True,False,2,2
+S0837,1,neutral tags only,True,False,1,1
+S0838,1,neutral tags only,True,False,1,1
+S0839,2,neutral tags only,True,False,2,2
+S0840,0,neutral tags only,True,False,0,0
+S0841,0,neutral tags only,True,False,0,0
+S0843,2,neutral tags only,True,False,1,0
+S0844,2,no listed marker,True,False,0,0
+S0845,1,negative slang,False,False,1,1
+S0851,2,neutral tags only,True,True,2,0
+S0852,0,neutral tags only,True,False,0,0
+S0853,1,neutral tags only,True,False,1,1
+S0857,1,no listed marker,True,False,1,1
+S0858,1,negative slang,False,False,1,1
+S0860,2,neutral tags only,True,False,2,2
+S0861,0,neutral tags only,True,False,0,0
+S0863,2,neutral tags only,True,False,1,1
+S0864,1,neutral tags only,True,False,1,1
+S0865,0,positive slang,False,False,0,0
+S0867,0,neutral tags only,True,False,0,0
+S0868,0,positive slang,False,True,0,2
+S0869,1,neutral tags only,True,False,1,1
+S0870,2,neutral tags only,True,True,2,0
+S0871,2,neutral tags only,True,False,0,0
+S0872,2,neutral tags only,True,False,0,2
+S0873,1,neutral tags only,True,False,2,1
+S0875,2,neutral tags only,True,False,2,2
+S0876,2,no listed marker,True,False,0,0
+S0877,0,neutral tags only,True,False,0,0
+S0879,2,neutral tags only,True,False,1,2
+S0881,0,neutral tags only,True,False,0,0
+S0882,2,neutral tags only,True,False,2,2
+S0883,2,neutral tags only,True,True,2,0
+S0885,2,no listed marker,True,False,0,0
+S0886,1,neutral tags only,True,False,1,1
+S0890,0,neutral tags only,True,False,0,0
+S0892,1,neutral tags only,True,False,1,1
+S0894,2,neutral tags only,True,False,0,2
+S0895,0,positive slang,False,False,0,0
+S0896,1,no listed marker,True,False,1,1
+S0902,2,neutral tags only,True,False,1,2
+S0903,0,neutral tags only,True,False,0,0
+S0905,1,neutral tags only,True,False,1,1
+S0906,2,neutral tags only,True,False,0,2
+S0908,1,neutral tags only,True,False,2,1
+S0912,1,negative slang,False,False,1,1
+S0913,0,neutral tags only,True,False,0,0
+S0914,0,neutral tags only,True,False,0,0
+S0915,0,neutral tags only,True,False,2,2
+S0917,0,positive slang,False,False,0,0
+S0925,2,no listed marker,True,False,0,2
+S0927,1,neutral tags only,True,False,1,1
+S0930,1,neutral tags only,True,False,1,1
+S0931,0,no listed marker,True,False,0,0
+S0932,1,neutral tags only,True,False,2,2
+S0933,0,neutral tags only,True,False,0,0
+S0934,0,neutral tags only,True,False,0,0
+S0936,0,neutral tags only,True,False,0,0
+S0937,0,positive slang,False,True,0,1
+S0939,0,neutral tags only,True,False,0,0
+S0941,2,neutral tags only,True,False,2,2
+S0942,1,negative slang,False,False,1,1
+S0943,0,neutral tags only,True,False,0,0
+S0944,1,neutral tags only,True,False,1,1
+S0945,0,positive slang,False,False,0,0
+S0946,1,neutral tags only,True,False,1,1
+S0949,2,neutral tags only,True,False,2,2
+S0951,2,neutral tags only,True,True,2,0
+S0953,2,neutral tags only,True,False,2,2
+S0954,0,neutral tags only,True,False,2,2
+S0955,1,neutral tags only,True,False,1,1
+S0958,1,neutral tags only,True,False,2,1
+S0961,0,neutral tags only,True,False,0,0
+S0962,2,neutral tags only,True,True,2,0
+S0963,2,neutral tags only,True,False,2,2
+S0964,0,neutral tags only,True,False,0,0
+S0967,1,neutral tags only,True,False,1,1
+S0968,0,neutral tags only,True,False,0,0
+S0969,0,no listed marker,True,False,0,0
+S0970,1,neutral tags only,True,False,1,1
+S0972,0,neutral tags only,True,False,2,0
+S0975,2,neutral tags only,True,False,2,2
+S0976,1,negative slang,False,False,1,1
+S0979,1,neutral tags only,True,False,1,1
+S0984,1,negative slang,False,False,1,1
+S0985,0,neutral tags only,True,False,0,0
+S0986,0,positive slang,False,True,0,2
+S0987,0,positive slang,False,False,0,0
+S0988,0,no listed marker,True,False,0,0
+S0989,0,neutral tags only,True,False,0,0
+S0990,2,no listed marker,True,True,2,1
+S0992,2,no listed marker,True,False,2,2
+S0993,2,neutral tags only,True,False,0,0
+S0994,1,neutral tags only,True,False,1,1
+S0996,1,neutral tags only,True,False,1,1
+S0998,1,neutral tags only,True,False,2,1
+S0999,0,no listed marker,True,False,0,0
+S1002,2,neutral tags only,True,False,0,0
+S1003,2,neutral tags only,True,False,2,2
+S1004,2,neutral tags only,True,False,2,2
+S1005,0,no listed marker,True,False,0,0
+S1007,2,neutral tags only,True,False,2,2
+S1009,2,no listed marker,True,False,2,2
+S1010,1,negative slang,False,False,1,1
+S1012,1,negative slang,False,False,1,1
+S1022,0,positive slang,False,False,0,0
+S1024,0,neutral tags only,True,False,0,0
+S1026,1,negative slang,False,False,1,1
+S1027,0,neutral tags only,True,False,0,0
+S1028,0,positive slang,False,False,0,0
+S1029,1,neutral tags only,True,False,1,1
+S1030,2,neutral tags only,True,False,2,2
+S1031,2,neutral tags only,True,False,2,2
+S1034,2,neutral tags only,True,False,2,2
+S1035,0,positive slang,False,False,0,0
+S1037,0,positive slang,False,False,0,0
+S1038,1,negative slang,False,False,1,1
+S1039,2,neutral tags only,True,False,2,2
+S1040,0,neutral tags only,True,True,0,2
+S1042,0,neutral tags only,True,False,0,0
+S1043,0,neutral tags only,True,True,0,2
+S1046,1,neutral tags only,True,False,2,1
+S1048,0,neutral tags only,True,False,0,0
+S1049,1,negative slang,False,False,1,1
+S1050,1,neutral tags only,True,False,1,1
+S1051,0,no listed marker,True,False,0,0
+S1053,0,neutral tags only,True,False,0,0
+S1054,1,neutral tags only,True,False,2,2
+S1055,1,negative slang,False,False,1,1
+S1056,0,neutral tags only,True,False,2,0
+S1057,0,neutral tags only,True,False,0,0
+S1059,2,neutral tags only,True,False,0,0
+S1060,2,no listed marker,True,True,2,0
+S1061,2,neutral tags only,True,False,2,2
+S1062,2,negative slang,False,False,1,1
+S1064,1,neutral tags only,True,False,0,2
+S1068,1,negative slang,False,False,1,1
+S1069,1,neutral tags only,True,False,1,1
+S1070,1,neutral tags only,True,False,1,1
+S1071,0,neutral tags only,True,False,0,0
+S1073,0,neutral tags only,True,False,0,0
+S1076,0,no listed marker,True,False,0,0
+S1077,0,neutral tags only,True,False,0,0
+S1078,0,neutral tags only,True,False,0,0
+S1079,1,negative slang,False,False,1,1
+S1080,1,negative slang,False,False,1,1
+S1081,0,positive slang,False,False,0,0
+S1082,0,neutral tags only,True,True,0,2
+S1083,1,neutral tags only,True,False,2,1
+S1086,0,no listed marker,True,False,0,0
+S1088,2,neutral tags only,True,True,2,0
+S1089,1,neutral tags only,True,False,1,1
+S1091,0,positive slang,False,False,0,0
+S1092,1,neutral tags only,True,False,1,1
+S1095,0,no listed marker,True,False,0,0
+S1097,1,neutral tags only,True,False,1,1
+S1098,2,neutral tags only,True,False,0,0
+S1099,2,neutral tags only,True,False,0,0
+S1100,2,neutral tags only,True,False,1,2
+S1102,1,neutral tags only,True,False,1,1
+S1103,1,neutral tags only,True,False,1,1
+S1105,2,neutral tags only,True,False,0,0
+S1110,1,neutral tags only,True,False,1,1
+S1111,0,neutral tags only,True,False,0,0
+S1112,0,positive slang,False,False,0,0
+S1113,1,negative slang,False,False,1,1
+S1114,2,no listed marker,True,False,2,2
+S1118,2,neutral tags only,True,False,0,0
+S1119,2,no listed marker,True,False,2,2
+S1120,2,neutral tags only,True,False,2,2
+S1124,0,no listed marker,True,False,0,0
+S1125,1,neutral tags only,False,False,1,1
+S1126,0,neutral tags only,True,False,2,0
+S1128,0,neutral tags only,True,False,0,0
+S1129,0,neutral tags only,True,False,0,0
+S1130,1,neutral tags only,True,False,1,1
+S1131,0,neutral tags only,True,False,2,0
+S1133,2,no listed marker,True,False,2,2
+S1134,1,negative slang,False,False,1,1
+S1135,1,neutral tags only,True,False,1,1
+S1136,2,neutral tags only,True,False,2,2
+S1141,2,neutral tags only,True,True,2,0
+S1142,0,neutral tags only,True,False,0,0
+S1147,0,neutral tags only,True,False,2,0
+S1148,2,neutral tags only,True,False,2,2
+S1149,2,neutral tags only,True,False,2,2
+S1155,2,neutral tags only,True,False,2,2
+S1158,2,neutral tags only,True,False,0,0
+S1159,0,positive slang,False,False,0,0
+S1160,1,neutral tags only,True,False,1,1
+S1161,0,neutral tags only,True,False,0,0
+S1162,2,neutral tags only,True,False,0,0
+S1163,1,neutral tags only,True,False,1,1
+S1165,2,neutral tags only,True,False,1,1
+S1166,0,no listed marker,True,False,0,0
+S1170,0,neutral tags only,True,False,0,0
+S1172,0,no listed marker,True,False,0,0
+S1175,2,no listed marker,True,False,2,2
+S1177,0,no listed marker,True,False,0,0
+S1178,0,no listed marker,True,False,0,0
+S1179,1,no listed marker,True,False,1,1
+S1182,2,neutral tags only,True,False,2,2
+S1184,0,no listed marker,True,False,0,0
+S1186,2,neutral tags only,True,False,2,2
+S1187,1,negative slang,False,False,1,1
+S1188,1,negative slang,False,False,1,1
+S1189,1,neutral tags only,True,False,1,1
+S1190,0,neutral tags only,True,False,0,0
+S1193,1,no listed marker,True,False,1,1
+S1196,0,positive slang,False,True,0,2
+S1199,2,no listed marker,True,False,2,2
+S1201,2,neutral tags only,True,True,2,0
+S1202,1,neutral tags only,True,False,1,1
+S1203,2,neutral tags only,True,False,2,2
+S1204,2,neutral tags only,True,False,0,2
+S1206,1,negative slang,False,False,1,1
+S1208,1,neutral tags only,True,False,1,1
+S1210,0,positive slang,False,False,0,0
+S1214,0,positive slang,False,True,0,2
+S1216,0,neutral tags only,True,False,0,0
+S1218,0,no listed marker,True,False,0,0
+S1219,1,neutral tags only,True,False,1,1
+S1220,2,neutral tags only,True,False,2,2
+S1221,2,no listed marker,True,False,0,2
+S1222,0,positive slang,False,False,0,0
+S1224,0,positive slang,False,False,0,0
+S1225,1,negative slang,False,False,1,1
+S1226,0,neutral tags only,True,False,0,0
+S1228,0,positive slang,False,False,0,0
+S1233,1,negative slang,False,False,1,1
+S1234,0,neutral tags only,True,False,0,0
+S1235,2,neutral tags only,True,False,2,2
+S1236,2,neutral tags only,True,False,1,1
+S1237,0,positive slang,False,False,0,0
+S1239,1,neutral tags only,True,False,1,1
+S1240,1,neutral tags only,True,False,1,1
+S1244,0,neutral tags only,True,False,0,0
+S1245,1,neutral tags only,True,False,1,1
+S1247,2,no listed marker,True,False,2,2
+S1248,0,neutral tags only,True,False,0,0
+S1249,0,neutral tags only,True,True,0,2
+S1250,1,neutral tags only,True,False,1,1
+S1251,1,negative slang,False,False,1,1
+S1252,0,neutral tags only,True,False,0,0
+S1253,1,negative slang,False,False,1,1
+S1257,0,positive slang,False,False,0,0
+S1258,2,neutral tags only,True,True,2,0
+S1259,2,neutral tags only,True,False,2,2
+S1260,1,neutral tags only,True,False,1,1
+S1261,2,no listed marker,True,False,1,1
+S1263,0,no listed marker,True,False,0,0
+S1264,0,neutral tags only,True,False,0,0
+S1267,2,neutral tags only,True,True,2,0
+S1268,1,negative slang,False,False,1,1
+S1270,1,neutral tags only,True,False,1,1
+S1273,0,neutral tags only,True,False,0,0
+S1275,2,neutral tags only,True,False,2,2
+S1278,2,no listed marker,True,False,2,2
+S1279,0,no listed marker,True,False,2,0
+S1280,0,neutral tags only,True,False,0,0
+S1281,2,neutral tags only,True,False,0,0
+S1282,0,no listed marker,True,False,0,0
+S1283,0,neutral tags only,True,False,0,0
+S1285,1,neutral tags only,True,False,2,2
+S1286,1,neutral tags only,True,False,1,1
+S1287,1,no listed marker,True,False,1,1
+S1289,1,neutral tags only,True,False,1,1
+S1290,0,neutral tags only,True,False,0,0
+S1291,0,neutral tags only,True,True,0,2
+S1294,0,no listed marker,True,False,0,0
+S1296,1,no listed marker,True,False,1,1
+S1297,0,neutral tags only,True,False,0,0
+S1302,0,positive slang,False,False,0,0
+S1303,0,no listed marker,True,False,0,0
+S1305,0,neutral tags only,True,False,0,0
+S1307,1,negative slang,False,False,1,1
+S1310,1,negative slang,False,True,1,0
+S1311,0,positive slang,False,False,0,0
+S1312,2,neutral tags only,True,False,2,2
+S1316,0,neutral tags only,True,False,0,0
+S1317,1,negative slang,False,False,1,1
+S1319,2,neutral tags only,True,False,2,2
+S1320,1,neutral tags only,True,False,1,1
+S1321,2,neutral tags only,True,False,2,2
+S1322,0,neutral tags only,True,False,0,0
+S1324,1,negative slang,False,False,1,1
+S1325,1,neutral tags only,True,False,2,1
+S1326,0,positive slang,False,False,0,0
+S1333,1,neutral tags only,True,False,2,2
+S1335,0,neutral tags only,True,True,0,2
+S1336,2,no listed marker,True,False,1,1
+S1337,2,no listed marker,True,False,2,2
+S1338,0,neutral tags only,True,False,0,0
+S1339,0,neutral tags only,True,False,0,0
+S1340,1,neutral tags only,True,False,1,1
+S1342,1,negative slang,False,False,1,1
+S1344,0,neutral tags only,True,True,0,2
+S1345,0,neutral tags only,True,True,0,2
+S1346,0,negative slang,False,False,2,1
+S1347,2,neutral tags only,True,False,0,2
+S1349,2,neutral tags only,True,False,0,0
+S1350,0,no listed marker,True,False,0,0
+S1351,0,positive slang,False,False,0,0
+S1353,2,neutral tags only,True,False,2,2
+S1356,1,neutral tags only,True,False,1,1
+S1357,1,negative slang,False,False,1,1
+S1358,1,negative slang,False,False,1,1
+S1359,0,neutral tags only,True,False,2,0
+S1360,2,neutral tags only,True,True,2,0
+S1361,0,neutral tags only,True,False,0,0
+S1362,2,neutral tags only,True,True,2,0
+S1363,0,neutral tags only,True,False,0,0
+S1364,1,negative slang,False,False,1,1
+S1365,2,neutral tags only,True,True,2,1
+S1367,2,neutral tags only,True,False,2,2
+S1369,1,neutral tags only,True,False,1,1
+S1370,1,negative slang,False,False,1,1
+S1371,1,neutral tags only,True,False,1,1
+S1372,0,neutral tags only,True,False,0,0
+S1374,2,neutral tags only,True,False,0,0
+S1375,1,neutral tags only,True,False,1,1
+S1376,1,neutral tags only,True,False,1,1
+S1377,0,no listed marker,True,False,0,0
+S1380,2,no listed marker,True,False,1,2
+S1381,1,negative slang,False,False,1,1
+S1387,1,neutral tags only,True,False,2,1
+S1388,0,neutral tags only,True,False,0,0
+S1389,1,negative slang,False,False,1,1
+S1394,2,neutral tags only,True,True,2,1
+S1397,1,no listed marker,True,False,1,1
+S1399,2,negative slang,False,True,2,1
+S1403,0,neutral tags only,True,False,0,0
+S1404,1,neutral tags only,True,False,1,1
+S1406,2,neutral tags only,True,False,2,2
+S1410,1,negative slang,False,False,1,1
+S1411,1,neutral tags only,True,True,1,2
+S1413,0,neutral tags only,True,False,0,0
+S1415,2,neutral tags only,True,False,2,2
+S1416,0,neutral tags only,True,False,0,0
+S1417,1,neutral tags only,True,False,1,1
+S1418,2,neutral tags only,True,False,2,2
+S1420,1,negative slang,False,False,1,1
+S1421,1,negative slang,False,False,1,1
+S1425,1,neutral tags only,True,False,2,2
+S1428,2,neutral tags only,True,False,0,0
+S1429,1,neutral tags only,True,False,1,1
+S1430,1,neutral tags only,False,False,1,1
+S1431,0,neutral tags only,True,False,0,0
+S1432,2,neutral tags only,True,False,0,0
+S1435,0,positive slang,False,False,0,0
+S1438,0,positive slang,False,False,0,0
+S1439,2,neutral tags only,True,False,2,2
+S1440,1,neutral tags only,True,False,1,1
+S1442,1,negative slang,False,False,1,1
+S1445,1,neutral tags only,True,False,1,1
+S1447,0,neutral tags only,True,False,0,0
+S1448,2,neutral tags only,True,False,2,2
+S1449,2,neutral tags only,True,True,2,0
+S1451,0,neutral tags only,True,False,0,0
+S1452,1,neutral tags only,True,False,1,1
+S1455,1,negative slang,False,False,1,1
+S1456,2,neutral tags only,True,False,2,2
+S1457,1,negative slang,False,False,1,1
+S1458,0,neutral tags only,True,False,0,0
+S1460,2,neutral tags only,True,False,2,2
+S1461,0,neutral tags only,True,False,0,0
+S1462,1,neutral tags only,True,False,1,1
+S1463,2,no listed marker,True,False,1,2
+S1464,0,positive slang,False,False,0,0
+S1466,1,negative slang,False,False,1,1
+S1467,0,neutral tags only,True,False,0,0
+S1469,1,neutral tags only,True,False,1,1
+S1471,1,neutral tags only,True,False,2,2
+S1472,1,neutral tags only,True,False,1,1
+S1473,2,neutral tags only,True,False,2,2
+S1475,0,neutral tags only,True,False,0,0
+S1477,2,no listed marker,True,True,2,1
+S1480,0,neutral tags only,True,False,0,0
+S1482,2,neutral tags only,True,False,2,2
+S1483,0,positive slang,False,False,0,0
+S1486,0,neutral tags only,True,False,0,0
+S1489,0,no listed marker,True,False,0,0
+S1490,1,neutral tags only,True,False,2,0
+S1492,1,neutral tags only,True,False,1,1
+S1493,0,neutral tags only,True,False,0,0
+S1494,1,neutral tags only,True,False,1,1
+S1496,1,neutral tags only,True,False,2,2
+S1498,0,positive slang,False,False,0,0
+S1499,2,neutral tags only,True,False,1,1
+S1500,1,neutral tags only,True,False,1,1
+S1502,1,neutral tags only,True,False,1,1
+S1505,0,neutral tags only,True,False,2,0
+S1508,1,negative slang,False,False,1,1
+S1510,1,negative slang,False,False,1,1
+S1511,1,neutral tags only,True,False,1,1
+S1512,1,negative slang,False,False,1,1
+S1513,1,neutral tags only,True,False,1,1
+S1514,0,no listed marker,True,False,0,0
+S1515,2,no listed marker,True,False,2,2
+S1516,1,neutral tags only,True,False,1,1
+S1517,0,neutral tags only,True,False,0,0
+S1520,1,neutral tags only,True,False,1,1
+S1522,0,no listed marker,False,False,0,0
+S1523,1,negative slang,False,False,1,1
+S1524,1,negative slang,False,False,1,1
+S1527,0,no listed marker,True,False,0,0
+S1532,0,no listed marker,True,False,0,0
+S1534,2,neutral tags only,True,False,2,2
+S1538,1,neutral tags only,True,False,1,1
+S1540,0,neutral tags only,True,False,0,0
+S1544,2,neutral tags only,True,False,2,2
+S1546,0,neutral tags only,True,False,2,2
+S1548,0,neutral tags only,True,False,0,0
+S1553,1,neutral tags only,True,False,1,1
+S1554,1,neutral tags only,True,False,1,1
+S1556,1,negative slang,False,False,1,1
+S1558,2,neutral tags only,True,False,0,2
+S1559,2,neutral tags only,True,True,2,0
+S1561,2,neutral tags only,True,False,1,1
+S1562,2,neutral tags only,True,False,0,0
+S1563,2,neutral tags only,True,False,2,2
+S1564,0,neutral tags only,True,False,0,0
+S1566,2,neutral tags only,True,False,2,2
+S1567,2,neutral tags only,True,False,2,2
+S1569,2,neutral tags only,True,False,2,2
+S1572,1,neutral tags only,True,False,1,1
+S1573,1,neutral tags only,True,False,1,1
+S1574,2,neutral tags only,True,False,2,2
+S1577,0,neutral tags only,True,False,2,0
+S1578,0,neutral tags only,True,False,0,0
+S1580,1,no listed marker,True,False,1,1
+S1581,0,neutral tags only,True,False,2,2
+S1582,1,neutral tags only,True,False,1,1
+S1583,0,neutral tags only,True,False,0,0
+S1584,0,neutral tags only,True,False,0,0
+S1585,0,no listed marker,True,False,0,0
+S1589,1,neutral tags only,True,False,1,1
+S1590,0,positive slang,False,False,0,0
+S1592,1,neutral tags only,True,False,1,1
+S1593,0,positive slang,False,False,0,0
+S1594,0,positive slang,False,False,0,0
+S1598,2,neutral tags only,True,True,2,1
+S1599,0,neutral tags only,True,False,0,0
+S1600,2,neutral tags only,True,False,2,2
+S1601,0,neutral tags only,True,False,0,0
+S1602,2,no listed marker,True,False,2,2
+S1605,1,neutral tags only,True,False,1,1
+S1607,1,negative slang,False,False,1,1
+S1608,0,positive slang,False,False,0,0
+S1610,2,neutral tags only,True,False,2,2
+S1615,2,neutral tags only,True,False,2,2
+S1616,2,neutral tags only,True,True,2,0
+S1620,0,neutral tags only,True,False,0,0
+S1622,1,negative slang,False,False,2,1
+S1624,2,no listed marker,True,False,2,2
+S1626,0,neutral tags only,True,False,0,0
+S1630,2,neutral tags only,True,False,2,2
+S1631,1,neutral tags only,True,False,1,1
+S1632,1,neutral tags only,True,False,1,1
+S1633,2,no listed marker,True,False,2,2
+S1634,2,no listed marker,True,False,0,2
+S1635,1,neutral tags only,True,True,1,0
+S1639,1,negative slang,False,False,1,1
+S1643,1,neutral tags only,True,False,1,1
+S1644,0,neutral tags only,True,False,0,0
+S1645,1,neutral tags only,True,False,1,1
+S1646,1,neutral tags only,True,False,1,1
+S1647,0,neutral tags only,True,False,0,0
+S1648,0,neutral tags only,True,False,0,0
+S1649,0,neutral tags only,True,False,0,0
+S1650,1,negative slang,False,False,1,1
+S1652,1,no listed marker,True,False,2,0
+S1653,1,neutral tags only,True,False,2,1
+S1654,0,neutral tags only,True,False,2,2
+S1655,1,neutral tags only,True,False,1,1
+S1656,1,neutral tags only,True,False,1,1
+S1657,1,neutral tags only,True,False,2,2
+S1661,2,neutral tags only,True,False,2,2
+S1663,0,neutral tags only,True,False,0,0
+S1666,2,no listed marker,True,True,2,0
+S1669,0,neutral tags only,True,False,0,0
+S1670,0,neutral tags only,True,False,2,0
+S1672,0,neutral tags only,True,False,0,0
+S1674,0,positive slang,False,False,0,0
+S1676,1,neutral tags only,True,False,1,1
+S1679,0,neutral tags only,True,False,2,0
+S1681,2,neutral tags only,True,False,2,2
+S1682,2,neutral tags only,True,False,0,0
+S1684,2,neutral tags only,True,True,2,0
+S1686,0,neutral tags only,True,False,0,0
+S1688,2,neutral tags only,True,False,2,2
+S1689,0,no listed marker,True,True,0,2
+S1690,1,neutral tags only,True,False,1,1
+S1692,0,neutral tags only,True,False,0,0
+S1694,2,neutral tags only,True,True,2,0
+S1695,0,neutral tags only,True,False,0,0
+S1696,0,neutral tags only,True,False,0,0
+S1699,0,neutral tags only,True,False,0,0
+S1702,0,positive slang,False,False,0,0
+S1704,0,neutral tags only,True,False,0,0
+S1709,2,neutral tags only,True,False,2,2
+S1711,1,neutral tags only,True,False,1,1
+S1712,2,neutral tags only,True,False,0,0
+S1713,1,neutral tags only,True,False,1,1
+S1714,0,neutral tags only,True,False,0,0
+S1715,1,neutral tags only,True,False,1,1
+S1716,1,neutral tags only,True,False,1,1
+S1717,1,negative slang,False,False,1,1
+S1718,2,neutral tags only,True,True,2,0
+S1719,1,neutral tags only,True,False,1,1
+S1720,0,neutral tags only,True,False,0,0
+S1721,1,neutral tags only,True,False,1,1
+S1722,0,neutral tags only,True,False,0,0
+S1723,0,neutral tags only,True,True,0,2
+S1726,2,neutral tags only,True,False,0,2
+S1728,0,neutral tags only,True,False,0,0
+S1729,0,neutral tags only,True,False,2,0
+S1731,2,neutral tags only,True,False,0,0
+S1733,2,neutral tags only,True,False,0,2
+S1734,2,neutral tags only,True,True,2,0
+S1737,2,negative slang,False,True,2,1
+S1738,0,neutral tags only,True,True,0,1
+S1739,2,neutral tags only,True,False,2,2
+S1740,0,no listed marker,True,False,0,0
+S1741,2,neutral tags only,True,False,0,0
+S1742,0,neutral tags only,True,False,0,0
+S1743,2,neutral tags only,True,True,2,0
+S1744,2,neutral tags only,True,False,2,2
+S1746,2,neutral tags only,True,True,2,0
+S1747,0,neutral tags only,True,False,0,0
+S1748,1,negative slang,False,False,1,1
+S1749,0,neutral tags only,True,False,0,0
+S1750,0,neutral tags only,True,False,0,0
+S1752,0,no listed marker,True,False,0,0
+S1755,1,no listed marker,True,False,1,1
+S1756,0,neutral tags only,True,False,0,0
+S1757,2,neutral tags only,True,False,2,2
+S1758,0,neutral tags only,True,False,0,0
+S1759,0,neutral tags only,True,False,0,0
+S1760,0,positive slang,False,False,0,0
+S1762,1,neutral tags only,True,False,1,1
+S1763,0,positive slang,False,False,2,0
+S1764,0,no listed marker,True,False,0,0
+S1765,1,neutral tags only,True,False,1,1
+S1766,0,neutral tags only,True,False,0,0
+S1767,2,neutral tags only,True,False,2,2
+S1768,1,no listed marker,True,False,2,2
+S1769,2,no listed marker,True,False,1,0
+S1770,1,negative slang,False,False,1,1
+S1771,1,neutral tags only,True,False,1,1
+S1772,1,neutral tags only,True,False,1,1
+S1774,0,neutral tags only,True,False,0,0
+S1777,2,no listed marker,True,False,2,2
+S1779,2,no listed marker,True,True,2,0
+S1780,1,neutral tags only,True,False,1,1
+S1781,2,neutral tags only,True,False,2,2
+S1784,0,neutral tags only,True,False,0,0
+S1785,0,no listed marker,True,True,0,1
+S1787,0,neutral tags only,True,False,0,0
+S1788,0,no listed marker,True,False,0,0
+S1789,2,neutral tags only,True,False,2,2
+S1791,0,neutral tags only,True,False,2,2
+S1792,1,negative slang,False,False,1,1
+S1794,2,neutral tags only,True,False,2,2
+S1795,2,neutral tags only,True,False,2,2
+S1796,0,no listed marker,True,False,0,0
+S1798,1,neutral tags only,True,False,2,2
+S1799,2,neutral tags only,True,False,0,0
+S1800,1,neutral tags only,True,False,1,1
+S1802,1,neutral tags only,True,False,1,1
+S1807,0,neutral tags only,True,False,0,0
+S1808,2,neutral tags only,True,False,2,2
+S1809,1,neutral tags only,True,True,1,2
+S1812,2,neutral tags only,True,False,2,2
+S1814,2,neutral tags only,True,False,2,2
+S1815,1,neutral tags only,True,False,1,1
+S1816,2,no listed marker,True,False,0,0
+S1817,2,neutral tags only,True,False,0,0
+S1818,2,neutral tags only,True,False,0,2
+S1819,0,neutral tags only,True,False,0,0
+S1820,1,negative slang,False,False,1,1
+S1821,0,neutral tags only,True,False,0,0
+S1822,1,neutral tags only,True,True,1,0
+S1824,0,positive slang,False,False,2,2
+S1825,2,no listed marker,True,False,1,1
+S1826,0,neutral tags only,True,False,0,0
+S1830,2,neutral tags only,True,False,2,2
+S1831,2,neutral tags only,True,False,2,2
+S1834,1,negative slang,False,False,1,1
+S1835,2,no listed marker,True,False,2,2
+S1836,0,neutral tags only,True,False,0,0
+S1837,2,neutral tags only,True,False,2,2
+S1838,1,neutral tags only,True,False,1,1
+S1839,2,neutral tags only,True,False,2,2
+S1841,0,neutral tags only,True,False,0,0
+S1842,0,no listed marker,True,False,2,0
+S1843,2,neutral tags only,True,False,2,2
+S1844,2,neutral tags only,True,False,2,2
+S1846,2,neutral tags only,True,False,0,0
+S1847,0,neutral tags only,True,False,0,0
+S1848,1,neutral tags only,True,False,1,1
+S1850,1,neutral tags only,True,False,1,1
+S1854,1,negative slang,False,False,1,1
+S1855,1,neutral tags only,True,False,2,1
+S1856,0,positive slang,False,False,0,0
+S1857,1,neutral tags only,True,False,1,1
+S1861,2,neutral tags only,True,False,2,2
+S1862,0,neutral tags only,True,False,0,0
+S1864,1,negative slang,False,False,1,1
+S1865,1,neutral tags only,True,False,2,1
+S1866,1,neutral tags only,True,True,1,0
+S1868,0,neutral tags only,True,False,0,0
+S1869,0,neutral tags only,True,False,0,0
+S1871,2,no listed marker,True,False,2,2
+S1873,0,no listed marker,True,False,0,0
+S1874,0,neutral tags only,True,False,2,2
+S1877,1,no listed marker,True,False,1,1
+S1878,2,neutral tags only,True,False,1,0
+S1879,1,neutral tags only,True,False,2,2
+S1880,0,neutral tags only,True,False,0,0
+S1881,2,neutral tags only,True,False,0,2
+S1882,0,neutral tags only,True,False,0,0
+S1883,2,neutral tags only,True,False,2,2
+S1884,2,neutral tags only,True,False,2,2
+S1885,2,neutral tags only,True,False,1,2
+S1887,1,neutral tags only,True,False,1,1
+S1889,0,neutral tags only,True,False,0,0
+S1890,0,positive slang,False,False,0,0
+S1892,0,no listed marker,True,False,0,0
+S1894,0,neutral tags only,True,False,0,0
+S1895,0,neutral tags only,True,False,0,0
+S1897,1,no listed marker,True,True,1,2
+S1898,0,neutral tags only,True,False,0,0
+S1899,0,neutral tags only,True,False,0,0
+S1900,0,neutral tags only,True,False,0,0
+S1902,0,neutral tags only,True,False,0,0
+S1903,1,neutral tags only,True,False,1,1
+S1904,2,no listed marker,True,False,2,2
+S1905,1,neutral tags only,True,False,1,1
+S1907,2,neutral tags only,True,True,2,1
+S1910,0,neutral tags only,True,False,0,0
+S1911,2,no listed marker,True,False,1,1
+S1912,0,neutral tags only,True,False,0,0
+S1914,2,neutral tags only,True,False,2,2
+S1915,0,neutral tags only,True,False,0,0
+S1916,2,neutral tags only,True,False,2,2
+S1917,2,neutral tags only,True,False,2,2
+S1919,0,neutral tags only,True,False,0,0
+S1923,1,negative slang,False,True,1,2
+S1924,0,neutral tags only,True,False,0,0
+S1925,1,no listed marker,True,False,1,1
+S1926,0,positive slang,False,False,0,0
+S1928,1,negative slang,False,False,1,1
+S1930,0,neutral tags only,True,False,1,0
+S1931,2,neutral tags only,True,False,2,2
+S1935,0,neutral tags only,True,True,0,2
+S1936,0,neutral tags only,True,False,0,0
+S1939,2,neutral tags only,True,False,0,2
+S1940,0,neutral tags only,True,True,0,1
+S1942,0,positive slang,False,False,0,0
+S1944,2,neutral tags only,True,False,2,2
+S1945,0,no listed marker,True,False,0,0
+S1947,0,neutral tags only,True,False,0,0
+S1948,0,positive slang,False,False,0,0
+S1949,2,neutral tags only,True,False,2,2
+S1950,0,neutral tags only,True,False,0,0
+S1951,0,neutral tags only,True,False,0,0
+S1952,0,positive slang,False,False,0,0
+S1953,1,neutral tags only,True,False,1,1
+S1955,1,neutral tags only,True,False,1,1
+S1956,1,neutral tags only,True,False,1,1
+S1957,2,neutral tags only,True,False,2,2
+S1962,1,negative slang,False,False,1,1
+S1963,2,neutral tags only,True,False,2,2
+S1964,2,no listed marker,True,False,2,2
+S1966,0,positive slang,False,False,0,0
+S1969,2,neutral tags only,True,False,2,2
+S1971,0,neutral tags only,True,False,0,0
+S1975,1,neutral tags only,True,False,0,0
+S1977,1,neutral tags only,True,False,1,1
+S1978,1,neutral tags only,True,False,1,1
+S1979,1,negative slang,False,False,1,1
+S1980,1,neutral tags only,True,True,1,2
+S1981,0,neutral tags only,True,False,0,0
+S1983,2,neutral tags only,True,True,2,0
+S1984,1,neutral tags only,True,False,1,1
+S1985,2,neutral tags only,True,False,2,2
+S1987,2,neutral tags only,True,True,2,0
+S1988,1,negative slang,False,False,1,1
+S1989,2,neutral tags only,True,False,2,2
+S1990,1,negative slang,False,False,1,1
+S1993,0,neutral tags only,True,False,0,0
+S1995,2,neutral tags only,True,False,2,2
+S1999,0,no listed marker,True,False,0,0
+S2000,0,neutral tags only,True,False,2,2
+R3_1038,0,neutral tags only,True,False,0,0
+R3_1420,2,neutral tags only,True,False,1,2
+R3_1310,2,no listed marker,True,False,0,2
+R3_0347,0,neutral tags only,True,False,0,0
+R3_1149,2,neutral tags only,True,True,2,0
+R3_1588,1,negative slang,False,False,1,1
+R3_1064,2,neutral tags only,True,False,0,2
+R3_0240,0,neutral tags only,True,False,0,0
+R3_0847,2,neutral tags only,True,False,2,2
+R3_1278,2,no listed marker,True,True,2,1
+R3_1474,0,no listed marker,True,False,0,0
+R3_0146,1,negative slang,False,False,2,2
+R3_0279,1,neutral tags only,True,False,1,1
+R3_1045,0,neutral tags only,True,False,0,0
+R3_0355,1,neutral tags only,True,False,1,1
+R3_0788,0,neutral tags only,True,False,0,0
+R3_0602,0,neutral tags only,True,False,0,0
+R3_1346,0,neutral tags only,True,False,0,0
+R3_0580,1,neutral tags only,True,False,1,1
+R3_0803,0,neutral tags only,True,False,0,0
+R3_1463,2,neutral tags only,True,False,2,2
+R3_1264,1,neutral tags only,True,False,1,1
+R3_0094,0,neutral tags only,True,False,0,0
+R3_1637,1,neutral tags only,True,False,1,1
+R3_0069,2,no listed marker,True,False,0,2
+R3_0932,1,neutral tags only,True,False,1,1
+R3_1629,2,neutral tags only,True,False,2,2
+R3_0233,0,no listed marker,True,False,2,0
+R3_0850,0,positive slang,False,False,0,0
+R3_1409,1,no listed marker,True,False,1,1
+R3_0401,2,neutral tags only,True,False,2,2
+R3_1648,1,neutral tags only,True,False,1,1
+R3_1615,2,neutral tags only,True,False,0,0
+R3_0408,2,neutral tags only,True,False,2,2
+R3_0808,0,neutral tags only,True,False,0,0
+R3_1126,2,no listed marker,True,False,0,2
+R3_0804,2,neutral tags only,True,True,2,0
+R3_1102,1,neutral tags only,True,False,1,1
+R3_0910,0,neutral tags only,True,False,0,0
+R3_0994,1,no listed marker,True,False,1,1
+R3_1079,0,neutral tags only,True,False,0,0
+R3_0118,0,neutral tags only,True,False,0,0
+R3_0965,0,neutral tags only,True,True,0,2
+R3_0335,0,neutral tags only,True,False,0,0
+R3_1505,1,neutral tags only,True,False,1,1
+R3_0499,1,neutral tags only,True,False,1,1
+R3_0561,0,neutral tags only,True,False,1,0
+R3_0964,1,neutral tags only,True,False,1,1
+R3_1153,2,neutral tags only,True,True,2,0
+R3_0756,1,neutral tags only,True,True,1,2
+R3_1393,1,neutral tags only,True,False,1,1
+R3_1249,0,neutral tags only,True,True,0,2
+R3_1432,2,neutral tags only,True,False,2,2
+R3_0241,1,neutral tags only,True,False,2,2
+R3_0460,0,neutral tags only,True,False,0,0
+R3_1059,0,neutral tags only,True,True,0,1
+R3_1109,1,neutral tags only,False,False,1,1
+R3_0815,0,neutral tags only,True,False,2,0
+R3_1222,0,neutral tags only,True,False,0,0
+R3_0729,1,no listed marker,True,False,1,1
+R3_0961,2,neutral tags only,True,False,2,2
+R3_0985,2,neutral tags only,True,False,2,2
+R3_1313,2,neutral tags only,True,True,2,0
+R3_0288,0,no listed marker,True,False,0,0
+R3_1191,0,positive slang,False,False,0,0
+R3_1140,0,positive slang,False,False,0,0
+R3_0162,1,neutral tags only,True,False,1,1
+R3_0664,0,neutral tags only,True,False,0,0
+R3_1510,0,neutral tags only,True,False,0,0
+R3_1423,2,neutral tags only,True,False,2,2
+R3_0144,1,neutral tags only,True,False,1,1
+R3_0824,2,neutral tags only,True,False,2,2
+R3_0015,0,neutral tags only,True,True,0,2
+R3_0946,1,neutral tags only,True,False,2,2
+R3_1309,2,neutral tags only,True,False,2,2
+R3_0205,2,neutral tags only,True,False,2,2
+R3_1304,0,neutral tags only,True,False,0,0
+R3_0386,0,positive slang,False,False,2,0
+R3_0333,2,neutral tags only,True,False,2,2
+R3_0081,0,neutral tags only,True,False,0,0
+R3_1389,0,neutral tags only,True,False,0,0
+R3_0601,2,neutral tags only,True,False,2,2
+R3_0565,2,neutral tags only,True,False,2,2
+R3_1543,0,neutral tags only,True,False,0,0
+R3_0689,0,neutral tags only,True,True,0,2
+R3_1413,0,neutral tags only,True,False,0,0
+R3_0954,0,neutral tags only,True,False,0,0
+R3_1133,1,neutral tags only,True,False,1,1
+R3_1397,0,neutral tags only,True,False,0,0
+R3_0978,0,no listed marker,True,False,0,0
+R3_0471,0,neutral tags only,True,False,0,0
+R3_1322,2,neutral tags only,True,False,0,2
+R3_0046,0,neutral tags only,True,False,0,0
+R3_0143,2,neutral tags only,True,False,2,2
+R3_1205,2,neutral tags only,True,False,2,2
+R3_0302,1,negative slang,False,False,1,1
+R3_0796,2,neutral tags only,True,False,0,0
+R3_1537,1,negative slang,False,True,1,2
+R3_1246,0,neutral tags only,True,False,0,0
+R3_0827,1,negative slang,False,False,1,1
+R3_1195,2,neutral tags only,True,False,2,2
+R3_0541,2,neutral tags only,True,False,0,0
+R3_1555,0,neutral tags only,True,False,0,0
+R3_0615,2,neutral tags only,True,True,2,0
+R3_1422,0,neutral tags only,True,False,0,0
+R3_1130,2,neutral tags only,True,False,0,2
+R3_0634,1,negative slang,False,False,1,1
+R3_0072,1,neutral tags only,True,False,1,1
+R3_1251,0,neutral tags only,True,False,0,0
+R3_1352,2,no listed marker,True,False,2,2
+R3_0886,1,negative slang,False,False,1,1
+R3_0676,1,neutral tags only,True,False,1,1
+R3_0493,1,negative slang,False,False,1,1
+R3_0469,2,neutral tags only,True,False,1,0
+R3_0841,1,negative slang,False,False,1,1
+R3_1428,0,neutral tags only,True,False,0,0
+R3_0642,1,neutral tags only,True,False,1,1
+R3_1329,1,negative slang,False,False,1,1
+R3_1216,0,positive slang,False,False,0,0
+R3_0983,2,no listed marker,True,False,2,2
+R3_0198,0,neutral tags only,True,False,0,0
+R3_0682,2,neutral tags only,True,False,2,2
+R3_1571,0,neutral tags only,True,False,1,1
+R3_1411,0,neutral tags only,True,False,0,0
+R3_1611,1,neutral tags only,True,False,1,1
+R3_1212,0,neutral tags only,True,False,0,0
+R3_0287,1,no listed marker,True,False,1,1
+R3_0810,1,neutral tags only,True,False,1,1
+R3_1531,0,neutral tags only,True,False,2,0
+R3_1598,1,neutral tags only,True,False,1,1
+R3_0785,1,neutral tags only,True,False,1,1
+R3_0147,1,neutral tags only,True,False,1,1
+R3_0083,2,neutral tags only,True,True,2,0
+R3_0231,2,neutral tags only,True,False,1,1
+R3_1321,0,neutral tags only,True,False,0,0
+R3_1078,2,neutral tags only,True,True,2,1
+R3_0319,0,neutral tags only,True,False,0,0
+R3_1057,2,neutral tags only,True,False,0,2
+R3_1175,0,neutral tags only,True,False,0,0
+R3_1377,1,neutral tags only,True,False,2,1
+R3_1478,2,no listed marker,True,False,2,2
+R3_0596,1,neutral tags only,True,False,1,1
+R3_0509,2,neutral tags only,True,False,0,2
+R3_0184,0,no listed marker,True,False,0,0
+R3_1316,1,neutral tags only,True,False,1,1
+R3_1442,0,positive slang,False,False,0,0
+R3_0950,2,neutral tags only,True,False,2,2
+R3_1546,1,neutral tags only,True,False,1,1
+R3_0740,0,no listed marker,True,False,0,0
+R3_0336,2,neutral tags only,True,False,2,2
+R3_0366,0,neutral tags only,True,False,0,0
+R3_0789,1,negative slang,False,False,1,1
+R3_0644,0,neutral tags only,True,False,0,0
+R3_0999,0,neutral tags only,True,False,0,0
+R3_0736,1,neutral tags only,True,False,1,1
+R3_1260,1,no listed marker,True,False,1,1
+R3_0945,0,no listed marker,True,False,0,0
+R3_0883,0,neutral tags only,True,False,0,0
+R3_0463,1,negative slang,False,False,1,1
+R3_0264,1,negative slang,False,False,1,1
+R3_1247,0,neutral tags only,True,False,0,0
+R3_1401,0,no listed marker,True,False,2,0
+R3_0708,0,positive slang,False,False,0,0
+R3_1603,0,neutral tags only,True,False,0,0
+R3_1306,1,neutral tags only,True,False,2,2
+R3_1573,1,negative slang,False,False,1,1
+R3_0383,1,negative slang,False,False,1,1
+R3_0473,0,neutral tags only,True,False,0,0
+R3_0906,1,negative slang,False,False,1,1
+R3_0564,0,neutral tags only,True,False,0,0
+R3_1477,0,neutral tags only,True,False,1,0
+R3_1443,0,neutral tags only,True,False,0,0
+R3_1421,2,neutral tags only,True,False,2,2
+R3_1097,2,neutral tags only,True,True,2,0
+R3_0274,1,neutral tags only,True,True,1,2
+R3_0345,0,neutral tags only,True,False,2,0
+R3_1297,0,no listed marker,True,False,0,0
+R3_0392,0,positive slang,False,False,0,0
+R3_1009,2,neutral tags only,True,False,0,0
+R3_1162,1,negative slang,False,False,1,1
+R3_1200,1,neutral tags only,True,False,1,1
+R3_0981,1,neutral tags only,True,False,1,1
+R3_1514,0,neutral tags only,True,False,0,0
+R3_1365,1,neutral tags only,True,False,1,1
+R3_1530,1,neutral tags only,True,False,2,1
+R3_1647,0,neutral tags only,True,False,0,0
+R3_0312,0,neutral tags only,True,False,0,0
+R3_1558,1,no listed marker,True,False,1,1
+R3_0227,0,positive slang,False,False,0,0
+R3_0503,0,no listed marker,True,False,0,0
+R3_0527,1,neutral tags only,True,False,1,1
+R3_1217,0,neutral tags only,True,False,2,2
+R3_0942,1,neutral tags only,True,False,1,1
+R3_0863,2,no listed marker,True,False,2,2
+R3_0034,2,no listed marker,True,False,2,2
+R3_1342,2,neutral tags only,True,False,0,0
+R3_0926,0,neutral tags only,True,False,0,0
+R3_0053,0,neutral tags only,True,False,0,0
+R3_1476,0,neutral tags only,True,True,0,2
+R3_1083,1,neutral tags only,True,False,1,1
+R3_0625,0,neutral tags only,True,False,0,0
+R3_1607,2,neutral tags only,True,True,2,0
+R3_0432,2,neutral tags only,True,True,2,0
+R3_0284,0,positive slang,False,False,0,0
+R3_0350,1,neutral tags only,True,False,1,1
+R3_0305,1,negative slang,False,False,1,1
+R3_0572,1,negative slang,False,False,1,1
+R3_0712,1,negative slang,False,False,1,1
+R3_0790,2,neutral tags only,True,False,2,2
+R3_1450,0,no listed marker,True,False,0,0
+R3_0250,2,neutral tags only,True,False,0,2
+R3_1646,0,neutral tags only,True,False,0,0
+R3_0356,2,neutral tags only,True,False,0,0
+R3_0830,1,neutral tags only,True,False,1,1
+R3_1114,1,neutral tags only,True,False,1,1
+R3_0485,2,neutral tags only,True,False,2,2
+R3_1545,1,neutral tags only,True,False,0,0
+R3_1394,0,positive slang,False,False,0,0
+R3_1581,1,neutral tags only,True,False,1,1
+R3_0918,0,neutral tags only,True,False,0,0
+R3_1274,0,neutral tags only,True,False,0,0
+R3_1298,1,no listed marker,True,False,1,1
+R3_1199,0,no listed marker,True,False,2,0
+R3_0558,0,positive slang,False,False,0,0
+R3_0419,1,no listed marker,True,False,1,1
+R3_1183,1,no listed marker,True,False,1,1
+R3_0334,0,neutral tags only,True,False,0,0
+R3_1484,1,negative slang,False,False,1,1
+R3_0626,1,neutral tags only,True,False,1,1
+R3_0577,0,neutral tags only,True,True,0,2
+R3_1481,1,no listed marker,True,False,1,1
+R3_0437,2,no listed marker,True,False,2,2
+R3_1448,0,neutral tags only,True,False,0,0
+R3_1633,0,neutral tags only,True,True,0,2
+R3_0404,0,positive slang,False,False,0,0
+R3_1471,1,neutral tags only,True,False,1,1
+R3_0848,1,neutral tags only,True,False,1,1
+R3_1371,2,neutral tags only,True,False,0,2
+R3_0071,0,positive slang,False,False,0,0
+R3_0368,0,neutral tags only,True,False,0,0
+R3_1506,0,neutral tags only,True,True,0,2
+R3_1461,1,neutral tags only,True,False,1,1
+R3_1569,0,neutral tags only,True,False,2,0
+R3_0021,0,neutral tags only,True,False,0,0
+R3_1395,0,neutral tags only,True,False,2,0
+R3_0908,1,negative slang,False,False,1,1
+R3_0962,1,neutral tags only,True,False,1,1
+R3_0465,0,neutral tags only,True,False,0,0
+R3_0480,1,neutral tags only,True,False,1,1
+R3_0628,0,neutral tags only,True,True,0,2
+R3_1349,1,neutral tags only,True,False,2,1
+R3_0129,0,no listed marker,True,False,2,2
+R3_0403,1,negative slang,False,False,1,1
+R3_1332,0,positive slang,False,False,0,0
+R3_1093,0,neutral tags only,True,False,0,0
+R3_1040,0,no listed marker,True,False,0,0
+R3_1134,0,neutral tags only,True,False,0,0
+R3_1301,0,neutral tags only,True,False,0,0
+R3_0653,0,neutral tags only,True,False,0,0
+R3_0370,0,neutral tags only,True,False,0,0
+R3_0008,1,neutral tags only,True,False,1,1
+R3_0178,0,neutral tags only,True,False,0,0
+R3_0599,1,no listed marker,True,False,1,1
+R3_0103,1,no listed marker,True,False,1,1
+R3_0177,2,neutral tags only,True,True,2,1
+R3_1131,0,neutral tags only,True,False,0,0
+R3_0048,1,neutral tags only,True,False,2,2
+R3_0520,0,positive slang,False,True,0,2
+R3_0497,2,neutral tags only,True,True,2,0
+R3_1492,0,no listed marker,True,False,0,0
+R3_0506,2,neutral tags only,True,True,2,0
+R3_0772,0,positive slang,False,False,0,0
+R3_1608,2,neutral tags only,True,False,2,2
+R3_0406,2,neutral tags only,True,False,0,0
+R3_0280,1,neutral tags only,True,False,1,1
+R3_0679,1,no listed marker,True,False,2,2
+R3_1197,1,neutral tags only,True,False,1,1
+R3_0130,0,neutral tags only,True,False,0,0
+R3_1293,1,neutral tags only,True,False,1,1
+R3_0795,0,positive slang,False,False,0,0
+R3_0571,0,neutral tags only,True,False,0,0
+R3_0128,1,neutral tags only,True,False,1,1
+R3_0170,0,neutral tags only,True,False,0,0
+R3_1622,2,no listed marker,True,False,2,2
+R3_1119,1,neutral tags only,True,False,1,1
+R3_1283,1,negative slang,False,False,1,1
+R3_0378,2,neutral tags only,True,False,2,2
+R3_1370,0,neutral tags only,True,False,0,0
+R3_0871,0,positive slang,False,True,0,2
+R3_1359,0,neutral tags only,True,False,0,0
+R3_1276,1,neutral tags only,True,False,1,1
+R3_0548,2,neutral tags only,True,False,2,2
+R3_1517,1,neutral tags only,True,False,1,1
+R3_0728,0,neutral tags only,True,False,0,0
+R3_1166,1,no listed marker,True,False,2,1
+R3_0326,1,negative slang,False,False,1,1
+R3_0016,1,neutral tags only,True,False,1,1
+R3_0159,0,positive slang,False,False,0,0
+R3_0576,1,neutral tags only,True,False,1,1
+R3_0744,0,neutral tags only,True,False,0,0
+R3_0749,2,neutral tags only,True,False,0,2
+R3_0697,0,neutral tags only,True,False,0,0
+R3_1272,2,neutral tags only,True,False,0,2
+R3_0100,1,neutral tags only,True,False,2,2
+R3_0329,2,neutral tags only,True,False,0,0
+R3_0916,1,no listed marker,True,False,1,1
+R3_0872,0,neutral tags only,True,False,0,0
+R3_0594,2,no listed marker,True,False,2,2
+R3_0375,0,neutral tags only,True,True,0,2
+R3_1181,1,neutral tags only,True,False,1,1
+R3_1203,2,neutral tags only,True,True,2,0
+R3_1324,0,positive slang,False,False,0,0
+R3_0725,1,neutral tags only,True,False,1,1
+R3_0822,1,neutral tags only,True,False,2,1
+R3_0331,2,neutral tags only,True,False,2,2
+R3_0838,0,neutral tags only,True,False,0,0
+R3_1363,2,neutral tags only,True,False,2,2
+R3_1008,0,neutral tags only,True,False,0,0
+R3_1330,2,neutral tags only,True,False,2,2
+R3_1606,2,neutral tags only,True,False,2,2
+R3_1487,0,neutral tags only,True,False,0,0
+R3_1578,1,neutral tags only,True,False,1,1
+R3_1085,1,negative slang,False,False,2,1
+R3_1462,0,positive slang,False,True,0,2
+R3_0461,1,neutral tags only,True,False,1,1
+R3_1026,2,neutral tags only,True,True,2,1
+R3_1576,1,neutral tags only,True,False,1,1
+R3_0061,1,neutral tags only,True,False,1,1
+R3_0400,0,no listed marker,True,False,0,0
+R3_0029,0,neutral tags only,True,False,0,0
+R3_1399,0,positive slang,False,False,0,0
+R3_1360,2,neutral tags only,True,False,2,2
+R3_0037,2,neutral tags only,True,False,1,2
+R3_1121,0,neutral tags only,True,False,0,0
+R3_0452,2,neutral tags only,True,True,2,0
+R3_1331,0,no listed marker,True,False,0,0
+R3_0127,2,neutral tags only,True,True,2,1
+R3_1091,1,neutral tags only,True,False,2,2
+R3_1241,0,positive slang,False,False,0,0
+R3_1439,0,positive slang,False,False,0,0
+R3_0117,1,no listed marker,True,False,1,1
+R3_0105,0,no listed marker,True,False,2,0
+R3_0380,0,neutral tags only,True,False,0,0
+R3_0536,0,neutral tags only,True,True,0,2
+R3_0352,0,neutral tags only,True,True,0,2
+R3_0294,2,neutral tags only,True,False,2,2
+R3_0716,0,neutral tags only,True,False,0,0
+R3_1527,2,neutral tags only,True,False,2,2
+R3_0092,0,neutral tags only,True,False,0,0
+R3_0591,1,no listed marker,True,False,2,2
+R3_0915,0,neutral tags only,True,False,0,0
+R3_0777,2,neutral tags only,True,True,2,1
+R3_0524,0,positive slang,False,False,0,0
+R3_1404,1,neutral tags only,True,False,1,1
+R3_1043,0,neutral tags only,True,False,0,0
+R3_1596,0,neutral tags only,True,True,0,2
+R3_1265,1,negative slang,False,False,1,1
+R3_1069,2,neutral tags only,True,False,2,2
+R3_1132,0,neutral tags only,True,True,0,2
+R3_0738,0,neutral tags only,True,False,0,0
+R3_1054,1,neutral tags only,True,False,1,1
+R3_0598,2,neutral tags only,True,False,2,2
+R3_0783,1,neutral tags only,True,False,1,1
+R3_0224,1,neutral tags only,True,False,1,1
+R3_1207,2,neutral tags only,True,False,1,1
+R3_1092,2,neutral tags only,True,False,2,2
+R3_0203,0,neutral tags only,True,False,0,0
+R3_0078,2,no listed marker,True,False,1,1
+R3_0802,2,neutral tags only,True,False,2,2
+R3_0001,0,neutral tags only,True,False,0,0
+R3_0440,0,neutral tags only,True,False,2,1
+R3_0799,1,negative slang,False,True,1,2
+R3_0843,1,neutral tags only,True,False,1,1
+R3_0791,1,neutral tags only,True,False,1,1
+R3_0995,0,no listed marker,True,False,0,0
+R3_1619,0,neutral tags only,True,False,0,0
+R3_1146,0,neutral tags only,True,False,0,0
+R3_0298,2,neutral tags only,True,False,2,2
+R3_0278,2,neutral tags only,True,False,2,2
+R3_1210,2,neutral tags only,True,False,1,2
+R3_0323,0,neutral tags only,True,False,0,0
+R3_0491,1,negative slang,False,False,1,1
+R3_1496,1,neutral tags only,True,False,2,2
+R3_0609,0,neutral tags only,True,False,0,0
+R3_1282,0,neutral tags only,True,False,0,0
+R3_1145,0,neutral tags only,True,False,2,2
+R3_1539,0,positive slang,False,False,0,0
+R3_1257,2,neutral tags only,True,False,0,2
+R3_1456,1,neutral tags only,True,False,1,1
+R3_1087,1,negative slang,False,False,1,1
+R3_1317,1,negative slang,False,False,1,1
+R3_0924,0,neutral tags only,True,False,0,0
+R3_1469,0,positive slang,False,False,0,0
+R3_1406,1,neutral tags only,True,False,1,1
+R3_0702,0,neutral tags only,True,True,0,2
+R3_0660,1,no listed marker,True,False,1,1
+R3_1513,0,positive slang,False,False,0,0
+R3_0641,1,negative slang,False,False,0,1
+R3_0310,1,negative slang,False,False,1,1
+R3_1219,1,neutral tags only,True,False,1,1
+R3_1495,1,neutral tags only,True,False,1,1
+R3_0282,1,neutral tags only,True,False,1,1
+R3_1528,0,neutral tags only,True,False,0,0
+R3_1049,2,neutral tags only,True,False,1,2
+R3_0619,0,no listed marker,True,False,0,0
+R3_0149,0,neutral tags only,True,False,0,0
+R3_0398,2,neutral tags only,True,True,2,0
+R3_1037,2,neutral tags only,True,False,0,2
+R3_0720,0,neutral tags only,True,False,0,0
+R3_0487,2,neutral tags only,True,False,2,2
+R3_1300,2,neutral tags only,True,False,1,2
+R3_0878,0,no listed marker,True,False,0,0
+R3_0272,0,no listed marker,True,False,0,0
+R3_1468,1,neutral tags only,True,False,2,2
+R3_1572,2,neutral tags only,True,False,1,2
+R3_1290,1,neutral tags only,True,False,0,0
+R3_1228,1,neutral tags only,True,False,0,0
+R3_0953,0,neutral tags only,True,False,0,0
+R3_0087,2,neutral tags only,True,False,2,2
+R3_0814,2,no listed marker,True,True,2,0
+R3_1447,0,neutral tags only,True,False,0,0
+R3_1438,0,neutral tags only,True,False,0,0
+R3_0327,1,neutral tags only,True,False,2,2
+R3_0109,0,positive slang,False,False,2,0
+R3_0156,1,neutral tags only,True,False,2,2
+R3_0531,0,no listed marker,True,False,0,0
+R3_1337,0,positive slang,False,False,0,0
+R3_0668,1,no listed marker,True,False,1,1
+R3_0835,1,neutral tags only,True,False,1,1
+R3_1533,2,neutral tags only,True,False,0,0
+R3_1250,2,neutral tags only,True,False,2,2
+R3_0862,0,neutral tags only,True,False,1,2
+R3_1525,2,neutral tags only,True,False,2,2
+R3_0721,2,neutral tags only,True,False,0,2
+R3_0472,0,neutral tags only,True,False,0,0
+R3_0849,0,positive slang,False,False,0,0
+R3_0076,1,neutral tags only,True,False,1,1
+R3_0135,1,negative slang,False,False,1,1
+R3_0002,2,neutral tags only,True,False,2,2
+R3_1561,0,neutral tags only,True,False,0,0
+R3_1549,0,neutral tags only,True,False,0,0
+R3_1480,0,neutral tags only,True,False,0,0
+R3_0320,0,positive slang,False,False,0,0
+R3_1436,0,neutral tags only,True,False,0,0
+R3_1584,2,neutral tags only,True,True,2,0
+R3_1644,0,neutral tags only,True,False,0,0
+R3_1063,0,neutral tags only,True,False,0,0
+R3_0519,1,neutral tags only,True,False,1,1
+R3_1613,0,neutral tags only,True,False,0,0
+R3_0797,2,neutral tags only,True,False,0,2
+R3_0700,1,negative slang,False,False,2,1
+R3_0568,0,positive slang,False,False,0,0
+R3_1052,1,neutral tags only,True,False,1,1
+R3_0252,1,negative slang,False,False,2,2
+R3_0379,1,neutral tags only,True,False,2,2
+R3_1483,1,neutral tags only,True,False,1,1
+R3_1498,1,no listed marker,True,False,1,1
+R3_0063,2,neutral tags only,True,False,2,2
+R3_1334,0,neutral tags only,True,False,0,0
+R3_0090,1,negative slang,False,False,1,1
+R3_0956,1,neutral tags only,True,False,1,1
+R3_1073,1,neutral tags only,True,False,2,1
+R3_0157,0,neutral tags only,True,False,0,0
+R3_0442,0,neutral tags only,True,False,2,2
+R3_1136,2,neutral tags only,True,False,0,2
+R3_0415,0,neutral tags only,True,False,0,0
+R3_1400,2,neutral tags only,True,False,0,2
+R3_0836,0,neutral tags only,True,False,0,0
+R3_0553,0,positive slang,False,False,0,0
+R3_0512,1,neutral tags only,True,False,2,0
+R3_1547,1,neutral tags only,True,False,1,1
+R3_1172,1,neutral tags only,True,False,2,1
+R3_0764,0,neutral tags only,True,False,2,2
+R3_0691,0,neutral tags only,True,False,0,0
+R3_1041,1,negative slang,False,False,1,1
+R3_0474,2,neutral tags only,True,False,2,2
+R3_1427,1,neutral tags only,True,False,1,1
+R3_1560,0,neutral tags only,True,False,0,0
+R3_0929,0,neutral tags only,True,False,0,0
+R3_0181,2,neutral tags only,True,False,2,2
+R3_1154,0,no listed marker,True,False,0,0
+R3_1520,2,neutral tags only,True,False,0,0
+R3_1201,0,neutral tags only,True,False,2,0
+R3_1515,1,neutral tags only,True,False,1,1
+R3_0402,0,neutral tags only,True,False,0,0
+R3_0346,2,no listed marker,True,True,2,0
+R3_0845,1,negative slang,False,False,1,1
+R3_0251,1,neutral tags only,True,False,1,1
+R3_1062,2,neutral tags only,True,False,2,2
+R3_0051,2,neutral tags only,True,False,2,2
+R3_0986,1,no listed marker,True,False,1,1
+R3_0121,0,no listed marker,True,False,0,0
+R3_1231,1,neutral tags only,True,False,1,1
+R3_1095,1,negative slang,False,False,1,1
+R3_0220,1,neutral tags only,True,False,1,1
+R3_0268,1,neutral tags only,True,False,1,1
+R3_0369,1,negative slang,False,False,1,1
+R3_0193,1,neutral tags only,True,False,1,1
+R3_0844,2,neutral tags only,True,False,2,2
+R3_0291,0,neutral tags only,True,False,0,0
+R3_0693,0,positive slang,False,True,0,1
+R3_0898,0,neutral tags only,True,False,0,0
+R3_0698,1,neutral tags only,True,False,1,1
+R3_0889,0,neutral tags only,True,False,0,0
+R3_1534,2,neutral tags only,True,False,2,2
+R3_1190,2,neutral tags only,True,True,2,0
+R3_1214,2,neutral tags only,True,False,0,2
+R3_1307,1,neutral tags only,True,False,1,1
+R3_0547,1,neutral tags only,False,False,1,1
+R3_0075,1,neutral tags only,True,False,1,1
+R3_1355,0,neutral tags only,True,False,0,0
+R3_0955,0,neutral tags only,True,False,0,0
+R3_0253,0,neutral tags only,True,False,0,0
+R3_0433,0,neutral tags only,True,False,0,0
+R3_1382,2,neutral tags only,True,False,0,0
+R3_0780,2,neutral tags only,True,False,2,2
+R3_0597,1,no listed marker,True,False,1,1
+R3_0774,1,negative slang,False,False,1,1
+R3_0012,0,neutral tags only,True,False,0,0
+R3_0766,0,positive slang,False,False,0,0
+R3_1490,1,negative slang,False,False,1,1
+R3_0655,2,neutral tags only,True,False,2,2
+R3_1106,0,neutral tags only,True,False,0,0
+R3_0735,0,positive slang,False,False,0,0
+R3_0958,2,neutral tags only,True,False,2,2
+R3_1536,1,neutral tags only,True,False,1,1
+R3_1135,0,neutral tags only,True,False,0,0
+R3_1472,2,neutral tags only,True,False,2,2
+R3_0180,2,neutral tags only,True,True,2,0
+R3_1155,0,neutral tags only,True,False,0,0
+R3_0514,0,neutral tags only,True,False,0,0
+R3_0313,0,positive slang,False,False,0,0
+R3_0441,1,negative slang,False,False,1,1
+R3_0984,2,neutral tags only,True,False,2,2
+R3_0857,1,neutral tags only,True,False,1,1
+R3_0377,0,neutral tags only,True,False,0,0
+R3_0206,0,neutral tags only,True,False,0,0
+R3_0289,2,neutral tags only,True,False,0,0
+R3_0057,1,neutral tags only,True,False,1,1
+R3_0501,1,neutral tags only,True,False,2,1
+R3_1128,2,neutral tags only,True,False,0,0
+R3_1258,1,no listed marker,True,True,1,0
+R3_0232,0,positive slang,False,False,0,0
+R3_1339,1,no listed marker,True,False,1,1
+R3_0742,2,neutral tags only,True,False,2,2
+R3_0779,1,neutral tags only,True,False,2,1
+R3_0590,0,neutral tags only,True,False,0,0
+R3_0238,0,neutral tags only,True,False,0,0
+R3_0881,2,neutral tags only,True,False,2,2
+R3_0237,2,neutral tags only,True,False,2,2
+R3_0427,1,neutral tags only,True,True,1,0
+R3_1467,0,no listed marker,True,False,0,0
+R3_1493,2,neutral tags only,True,False,0,2
+R3_0582,0,positive slang,False,False,0,0
+R3_1248,2,negative slang,False,False,1,1
+R3_0176,0,no listed marker,False,True,0,2
+R3_1254,0,positive slang,False,False,0,0
+R3_1626,0,neutral tags only,True,False,0,0
+R3_1444,2,neutral tags only,True,False,0,0
+R3_0998,0,neutral tags only,True,False,0,0
+R3_1620,0,no listed marker,True,False,0,0
+R3_0318,0,neutral tags only,True,False,0,0
+R3_1475,2,no listed marker,True,False,0,0
+R3_1482,0,neutral tags only,True,False,0,0
+R3_1524,2,no listed marker,True,False,1,0
+R3_1345,0,neutral tags only,True,False,0,0
+R3_1414,1,neutral tags only,True,False,1,1
+R3_1522,0,neutral tags only,True,False,2,0
+R3_0753,1,negative slang,False,False,1,1
+R3_1161,2,neutral tags only,True,False,2,2
+R3_0575,1,neutral tags only,True,False,2,1
+R3_1453,2,no listed marker,True,False,1,2
+R3_0265,2,no listed marker,True,False,0,0
+R3_0292,2,neutral tags only,True,False,0,0
+R3_1435,2,neutral tags only,True,False,0,2
+R3_0885,1,neutral tags only,True,False,1,1
+R3_0600,1,neutral tags only,True,False,1,1
+R3_1099,0,neutral tags only,True,False,0,0
+R3_0155,0,neutral tags only,True,False,0,0
+R3_1540,1,negative slang,False,False,1,1
+R3_0539,2,neutral tags only,True,False,2,2
+R3_1239,2,neutral tags only,True,False,2,2
+R3_0882,0,neutral tags only,True,False,0,0
+R3_1167,0,neutral tags only,True,False,0,0
+R3_1565,0,neutral tags only,True,False,0,0
+R3_0982,0,neutral tags only,True,False,0,0
+R3_0259,2,neutral tags only,True,False,0,0
+R3_0317,2,neutral tags only,True,False,2,2
+R3_1601,2,neutral tags only,True,True,2,0
+R3_0108,2,neutral tags only,True,False,0,2
+R3_1538,0,no listed marker,True,False,0,0
+R3_1280,1,neutral tags only,True,False,1,1
+R3_0428,1,negative slang,False,False,1,1
+R3_0086,1,neutral tags only,True,False,1,1
+R3_1415,0,neutral tags only,True,True,0,2
+R3_1159,1,neutral tags only,True,False,1,1
+R3_0858,0,neutral tags only,True,False,0,0
+R3_0593,2,neutral tags only,True,False,1,1
+R3_0611,2,neutral tags only,True,True,2,0
+R3_0525,1,negative slang,False,False,1,1
+R3_0011,1,neutral tags only,True,False,1,1
+R3_1090,0,neutral tags only,True,False,0,0
+R3_0439,1,neutral tags only,True,False,2,1
+R3_0343,1,negative slang,False,False,1,1
+R3_0972,2,neutral tags only,True,False,2,2
+R3_0711,2,neutral tags only,True,False,2,2
+R3_1029,0,neutral tags only,True,False,0,0
+R3_1032,1,neutral tags only,True,False,1,1
+R3_0670,1,no listed marker,True,False,1,1
+R3_1245,2,neutral tags only,True,False,2,2
+R3_0846,0,positive slang,False,False,0,0
+R3_0126,0,no listed marker,True,False,2,0
+R3_0258,0,neutral tags only,True,False,0,0
+R3_0944,1,neutral tags only,True,False,1,1
+R3_0516,1,neutral tags only,True,False,1,1
+R3_1567,1,negative slang,False,False,1,1
+R3_1229,2,no listed marker,True,False,2,2
+R3_0005,2,neutral tags only,True,True,2,0
+R3_1177,1,neutral tags only,True,False,1,1
+R3_0717,1,no listed marker,True,False,1,1
+R3_1027,1,neutral tags only,True,False,1,1
+R3_1599,0,neutral tags only,True,False,0,0
+R3_1196,2,no listed marker,True,False,0,2
+R3_0640,2,no listed marker,False,False,1,2
+R3_0632,1,negative slang,False,False,1,1
+R3_0413,1,neutral tags only,True,False,2,2
+R3_0014,2,neutral tags only,True,True,2,0
+R3_0484,2,neutral tags only,True,False,2,2
+R3_1623,0,neutral tags only,True,False,0,0
+R3_0476,1,negative slang,False,False,1,1
+R3_0657,2,neutral tags only,True,True,2,0
+R3_0537,1,neutral tags only,True,False,2,2
+R3_0968,1,no listed marker,True,False,1,1
+R3_0164,0,no listed marker,True,False,0,0
+R3_0483,1,neutral tags only,True,False,1,1
+R3_0131,0,neutral tags only,True,False,0,0
+R3_1082,2,neutral tags only,True,True,2,0
+R3_1441,2,neutral tags only,True,False,2,2
+R3_1408,0,neutral tags only,True,False,0,0
+R3_0073,1,neutral tags only,True,False,1,1
+R3_0515,2,neutral tags only,True,False,2,2
+R3_1320,1,negative slang,False,False,2,2
+R3_0304,0,neutral tags only,True,False,0,0
+R3_1384,0,no listed marker,True,False,0,0
+R3_1016,2,no listed marker,True,False,2,2
+R3_0341,0,neutral tags only,True,False,0,0
+R3_1457,1,negative slang,False,False,2,1
+R3_1486,2,neutral tags only,True,False,2,2
+R3_0812,0,neutral tags only,True,False,0,0
+R3_0879,2,neutral tags only,True,False,2,2
+R3_0734,0,neutral tags only,True,False,2,0
+R3_0424,2,neutral tags only,True,False,2,2
+R3_1080,1,neutral tags only,True,False,2,2
+R3_0586,1,neutral tags only,True,False,1,1
+R3_0681,1,neutral tags only,True,False,1,1
+R3_1227,0,neutral tags only,True,False,2,2
+R3_0464,0,no listed marker,True,False,0,0
+R3_1489,1,neutral tags only,True,False,1,1
+R3_1065,1,negative slang,False,False,1,1
+R3_0397,0,neutral tags only,True,False,0,0
+R3_1375,1,neutral tags only,True,False,1,1
+R3_1459,0,neutral tags only,True,True,0,2
+R3_1112,2,neutral tags only,True,False,2,2
+R3_1554,2,neutral tags only,True,False,2,2
+R3_0179,1,negative slang,False,False,1,1
+R3_0741,2,neutral tags only,True,True,2,0
+R3_0508,0,neutral tags only,True,False,0,0
+R3_0301,0,positive slang,False,False,0,0
+R3_1002,0,no listed marker,True,True,0,2
+R3_0079,2,neutral tags only,True,False,2,2
+R3_0229,0,neutral tags only,True,False,1,0
+R3_0819,1,neutral tags only,True,False,1,1
+R3_0989,1,neutral tags only,True,False,1,1
+R3_0030,2,neutral tags only,True,False,2,2
+R3_0226,2,neutral tags only,True,False,2,2
+R3_1256,1,neutral tags only,True,False,1,1
+R3_0033,2,neutral tags only,True,False,2,2
+R3_1242,2,neutral tags only,True,False,2,2
+R3_0894,2,neutral tags only,True,False,0,0
+R3_1362,2,neutral tags only,True,False,2,2
+R3_0959,0,neutral tags only,True,False,0,0
+R3_1204,1,neutral tags only,True,False,2,1
+R3_0152,0,no listed marker,True,False,0,0
+R3_0223,1,neutral tags only,True,False,1,1
+R3_0703,0,neutral tags only,True,False,0,0
+R3_1314,0,neutral tags only,True,False,0,0
+R3_1434,0,neutral tags only,True,False,0,0
+R3_1066,2,neutral tags only,True,False,2,2
+R3_0834,1,neutral tags only,True,False,1,1
+R3_0114,0,neutral tags only,True,False,2,0
+R3_0290,2,no listed marker,False,True,2,0
+R3_1101,1,negative slang,False,False,1,1
+R3_1022,0,positive slang,False,False,0,0
+R3_0974,0,neutral tags only,True,False,0,0
+R3_1089,1,negative slang,False,False,1,1
+R3_0633,1,neutral tags only,True,False,1,1
+R3_0776,1,neutral tags only,True,False,1,1
+R3_0890,0,neutral tags only,True,False,0,0
+R3_0900,0,neutral tags only,True,False,0,0
+R3_1521,2,neutral tags only,True,False,0,2
+R3_0618,0,positive slang,False,False,0,0
+R3_0674,0,neutral tags only,True,False,0,0
+R3_1003,0,neutral tags only,True,False,0,0
+R3_1189,1,negative slang,False,False,1,1
+R3_1367,0,neutral tags only,True,False,2,0
+R3_1252,0,neutral tags only,True,False,0,0
+R3_0140,0,neutral tags only,True,False,2,0
+R3_1238,2,neutral tags only,True,False,2,2
+R3_0914,0,neutral tags only,True,False,0,0
+R3_0166,2,neutral tags only,True,True,2,0
+R3_1211,0,no listed marker,True,False,0,0
+R3_0813,0,no listed marker,True,False,2,0
+R3_0215,0,neutral tags only,True,False,0,0
+R3_1202,0,neutral tags only,True,False,0,0
+R3_0132,0,negative slang,False,False,0,0
+R3_0315,1,negative slang,False,False,1,1
+R3_0139,1,neutral tags only,True,False,1,1
+R3_1319,0,neutral tags only,True,False,0,0
+R3_0417,1,negative slang,False,False,1,1
+R3_1030,1,no listed marker,True,False,1,1
+R3_0039,2,neutral tags only,True,False,0,2
+R3_0707,1,negative slang,False,False,1,1
+R3_0137,0,positive slang,False,False,0,0
+R3_1526,0,neutral tags only,True,False,0,0
+R3_1123,2,neutral tags only,True,True,2,0
+R3_0026,1,neutral tags only,True,False,1,1
+R3_0658,0,positive slang,False,False,0,0
+R3_0450,1,negative slang,False,False,1,1
+R3_0579,2,neutral tags only,True,False,0,0
+R3_1077,0,neutral tags only,True,False,0,0
+R3_0303,1,no listed marker,True,False,1,1
+R3_1568,0,neutral tags only,True,False,0,0
+R3_1632,0,neutral tags only,True,False,0,0
+R3_1053,2,neutral tags only,True,False,2,2
+R3_1311,2,neutral tags only,True,True,2,0
+R3_0778,2,no listed marker,True,False,2,2
+R3_0245,2,no listed marker,True,False,2,2
+R3_0104,0,neutral tags only,True,False,0,0
+R3_0277,0,positive slang,False,False,0,0
+R3_0394,0,neutral tags only,True,False,0,0
+R3_0111,1,neutral tags only,True,False,1,1
+R3_0160,0,neutral tags only,True,False,0,0
+R3_0748,2,neutral tags only,True,False,2,2
+R3_1294,0,neutral tags only,True,False,0,0
+R3_1137,2,neutral tags only,True,False,2,2
+R3_0661,1,neutral tags only,True,False,1,1
+R3_1275,0,neutral tags only,True,False,0,0
+R3_0330,1,negative slang,False,False,1,1
+R3_0134,0,neutral tags only,True,False,0,0
+R3_0638,1,neutral tags only,True,False,1,1
+R3_0168,1,neutral tags only,True,False,1,1
+R3_1542,1,no listed marker,True,False,1,1
+R3_0928,1,no listed marker,False,False,1,1
+R3_1179,2,neutral tags only,True,False,2,2
+R3_1021,0,no listed marker,True,False,0,0
+R3_0025,1,negative slang,False,False,1,1
+R3_0807,1,no listed marker,True,False,0,0
+R3_0444,0,neutral tags only,True,False,0,0
+R3_0151,0,neutral tags only,True,False,0,0
+R3_0095,0,negative slang,False,False,1,1
+R3_1600,2,neutral tags only,True,False,1,1
+R3_0218,2,neutral tags only,True,False,2,2
+R3_1048,0,no listed marker,True,False,0,0
+R3_0781,1,negative slang,False,False,1,1
+R3_0901,0,neutral tags only,True,False,0,0
+R3_1583,0,neutral tags only,True,False,0,0
+R3_0865,1,neutral tags only,True,False,1,1
+R3_0293,0,no listed marker,True,False,0,0
+R3_0713,0,neutral tags only,True,False,0,0
+R3_1198,0,neutral tags only,True,False,0,0
+R3_0101,2,neutral tags only,True,False,2,2
+R3_1050,2,neutral tags only,True,False,0,0
+R3_0784,0,neutral tags only,True,False,1,1
+R3_1418,0,no listed marker,True,False,0,0
+R3_0490,1,neutral tags only,True,False,1,1
+R3_0701,1,negative slang,False,False,0,1
+R3_1269,1,neutral tags only,True,False,2,1
+R3_0751,0,positive slang,False,False,0,0
+R3_0963,0,neutral tags only,True,False,0,0
+R3_1013,2,neutral tags only,True,False,1,2
+R3_0243,2,neutral tags only,True,False,0,0
+R3_0074,2,neutral tags only,True,False,2,2
+R3_0560,1,neutral tags only,True,False,1,1
+R3_1452,0,neutral tags only,True,False,0,0
+R3_1398,0,positive slang,False,False,0,0
+R3_0119,2,neutral tags only,True,False,2,2
+R3_1139,1,neutral tags only,True,False,2,1
+R3_0521,1,neutral tags only,True,False,1,1
+R3_0714,1,neutral tags only,True,False,1,1
+R3_0993,2,neutral tags only,True,False,0,2
+R3_0006,0,neutral tags only,True,False,0,0
+R3_0255,2,neutral tags only,True,False,1,2
+R3_1169,1,neutral tags only,True,False,1,1
+R3_1094,0,no listed marker,False,False,0,0
+R3_1039,2,neutral tags only,True,False,2,2
+R3_0384,1,negative slang,False,False,1,1
+R3_1103,1,neutral tags only,True,False,1,1
+R3_0517,1,negative slang,False,False,1,1
+R3_0267,0,positive slang,False,False,0,0
+R3_0584,0,no listed marker,True,False,0,0
+R3_0767,0,neutral tags only,True,False,0,0
+R3_0060,1,negative slang,False,False,1,1
+R3_0167,0,neutral tags only,True,False,0,0
+R3_0816,0,neutral tags only,True,False,0,0
+R3_0332,2,no listed marker,True,False,2,2
+R3_0248,0,neutral tags only,True,False,0,0
+R3_1323,2,no listed marker,True,False,0,2
+R3_0500,2,no listed marker,True,False,0,0
+R3_1390,0,no listed marker,True,False,0,0
+R3_1451,1,no listed marker,True,True,1,2
+R3_0637,1,negative slang,False,False,1,1
+R3_1511,0,neutral tags only,True,True,0,2
+R3_0235,1,negative slang,False,False,1,1
+R3_0627,2,neutral tags only,True,True,2,1
+R3_1215,1,neutral tags only,True,False,1,1
+R3_0431,2,neutral tags only,True,False,2,2
+R3_1011,2,no listed marker,True,False,2,2
+R3_1501,1,neutral tags only,True,False,1,1
+R3_0192,2,neutral tags only,True,False,2,2
+R3_1305,1,neutral tags only,True,False,1,1
+R3_1176,1,no listed marker,True,False,1,1
+R3_1380,0,neutral tags only,True,False,0,0
+R3_1281,0,positive slang,False,False,0,0
+R3_1017,2,negative slang,False,True,2,1
+R3_0185,2,neutral tags only,True,False,0,2
+R3_0688,1,negative slang,False,False,1,1
+R3_0639,1,negative slang,False,False,1,1
+R3_0570,1,negative slang,False,False,1,1
+R3_0934,0,neutral tags only,True,False,2,2
+R3_1243,1,neutral tags only,True,False,1,1
+R3_1240,0,neutral tags only,True,True,0,2
+R3_1358,0,neutral tags only,True,False,2,2
+R3_0743,2,no listed marker,False,False,2,2
+R3_0496,2,neutral tags only,True,False,0,2
+R3_0592,1,neutral tags only,True,False,1,1
+R3_0937,1,neutral tags only,True,False,1,1
+R3_1042,0,neutral tags only,True,False,0,0
+R3_0980,1,negative slang,False,False,1,1
+R3_0381,0,no listed marker,True,False,0,0
+R3_0028,1,no listed marker,True,False,1,1
+R3_0396,2,neutral tags only,True,False,2,2
+R3_1253,2,neutral tags only,True,False,2,2
+R3_0148,1,negative slang,False,False,1,1
+R3_0798,0,positive slang,False,False,0,0
+R3_0624,0,no listed marker,True,False,0,0
+R3_0239,0,neutral tags only,True,False,0,0
+R3_0911,2,neutral tags only,True,False,0,2
+R3_0896,0,positive slang,False,False,2,0
+R3_1470,0,no listed marker,True,False,0,0
+R3_0107,0,positive slang,False,False,0,0
+R3_0351,1,neutral tags only,True,False,1,1
+R3_0390,0,neutral tags only,True,False,0,0
+R3_1118,1,negative slang,False,False,1,1
+R3_1284,0,no listed marker,True,False,0,0
+R3_1587,1,no listed marker,True,False,0,1
+R3_0171,1,negative slang,False,False,1,1
+R3_1279,2,neutral tags only,True,False,2,2
+R3_1378,1,neutral tags only,True,False,1,1
+R3_1277,2,no listed marker,True,True,2,0
+R3_0307,0,positive slang,False,False,0,0
+R3_0416,0,neutral tags only,True,False,0,0
+R3_1645,2,neutral tags only,True,False,2,2
+R3_1425,2,neutral tags only,True,False,2,2
+R3_1006,2,no listed marker,True,False,2,2
+R3_0270,1,negative slang,False,False,1,1
+R3_0631,1,neutral tags only,True,False,1,1
+R3_0951,0,neutral tags only,True,False,0,0
+R3_0163,0,neutral tags only,True,False,0,0
+R3_0414,2,neutral tags only,True,False,1,1
+R3_0096,1,neutral tags only,True,False,1,1
+R3_0099,2,no listed marker,True,False,1,1
+R3_0877,0,neutral tags only,True,False,0,0
+R3_0823,1,negative slang,False,False,1,1
+R3_0975,2,neutral tags only,True,False,1,2
+R3_0687,0,neutral tags only,True,False,0,0
+R3_0873,0,positive slang,False,False,0,0
+R3_0230,0,neutral tags only,True,False,0,0
+R3_1289,0,neutral tags only,True,False,2,2
+R3_0009,2,no listed marker,True,False,2,2
+R3_0897,1,neutral tags only,True,False,1,1
+R3_1564,1,neutral tags only,True,False,1,1
+R3_1597,0,neutral tags only,True,False,0,0
+R3_0866,0,neutral tags only,True,False,0,0
+R3_1431,2,neutral tags only,True,False,2,2
+R3_0792,0,neutral tags only,True,False,0,0
+R3_1023,0,neutral tags only,True,False,0,0
+R3_0190,1,neutral tags only,True,False,1,1
+R3_1357,1,neutral tags only,True,False,1,1
+R3_1328,1,neutral tags only,True,False,1,1
+R3_0145,0,neutral tags only,True,True,0,1
+R3_0699,0,no listed marker,True,False,0,0
+R3_1308,1,neutral tags only,True,False,1,1
+R3_0920,2,neutral tags only,True,False,1,0
+R3_1036,1,neutral tags only,True,False,1,1
+R3_1519,0,neutral tags only,True,False,0,0
+R3_0891,0,no listed marker,True,False,0,0
+R3_0595,2,neutral tags only,True,False,0,0
+R3_0532,1,neutral tags only,True,False,1,1
+R3_0895,0,neutral tags only,True,False,0,0
+R3_1641,1,no listed marker,True,False,1,1
+R3_1152,1,neutral tags only,True,False,1,1
+R3_0058,0,neutral tags only,True,False,0,0
+R3_1058,0,neutral tags only,True,False,0,0
+R3_0935,1,neutral tags only,True,False,2,1
+R3_0363,0,neutral tags only,True,False,0,0
+R3_0244,1,neutral tags only,True,False,1,1
+R3_0093,1,neutral tags only,True,False,1,1
+R3_0338,2,negative slang,False,False,1,1
+R3_1014,1,neutral tags only,True,False,2,1
+R3_1326,1,neutral tags only,True,False,1,1
+R3_0948,0,neutral tags only,True,False,0,0
+R3_1110,1,negative slang,False,False,1,1
+R3_0191,1,neutral tags only,True,False,2,2
+R3_0040,2,neutral tags only,True,False,2,2
+R3_0976,0,neutral tags only,True,False,0,0
+R3_0635,2,no listed marker,True,False,0,0
+R3_0765,0,neutral tags only,True,False,0,0
+R3_0724,0,neutral tags only,True,False,0,0
+R3_1129,2,neutral tags only,True,True,2,0
+R3_0064,1,neutral tags only,True,False,1,1
+R3_0234,1,negative slang,False,False,1,1
+R3_0677,0,positive slang,False,False,0,0
+R3_1366,0,no listed marker,True,False,0,0
+R3_0903,0,neutral tags only,True,False,0,0
+R3_0254,2,neutral tags only,True,False,2,2
+R3_1433,2,neutral tags only,True,False,2,2
+R3_0423,2,neutral tags only,True,False,2,2
+R3_0775,0,neutral tags only,True,False,0,0
+R3_1233,0,no listed marker,True,False,0,0
+R3_0859,0,no listed marker,True,False,0,0
+R3_1429,0,neutral tags only,True,False,0,0
+R3_0925,1,neutral tags only,True,False,1,1
+R3_0080,1,negative slang,False,False,2,1
+R3_0990,0,neutral tags only,True,False,0,0
+R3_1107,0,no listed marker,True,False,0,0
+R3_0498,1,negative slang,False,False,1,1
+R3_1616,0,both,False,False,0,0
+R3_1383,0,neutral tags only,True,False,0,0
+R3_0088,2,neutral tags only,True,False,2,2
+R3_0065,0,neutral tags only,True,False,0,0
+R3_1295,0,positive slang,False,True,0,1
+R3_0154,0,neutral tags only,True,False,0,0
+R3_0614,0,neutral tags only,True,False,0,0
+R3_1488,2,no listed marker,True,False,1,1
+R3_0831,0,neutral tags only,True,False,0,0
+R3_0913,1,negative slang,False,False,1,1
+R3_0045,0,no listed marker,True,False,0,0
+R3_0391,2,no listed marker,True,True,2,0
+R3_0221,0,neutral tags only,True,False,0,0
+R3_0141,1,no listed marker,True,False,1,1
+R3_1374,0,no listed marker,True,False,0,0
+R3_1158,2,neutral tags only,True,False,2,2
+R3_0262,2,neutral tags only,True,False,2,2
+R3_0899,1,neutral tags only,True,False,1,1
+R3_1104,1,neutral tags only,True,False,1,1
+R3_0196,1,no listed marker,True,False,1,1
+R3_1074,1,neutral tags only,True,False,1,1
+R3_0719,2,neutral tags only,True,False,2,2
+R3_1405,0,neutral tags only,True,False,0,0
+R3_1627,0,no listed marker,True,False,0,0
+R3_1209,0,positive slang,False,False,0,0
+R3_1497,1,neutral tags only,True,False,1,1
+R3_0359,2,neutral tags only,True,False,2,2
+R3_1061,1,no listed marker,True,False,1,1
+R3_1020,0,neutral tags only,True,False,0,0
+R3_1364,2,neutral tags only,True,False,0,0
+R3_1001,0,neutral tags only,True,True,0,2
+R3_0936,0,neutral tags only,True,True,0,1
+R3_0755,2,neutral tags only,True,False,2,2
+R3_0421,2,neutral tags only,True,False,2,2
+R3_0010,1,no listed marker,True,False,1,1
+R3_1120,2,neutral tags only,True,False,2,2
+R3_1602,2,neutral tags only,True,False,0,0
+R3_0535,1,no listed marker,True,False,1,1
+R3_0549,2,no listed marker,True,False,2,2
+R3_0299,1,neutral tags only,True,False,1,1
+R3_1440,0,no listed marker,True,False,0,0
+R3_0123,1,neutral tags only,True,False,1,1
+R3_1544,1,neutral tags only,True,False,1,1
+R3_1373,1,no listed marker,True,False,1,1
+R3_1361,0,neutral tags only,True,False,0,0
+R3_1160,0,neutral tags only,True,False,0,0
+R3_1552,1,neutral tags only,True,False,1,1
+R3_1529,0,neutral tags only,True,False,0,0
+R3_0770,2,no listed marker,True,False,0,0
+R3_1392,2,neutral tags only,True,False,2,2
+R3_0089,2,neutral tags only,True,False,2,2
+R3_1604,0,positive slang,False,False,0,0
+R3_1033,0,neutral tags only,True,False,0,0
+R3_0098,1,neutral tags only,True,False,1,1
+R3_0349,0,no listed marker,True,False,0,0
+R3_0212,0,neutral tags only,True,False,0,0
+R3_0747,2,neutral tags only,True,False,0,2
+R3_1507,1,neutral tags only,True,False,1,1
+R3_1430,2,neutral tags only,True,False,2,2
+R3_1614,1,neutral tags only,True,False,1,1
+R3_1550,1,negative slang,False,False,1,1
+R3_0479,0,no listed marker,True,True,0,2
+R3_0492,2,no listed marker,True,False,2,2
+R3_1071,1,negative slang,False,False,1,1
+R3_0365,2,neutral tags only,True,False,0,2
+R3_0297,1,negative slang,False,False,1,1
+R3_1512,1,negative slang,False,False,1,1
+R3_1244,0,neutral tags only,True,False,0,0
+R3_1636,2,neutral tags only,True,False,2,2
+R3_0648,0,neutral tags only,True,False,0,0
+R3_0563,1,neutral tags only,True,False,1,1
+R3_1088,1,no listed marker,True,False,2,1
+R3_1270,1,neutral tags only,True,False,1,1
+R3_0443,0,neutral tags only,True,False,0,0
+R3_1577,0,neutral tags only,True,False,0,0
+R3_0540,2,neutral tags only,True,True,2,0
+R3_0768,2,neutral tags only,True,False,2,2
+R3_0869,2,neutral tags only,True,False,2,2
+R3_0690,0,no listed marker,True,False,0,0
+R3_0188,0,positive slang,False,False,0,0
+R3_0407,0,neutral tags only,True,False,0,0
+R3_1012,0,neutral tags only,True,False,0,0
+R3_1173,0,neutral tags only,True,False,0,0
+R3_0752,1,negative slang,False,False,1,1
+R3_1051,1,neutral tags only,True,False,2,2
+R3_0462,0,positive slang,False,False,0,0
+R3_0671,0,no listed marker,True,False,0,0
+R3_0656,1,neutral tags only,True,False,1,1
+R3_0786,0,neutral tags only,True,False,0,0
+R3_1084,1,negative slang,False,False,1,1
+R3_0715,1,neutral tags only,True,False,1,1
+R3_0425,2,no listed marker,True,False,1,1
+R3_0044,2,no listed marker,True,False,2,2
+R3_0662,0,neutral tags only,True,False,0,0
+R3_0636,1,neutral tags only,True,False,1,1
+R3_0988,1,negative slang,False,False,1,1
+R3_0821,0,positive slang,False,False,0,0
+R3_1624,0,neutral tags only,True,False,0,0
+R3_0856,2,neutral tags only,True,False,0,0
+R3_1499,1,neutral tags only,True,False,2,1
+R3_0610,1,negative slang,False,False,1,1
+R3_0486,0,neutral tags only,True,False,0,0
+R3_1150,2,neutral tags only,True,False,2,2
+R3_1018,0,neutral tags only,True,False,0,0
+R3_1650,2,neutral tags only,True,False,0,0
+R3_0082,0,neutral tags only,True,False,0,0
+R3_0325,2,neutral tags only,True,True,2,1
+R3_1491,1,negative slang,False,False,1,1
+R3_0020,0,neutral tags only,True,False,0,0
+R3_0455,0,neutral tags only,True,False,2,2
+R3_1111,1,neutral tags only,True,False,1,1
+R3_0759,0,neutral tags only,True,False,0,0
+R3_1341,1,neutral tags only,True,False,1,1
+R3_0035,1,no listed marker,True,False,2,1
+R3_0905,1,neutral tags only,True,False,1,1
+R3_1523,1,neutral tags only,True,False,1,1
+R3_0801,0,neutral tags only,True,True,0,2
+R3_1580,0,neutral tags only,True,False,0,0
+R3_0097,2,neutral tags only,True,True,2,0
+R3_1108,1,neutral tags only,True,False,1,1
+R3_0367,1,neutral tags only,True,False,2,1
+R3_1610,1,negative slang,False,False,1,1
+R3_1630,0,neutral tags only,True,True,0,2
+R3_0761,0,no listed marker,True,False,0,0
+R3_0919,0,positive slang,False,False,0,0
+R3_0760,1,neutral tags only,True,False,1,1
+R3_1631,2,neutral tags only,True,False,0,0
+R3_1296,2,no listed marker,True,False,1,1
+R3_0507,2,neutral tags only,True,True,2,0
+R3_1518,1,neutral tags only,True,False,1,1
+R3_0649,2,no listed marker,True,False,2,2
+R3_1586,1,negative slang,False,False,1,1
+R3_1232,0,neutral tags only,True,False,2,2
+R3_1075,2,neutral tags only,True,False,2,2
+R3_0973,0,positive slang,False,False,0,0
+R3_1589,1,negative slang,False,False,1,1
+R3_0032,1,negative slang,False,False,1,1
+R3_0122,2,neutral tags only,True,False,2,2
+R3_1236,0,neutral tags only,True,False,0,0
+R3_1376,0,neutral tags only,True,True,0,2
+R3_1350,1,negative slang,False,False,2,1
+R3_1348,2,neutral tags only,True,False,2,2
+R3_0893,0,positive slang,False,False,2,0
+R3_1595,0,no listed marker,True,False,0,0
+R3_1570,2,neutral tags only,True,False,1,1
+R3_0360,1,negative slang,False,True,1,2
+R3_0052,1,no listed marker,True,False,1,1
+R3_0876,1,neutral tags only,True,False,1,1
+R3_0773,1,neutral tags only,True,False,1,1
+R3_1127,1,negative slang,False,False,1,1
+R3_1220,1,no listed marker,True,False,1,1
+R3_0806,1,negative slang,False,False,1,1
+R3_0405,0,neutral tags only,True,False,0,0
+R3_0731,2,no listed marker,True,False,2,2
+R3_0832,2,neutral tags only,True,False,2,2
+R3_0726,1,no listed marker,True,False,1,1
+R3_0588,2,neutral tags only,True,False,0,0
+R3_0434,1,neutral tags only,True,False,1,1
+R3_0675,1,negative slang,False,False,1,1
+R3_1288,1,negative slang,False,False,1,1
+R3_0361,0,positive slang,False,False,0,0
+R3_1100,0,neutral tags only,True,False,0,0
+R3_0467,0,no listed marker,True,False,0,0
+R3_0300,0,neutral tags only,True,False,0,0
+R3_1559,1,no listed marker,True,False,1,1
+R3_1193,0,positive slang,False,False,0,0
