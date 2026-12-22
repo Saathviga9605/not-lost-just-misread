@@ -1,4 +1,4 @@
-﻿"""Is the sentiment of a misread Gen Z rewrite still in the model, once lexical cues are controlled?
+"""Is the sentiment of a misread Gen Z rewrite still in the model, once lexical cues are controlled?
 
 For each model, one unbatched pass over all 2,306 pairs (same prompt and offsets as the mechanism runs) records
   * the model's prediction for the original and the rewrite (flip = original right, rewrite wrong), and
