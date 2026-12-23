@@ -18,7 +18,7 @@ Measured on an L4: repair 3.6 h (Qwen3-8B) and 0.9 h (DeepSeek-7B); ablation 0.8
 | `06_probe_control` | Gen Z probe with lexical controls: rewrites without polarity slang, against bag-of-words, shuffled-label and majority baselines | §5.1 | `results/probe_control` |
 | `07_controls_{qwen3_8b,deepseek_7b}` | Circuit specificity (formal sentiment attribution) and formal-only repair baselines | §4.4, §5 | `results/controls` |
 | `08_human_vs_llm` | Human-written vs LLM-written rewrites of 1,000 originals: text comparison and slang cost, 6 models x 3 prompts; threshold refit in `analysis/human_calibration.py` | §4.3, App. D | `results/human_vs_llm` |
-| `09_kl_matched_{qwen3_8b,deepseek_7b}` | Objective-matched repair control: circuit and all-layer LoRA on both versions without the KL term, 3 seeds, vs paired + KL and formal-only | not yet run | `results/repair/<model>` |
+| `09_kl_matched_{qwen3_8b,deepseek_7b}` | Objective-matched repair control: circuit and all-layer LoRA on both versions without the KL term, 3 seeds, vs paired + KL and formal-only | §6, Table 7 | `results/kl_matched` (summary: `analysis/kl_matched_summary.py`) |
 
 ## Code (`src/`)
 
