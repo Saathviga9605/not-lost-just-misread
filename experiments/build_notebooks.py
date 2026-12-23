@@ -311,3 +311,33 @@ RUNS = [  # key, HF name, chat model?, prompts (as in the robustness run)
 OUTH = main_human(H, cal, RUNS)''')
 code(DOWNLOAD.format(name="human_vs_llm_results", root="OUTH"))
 nb(cells, "08_human_vs_llm.ipynb")
+
+# ---------------------------------------------------------------- 09 objective-matched repair control (no KL term)
+for key, name, fn in [("qwen3-8b-base", "Qwen/Qwen3-8B-Base", "09_kl_matched_qwen3_8b.ipynb"),
+                      ("deepseek-7b-base", "deepseek-ai/deepseek-llm-7b-base", "09_kl_matched_deepseek_7b.ipynb")]:
+    cells, md, code = cellmaker()
+    md(f"""# Objective-matched repair control for {key}: does Gen Z training data help or hurt once the loss is matched?
+The formal-only runs (notebook 07) use cross-entropy alone; the paired repair runs add Gen Z text *and* a KL term. Here
+circuit and all-layer LoRA are trained on both versions without the KL term, 3 seeds, same split and settings. The
+summary compares paired + KL (repair run), paired without KL and formal-only on the same 692 test pairs:
+paired-no-KL minus formal-only is the effect of Gen Z data; paired + KL minus paired-no-KL is the effect of the KL term.
+The repair and formal-only results are embedded, so only the 6 new runs are trained.
+
+**Colab**: A100 or L4, Runtime -> Run all. Resumable. The results zip downloads at the end.""")
+    code(SETUP.replace("{sub}", "repair"))
+    code(LOADALL)
+    code(rob)
+    code(src("repair"))
+    RP, RC = R / "results" / "repair" / key, R / "results" / "controls" / key
+    names = ["meta.json", "split.csv", "eval_base_s0.csv"] + [f"eval_{m}_s{s}.csv" for m in ("circuit", "all") for s in range(3)]
+    files = {n: emb((RP / n).read_bytes()) for n in names}
+    files.update({f"eval_formalonly_{m}_s{s}.csv": emb((RC / f"eval_formalonly_{m}_s{s}.csv").read_bytes()) for m in ("circuit", "all") for s in range(3)})
+    code(f'''REPAIR_FILES = {json.dumps(files)}
+OUTP = ROOT / "repair" / "{key}"; OUTP.mkdir(parents=True, exist_ok=True)
+for n, b in REPAIR_FILES.items():
+    if not (OUTP / n).exists(): (OUTP / n).write_bytes(gzip.decompress(base64.b64decode(b)))
+print("embedded files ->", OUTP, len(REPAIR_FILES))''')
+    code(src("kl_matched"))
+    code(f'OUTP = main_kl_matched(pairs, cal, "{key}", "{name}")')
+    code(DOWNLOAD.format(name=f"kl_matched_{key}", root="OUTP"))
+    nb(cells, fn)
