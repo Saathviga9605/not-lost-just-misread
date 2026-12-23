@@ -1,0 +1,17 @@
+completed 1000 of 1000; per annotator {'A': 500, 'B': 500}
+rule flags in human rewrites (count): {'emoji': 0, 'hashtag': 0, 'url': 0, 'unchanged': 28}
+text comparison (LLM vs human rewrites of the same originals):
+                                      llm  human
+length ratio (median)               1.000  0.917
+share of original words kept        0.487  0.605
+any listed neutral tag              0.594  0.093
+listed tags per rewrite             0.603  0.099
+positive slang, positive originals  0.081  0.042
+negative slang, negative originals  0.281  0.075
+polarity slang, neutral originals   0.009  0.000
+positive slang, negative originals  0.000  0.000
+all lowercase                       0.955  0.901
+ends with . ! ?                     0.001  0.067
+word overlap between the two rewrites (Jaccard): median 0.31
+llm: most frequent words not in the original: {'ngl': 99, 'tbh': 98, 'fr': 96, 'smh': 74, 'up': 72, 'lowkey': 68, 'a': 67, 'the': 66, 'lol': 55, 'and': 52, 'super': 51, 'u': 48, 'to': 46, 'is': 46, 'with': 44, 'in': 40, 'deadass': 39, 'for': 39, 'literally': 39, 'of': 38, 'it': 36, 'w': 36, 'so': 35, 'out': 34, 'got': 33}
+human: most frequent words not in the original: {'n': 250, 'w': 113, 'so': 88, 'got': 70, 'u': 69, 'it': 63, 'its': 60, 'the': 53, 'like': 46, 'was': 45, 'ur': 44, 'is': 43, 'a': 38, 'for': 34, 'r': 33, 'im': 33, 'on': 30, 'me': 28, 'em': 27, 'up': 27, 'just': 27, 'not': 26, 'to': 26, 'that': 25, 'in': 24}
