@@ -1,0 +1,31 @@
+######## qwen3-8b-base  frozen: orig 0.923 genz 0.838 cost 8.5
+  circuit paired + KL    orig 0.941 genz 0.903 cost 3.8 repaired 0.63 broken 0.025 unseen 5.5 cal 0.898 nll 3.879
+  circuit paired, no KL  orig 0.932 genz 0.892 cost 4.0 repaired 0.71 broken 0.060 unseen 5.6 cal 0.904 nll 3.880
+  circuit formal only    orig 0.934 genz 0.887 cost 4.7 repaired 0.48 broken 0.025 unseen 8.6 cal 0.914 nll 3.880
+  circuit Gen Z data (no KL minus formal only): genz +0.5 [-1.3, +2.3] orig -0.1 [-0.8, +0.5] cost -0.6 [-2.6, +1.3]
+  circuit KL term (with minus without):        genz +1.2 [-0.4, +2.7] orig +0.9 [-0.2, +1.9] cost -0.3 [-2.0, +1.4]
+  circuit formal only gives 91% of the Gen Z accuracy gain of paired training without KL
+  all     paired + KL    orig 0.946 genz 0.913 cost 3.3 repaired 0.76 broken 0.024 unseen 5.4 cal 0.902 nll 3.865
+  all     paired, no KL  orig 0.943 genz 0.916 cost 2.6 repaired 0.80 broken 0.036 unseen 3.7 cal 0.906 nll 3.867
+  all     formal only    orig 0.946 genz 0.899 cost 4.7 repaired 0.56 broken 0.022 unseen 6.6 cal 0.907 nll 3.880
+  all     Gen Z data (no KL minus formal only): genz +1.7 [+0.3, +3.3] orig -0.3 [-1.0, +0.4] cost -2.0 [-3.7, -0.3]
+  all     KL term (with minus without):        genz -0.3 [-1.3, +0.7] orig +0.3 [-0.5, +1.1] cost +0.6 [-0.4, +1.7]
+  all     formal only gives 78% of the Gen Z accuracy gain of paired training without KL
+  circuit minus all-layer, paired + KL: genz -1.0 [-2.3, +0.4] cost +0.5 [-1.0, +2.0]
+  circuit minus all-layer, paired, no KL: genz -2.5 [-4.2, -0.7] cost +1.4 [-0.5, +3.2]
+
+######## deepseek-7b-base  frozen: orig 0.840 genz 0.757 cost 8.2
+  circuit paired + KL    orig 0.916 genz 0.853 cost 6.4 repaired 0.80 broken 0.083 unseen 3.7 cal 0.896 nll 3.487
+  circuit paired, no KL  orig 0.946 genz 0.913 cost 3.3 repaired 0.85 broken 0.036 unseen 1.9 cal 0.912 nll 3.488
+  circuit formal only    orig 0.947 genz 0.891 cost 5.6 repaired 0.65 broken 0.023 unseen 4.1 cal 0.916 nll 3.487
+  circuit Gen Z data (no KL minus formal only): genz +2.2 [+0.7, +3.7] orig -0.1 [-0.8, +0.5] cost -2.3 [-3.8, -0.8]
+  circuit KL term (with minus without):        genz -6.0 [-8.1, -3.9] orig -3.0 [-4.2, -1.8] cost +3.0 [+0.9, +5.2]
+  circuit formal only gives 86% of the Gen Z accuracy gain of paired training without KL
+  all     paired + KL    orig 0.930 genz 0.803 cost 12.7 repaired 0.81 broken 0.146 unseen 5.4 cal 0.904 nll 3.486
+  all     paired, no KL  orig 0.942 genz 0.911 cost 3.1 repaired 0.89 broken 0.045 unseen 3.9 cal 0.912 nll 3.486
+  all     formal only    orig 0.945 genz 0.894 cost 5.1 repaired 0.75 broken 0.036 unseen 4.4 cal 0.913 nll 3.486
+  all     Gen Z data (no KL minus formal only): genz +1.7 [+0.5, +3.0] orig -0.2 [-0.9, +0.4] cost -2.0 [-3.4, -0.6]
+  all     KL term (with minus without):        genz -10.8 [-13.2, -8.4] orig -1.3 [-2.2, -0.4] cost +9.5 [+7.1, +11.9]
+  all     formal only gives 89% of the Gen Z accuracy gain of paired training without KL
+  circuit minus all-layer, paired + KL: genz +5.0 [+3.4, +6.6] cost -6.3 [-8.2, -4.5]
+  circuit minus all-layer, paired, no KL: genz +0.2 [-1.0, +1.3] cost +0.2 [-1.2, +1.6]

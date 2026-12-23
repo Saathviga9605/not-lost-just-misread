@@ -1,0 +1,56 @@
+{
+ "pairednokl_circuit_s0": {
+  "params": 1015808,
+  "rank": 8,
+  "kl": 0.0,
+  "train_s": 826,
+  "final_loss": 0.3633978404197842,
+  "steps": 404,
+  "lm_nll": 3.880107443466717
+ },
+ "pairednokl_all_s0": {
+  "params": 884736,
+  "rank": 1,
+  "kl": 0.0,
+  "train_s": 947,
+  "final_loss": 0.28736801477964036,
+  "steps": 404,
+  "lm_nll": 3.8671967535928617
+ },
+ "pairednokl_circuit_s1": {
+  "params": 1015808,
+  "rank": 8,
+  "kl": 0.0,
+  "train_s": 833,
+  "final_loss": 0.3012924875319004,
+  "steps": 404,
+  "lm_nll": 3.8803366562471213
+ },
+ "pairednokl_all_s1": {
+  "params": 884736,
+  "rank": 1,
+  "kl": 0.0,
+  "train_s": 952,
+  "final_loss": 0.23889413238735868,
+  "steps": 404,
+  "lm_nll": 3.867990448390039
+ },
+ "pairednokl_circuit_s2": {
+  "params": 1015808,
+  "rank": 8,
+  "kl": 0.0,
+  "train_s": 836,
+  "final_loss": 0.4131258809939027,
+  "steps": 404,
+  "lm_nll": 3.87983380701447
+ },
+ "pairednokl_all_s2": {
+  "params": 884736,
+  "rank": 1,
+  "kl": 0.0,
+  "train_s": 955,
+  "final_loss": 0.39749631378566846,
+  "steps": 404,
+  "lm_nll": 3.8655077479818942
+ }
+}
