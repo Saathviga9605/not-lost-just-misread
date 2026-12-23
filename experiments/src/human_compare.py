@@ -21,7 +21,9 @@ NEG = {"mid", "l", "not it", "the ick", "sus", "cooked", "trash", "ain't it", "a
 TAGS = {"ngl", "fr", "frfr", "lowkey", "highkey", "no cap", "deadass", "tbh", "rn", "iykyk", "bro", "bestie", "it's giving", "on god", "lol",
         "lmao", "bruh", "fam", "istg", "ong", "bet", "btw", "idk", "imo", "omg", "literally", "vibe", "vibes", "lowk", "sm", "pls", "fyi"}
 _rx = lambda ws: re.compile(r"(?<![a-z0-9])(?:" + "|".join(sorted(map(re.escape, ws), key=len, reverse=True)) + r")(?![a-z0-9])")
-RX_POS, RX_NEG, RX_TAG = _rx(POS), _rx(NEG), _rx(TAGS)
+# "w" (with), "l" and "ate" are ordinary words in casual human writing, so the slang counts leave them out.
+AMBIG = {"w", "l", "ate"}
+RX_POS, RX_NEG, RX_TAG = _rx(POS - AMBIG), _rx(NEG - AMBIG), _rx(TAGS)
 RX_EMOJI = re.compile("[\U0001F300-\U0001FAFF\u2600-\u27BF\U0001F1E6-\U0001F1FF]")
 words = lambda t: re.findall(r"[a-z0-9']+", str(t).lower())
 
@@ -30,7 +32,8 @@ def load_human(paths, key, pairs):
     """paths: {'A': xlsx, 'B': xlsx}. Returns one row per sentence of the key, with both Gen Z versions."""
     rows = []
     for a, p in paths.items():
-        s = pd.read_excel(p, sheet_name="Sentences")
+        book = pd.read_excel(p, sheet_name=None)     # the 'Sentences' tab, or the only tab if it was renamed
+        s = book["Sentences"] if "Sentences" in book else next(d for d in book.values() if "your_genz_version" in map(str, d.columns))
         s.columns = [str(c).strip().lower() for c in s.columns]
         assert {"item", "original_sentence", "your_genz_version"} <= set(s.columns), f"{p}: unexpected columns {list(s.columns)}"
         s = s.assign(annotator=a)
