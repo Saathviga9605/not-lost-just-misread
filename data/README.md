@@ -7,6 +7,7 @@
 | `calibration.csv` | 300 | Held-out DynaSent originals (100 per label) used only to fit the per-label offsets |
 | `annotations/batch{1,2}_annotator_{A,B}.csv` | 2,000 + 1,690 | Each annotator's ratings and comments for both annotation batches |
 | `annotations/amazon_label_check.csv` | 200 | Two annotators' blind labels for 200 Amazon originals |
+| `annotations/human_rewrite_key.csv` | 1,000 | Which retained originals each annotator rewrote by hand (ids, source, label). The human-written rewrites themselves are not released |
 | `generation/rewrite_instructions.md` | | The full rewriting instructions given to the generator |
 | `generation/genz_lexicon.json` | | Marker lexicon (neutral, positive-only and negative-only slang) used in the instructions and audits |
 | `amazon_slices.json` | 200 | Byte ranges, revision and SHA-256 of the Amazon Reviews 2023 slices the sentences come from |

@@ -1,24 +1,30 @@
-# Not Lost, Just Misread: Gen Z slang and sentiment in language models
+# Not Lost, Just Misread: The Cost of Gen Z English in Language Models' Sentiment Judgements
 
 Code, data and results for a study of what happens to a language model's sentiment judgement when a sentence is
 rewritten into Gen Z English without changing its meaning, where inside the model the effect arises, and whether it
 can be repaired.
 
 **Dataset.** 2,306 meaning-preserving pairs (1,153 DynaSent, 1,153 Amazon Reviews 2023), each a review sentence and
-its Gen Z rewrite, accepted by two Gen Z annotators out of 3,650 annotated pairs.
+its Gen Z rewrite, accepted by two Gen Z annotators out of 3,650 annotated pairs. For comparison, the same annotators
+also wrote their own Gen Z versions of 1,000 retained originals.
 
 **Findings in brief.**
 
 | | Qwen3-8B | DeepSeek-7B | OLMo-2-7B |
 |---|---|---|---|
 | Slang cost (accuracy points, DynaSent / Amazon) | 7.5 / 5.0 | 10.6 / 6.8 | -0.3 / 2.0 (n.s.) |
+| Slang cost on human-written rewrites, 1,000 originals (LLM rewrites of the same originals) | 2.8 (6.5) | 5.9 (8.5) | -2.0 (0.1), n.s. |
 | Circuit sufficiency: held-out errors repaired by patching 32 heads + 4 MLPs (random sets) | 67/70 (32%) | 96/97 (27%) | - |
 | Circuit necessity: formal predictions broken by inserting Gen Z activations there (random sets) | 82% (9%) | 94% (6%) | - |
-| Gen Z accuracy gain, circuit-restricted LoRA over the frozen model | +6.5 [4.3, 8.7] | +9.5 [6.2, 12.9] | - |
+| Circuit specificity: heads shared with the set that carries ordinary formal sentiment (chance ~1) | 26/32 | 24/32 | - |
+| Repair: share of the Gen Z accuracy gain recovered by training on formal text alone (objective-matched) | 78-91% | 86-89% | - |
 
-The cost holds across three prompts, in instruction-tuned models and in Qwen3 from 1.7B to 14B. The original label stays
-linearly decodable in misread rewrites. Restricting fine-tuning to the circuit beats random and all-layer LoRA in DeepSeek,
-but not in Qwen. Full numbers: [`results/README.md`](results/README.md).
+The cost holds across three prompts, in instruction-tuned models, in Qwen3 from 1.7B to 14B and after refitting the
+decision thresholds on Gen Z text. On human-written rewrites it recurs clearly for DeepSeek and less robustly for Qwen.
+The original label stays linearly decodable in misread rewrites, even without polarity slang. The components that
+explain the error are largely the model's ordinary sentiment readout, so the misreading most likely arises upstream of
+it. Fine-tuning reduces the cost, but most of the gain is ordinary task tuning; with the training objective matched,
+Gen Z text adds at most about two points. Full numbers: [`results/README.md`](results/README.md).
 
 ## Repository layout
 
@@ -46,6 +52,10 @@ python analysis/per_source_summary.py dynasent       # behaviour, probes, patchi
 python analysis/per_source_summary.py amazon
 python analysis/amazon_label_check.py                # human check of the Amazon labels
 python analysis/repair_and_ablation_summary.py       # repair table with paired CIs; circuit necessity and preservation
+python analysis/genz_calibration.py                  # slang cost with decision thresholds refitted on Gen Z text
+python analysis/controls_summary.py                  # circuit specificity; formal-only repair
+python analysis/kl_matched_summary.py                # objective-matched repair control (no KL term)
+python analysis/human_calibration.py                 # human vs LLM rewrites, with refitted thresholds
 ```
 
 To re-run an experiment, open the matching notebook in `experiments/notebooks/` in Google Colab (GPU runtime) and use
@@ -67,6 +77,8 @@ DynaSent sentences. All seeds are fixed (0 unless stated).
   sentence id, and `scripts/restore_amazon.py` recovers the original sentence from the official files. Use the restored
   text under the dataset's own terms.
 - The Gen Z rewrites were generated with Claude Sonnet 5.5 and verified by two annotators.
+- The human-written rewrites are not included in this release; `data/annotations/human_rewrite_key.csv` lists which
+  originals each annotator rewrote, and `results/human_vs_llm/` holds the model scores on them.
 
 ## Citation
 

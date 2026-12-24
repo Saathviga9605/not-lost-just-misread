@@ -11,6 +11,11 @@ recompute every summary below from these files.
 | `scale/` | `03_scale` | `scale/README.md` |
 | `repair/{qwen3-8b-base,deepseek-7b-base}/` | `04_repair_*` | `repair_summary.csv`; `python analysis/repair_and_ablation_summary.py` |
 | `ablation/{qwen3-8b-base,deepseek-7b-base}/` | `05_circuit_ablation` | `python analysis/repair_and_ablation_summary.py` |
+| `probe_control/` | `06_probe_control` | `SUMMARY.txt` |
+| `controls/{qwen3-8b-base,deepseek-7b-base}/` | `07_controls_*` | `controls/SUMMARY.txt` (= `python analysis/controls_summary.py`) |
+| `human_vs_llm/` | `08_human_vs_llm` | `BEHAVIOUR_SUMMARY.txt`, `TEXT_SUMMARY.txt`; `CALIBRATION_REFIT.txt` (= `python analysis/human_calibration.py`) |
+| `kl_matched/{qwen3-8b-base,deepseek-7b-base}/` | `09_kl_matched_*` | `kl_matched/SUMMARY.txt` (= `python analysis/kl_matched_summary.py`) |
+| `calibration_refit.{csv,txt}` | `python analysis/genz_calibration.py` (from `robustness/`) | |
 
 ## 1. Slang cost (per source, 1,153 pairs each, six-shot prompt)
 
@@ -93,3 +98,49 @@ Held-out flips on the 1,912 rewrites without polarity slang; probe on mean-poole
 | DeepSeek-7B | 288 | .656 | .726 | .388 | .760-.795 |
 
 The probe beats the majority baseline at every depth (p <= .04); it beats bag-of-words significantly only for DeepSeek at 40-50% depth (McNemar p = .03-.05). Full output: `probe_control/SUMMARY.txt`. Cached features (~190 MB per model) are not included; the notebook recreates them.
+
+## Decision thresholds refitted on Gen Z text (`calibration_refit.txt`)
+
+Offsets refitted for each version by 5-fold cross-validation over pairs shrink the cost (most for Qwen3-8B chat,
+11.5 -> 4.8 points), but it stays at 3.0-7.5 points, intervals excluding zero, in all 12 Qwen and DeepSeek conditions.
+
+## Circuit specificity (`controls/`)
+
+The same attribution run on formal sentences of different labels gives a "sentiment set" of 32 heads + 4 MLPs.
+
+| | Qwen3-8B | DeepSeek-7B |
+|---|---|---|
+| Heads shared with the register circuit (chance) | 26/32 (0.9) | 24/32 (1.1) |
+| MLPs shared | 3/4 | 3/4 |
+| Held-out Gen Z flips restored: register circuit / sentiment set / random | .96 / .97 / .32 | .99 / .96 / .27 |
+| Held-out formal contrasts taking the other label: register circuit / sentiment set / random | .98 / .97 / .06 | .995 / 1.00 / .04 |
+
+The components are largely the model's ordinary sentiment readout, not a register-specific circuit.
+
+## Human-written vs LLM-written rewrites (`human_vs_llm/`)
+
+1,000 retained originals (500 per source, labels balanced), each rewritten by one annotator who saw only the original
+and its label. Human rewrites are plainer (a common tag such as "ngl" in 9% vs 59%; polarity slang in 4-8% vs 8-28%).
+Main prompt, base models, cost in points:
+
+| | LLM rewrites | Human rewrites | Human - LLM |
+|---|---|---|---|
+| Qwen3-8B | 6.5 [4.3, 8.7] | 2.8 [1.0, 4.7] | -3.7 [-6.0, -1.5] |
+| DeepSeek-7B | 8.5 [5.7, 11.2] | 5.9 [3.4, 8.4] | -2.6 [-5.3, 0.2] |
+| OLMo-2-7B | 0.1 [-2.4, 2.6] | -2.0 [-4.3, 0.2] | -2.1 [-4.4, 0.3] |
+
+Across all 6 Qwen and DeepSeek models x 3 prompts, the human cost excludes zero in 11 of 12 conditions. With offsets
+refitted per version it holds in 5 of 6 DeepSeek conditions but only 3 of 6 Qwen ones (`CALIBRATION_REFIT.txt`).
+
+## Objective-matched repair control (`kl_matched/`)
+
+Circuit and all-layer LoRA trained on both versions without the KL term, compared with the paired runs (with KL) and
+formal-only training (no KL); Gen Z accuracy differences in points, paired bootstrap over the 692 test pairs.
+
+| | Qwen3-8B circuit / all-layer | DeepSeek-7B circuit / all-layer |
+|---|---|---|
+| Gen Z data, objective matched (paired no-KL minus formal-only) | +0.5 [-1.3, 2.3] / +1.7 [0.3, 3.3] | +2.2 [0.7, 3.7] / +1.7 [0.5, 3.0] |
+| KL term (paired with minus without) | +1.2 [-0.4, 2.7] / -0.3 [-1.3, 0.7] | -6.0 [-8.1, -3.9] / -10.8 [-13.2, -8.4] |
+| Share of the gain recovered by formal-only training | 91% / 78% | 86% / 89% |
+
+The KL term, not the Gen Z data, caused the harm in DeepSeek; without it circuit and all-layer LoRA do equally well.
